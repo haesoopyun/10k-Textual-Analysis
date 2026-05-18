@@ -1,0 +1,2408 @@
+ITEM 7. 
+Management’s Discussion and Analysis of Financial Condition and Results of Operations.
+OVERVIEW
+ 
+Non-GAAP Financial Measures That Supplement GAAP Measures
+We use both generally accepted accounting principles (“GAAP”) and non-GAAP financial measures for operational and financial decision making, and to assess Company and segment business performance. The non-GAAP measures listed below are intended to be considered by users as supplemental information to their equivalent GAAP measures, to aid investors in better understanding our financial results. We believe that these non-GAAP measures provide useful perspective on underlying business results and trends, and a means to assess our period-over-period results. These non-GAAP measures should not be considered as a substitute for, or superior to, measures of financial performance prepared in accordance with GAAP. These non-GAAP measures may not be the same as similarly titled measures used by other companies due to possible differences in method and in items or events being adjusted.
+•
+Company Adjusted Pre-tax Profit (Most Comparable GAAP Measure: Net Income Attributable to Ford)
+ – The non-GAAP measure is useful to management and investors because it allows users to evaluate our pre-tax results excluding pre-tax special items. Pre-tax special items consist of (i) pension and other postretirement employee benefits (“OPEB”) remeasurement gains and losses that are not reflective of our underlying business results, (ii) significant restructuring actions related to our efforts to match production capacity and cost structure to market demand and changing model mix, and (iii) other items that we do not necessarily consider to be indicative of earnings from ongoing operating activities. When we provide guidance for adjusted pre-tax profit, we do not provide guidance on a net income basis because the GAAP measure will include potentially significant special items that have not yet occurred and are difficult to predict with reasonable certainty prior to year-end, including pension and OPEB remeasurement gains and losses.
+ 
+•
+Adjusted Earnings Per Share (Most Comparable GAAP Measure: Earnings Per Share)
+ – Measure of Company’s diluted net earnings per share adjusted for impact of pre-tax special items (described above) and tax special items. The measure provides investors with useful information to evaluate performance of our business excluding items not indicative of the underlying run rate of our business. When we provide guidance for adjusted earnings per share, we do not provide guidance on an earnings per share basis because the GAAP measure will include potentially significant special items that have not yet occurred and are difficult to predict with reasonable certainty prior to year-end, including pension and OPEB remeasurement gains and losses.
+ 
+•
+Adjusted Effective Tax Rate (Most Comparable GAAP Measure: Effective Tax Rate)
+ – Measure of Company’s tax rate excluding pre-tax special items (described above) and tax special items. The measure provides an ongoing effective rate which investors find useful for historical comparisons and for forecasting. When we provide guidance for adjusted effective tax rate, we do not provide guidance on an effective tax rate basis because the GAAP measure will include potentially significant special items that have not yet occurred and are difficult to predict with reasonable certainty prior to year-end, including pension and OPEB remeasurement gains and losses.
+ 
+•
+Company Operating Cash Flow (Most Comparable GAAP Measure: Net Cash Provided By / (Used In) Operating Activities)
+ - Measure of Company’s operating cash flow excluding Ford Credit’s operating cash flows. The measure contains elements management considers operating activities, including Automotive and Mobility capital spending and settlement of derivatives. The measure excludes cash outflows for Automotive and Mobility funded pension contributions, separation payments, and other items that are considered operating cash outflows under U.S. GAAP. This measure is useful to management and investors because it is consistent with management’s assessment of the Company’s operating cash flow performance.
+•
+Ford Credit Managed Receivables (Most Comparable GAAP Measure: Net Finance Receivables plus Net Investment in Operating Leases) 
+– Measure of Ford Credit’s total net receivables, excluding unearned interest supplements and residual support, allowance for credit losses, and other (primarily accumulated supplemental depreciation). The measure is useful to management and investors as it closely approximates the customer’s outstanding balance on the receivables, which is the basis for earning revenue.
+25
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+•
+Ford Credit Managed Leverage (Most Comparable GAAP Measure: Financial Statement Leverage) 
+– Ford Credit’s debt-to-equity ratio adjusted (i) to exclude cash, cash equivalents, and marketable securities (other than amounts related to insurance activities), and (ii) for derivative accounting. The measure is useful to investors because it reflects the way Ford Credit manages its business. Cash, cash equivalents, and marketable securities are deducted because they generally correspond to excess debt beyond the amount required to support operations and on-balance sheet securitization transactions. Derivative accounting adjustments are made to asset, debt, and equity positions to reflect the impact of interest rate instruments used with Ford Credit’s term-debt issuances and securitization transactions. Ford Credit generally repays its debt obligations as they mature, so the interim effects of changes in market interest rates are excluded in the calculation of managed leverage.
+Revenue
+Our Automotive segment revenue is generated primarily by sales of vehicles, parts, and accessories. Revenue is recorded when control is transferred to our customers (generally, our dealers and distributors). For the majority of sales, this occurs when products are shipped from our manufacturing facilities. This is not the case, however, with respect to vehicles produced for sale to daily rental car companies with an obligation to repurchase the vehicle for a guaranteed amount, exercisable at the option of the customer. These vehicles are accounted for as operating leases, with lease revenue and profits recognized over the term of the lease. Proceeds from the sale of vehicles at auction are recognized in revenue upon transfer of control of the vehicle to the customer.
+Most of the vehicles sold by us to our dealers and distributors are financed at wholesale by Ford Credit. Upon Ford Credit originating the wholesale receivable related to a dealer’s purchase of a vehicle, Ford Credit pays cash to the relevant Automotive legal entity in payment of the dealer’s obligation for the purchase price of the vehicle. The dealer then pays the wholesale finance receivable to Ford Credit when it sells the vehicle to a retail customer.
+Our Financial Services segment revenue is generated primarily from interest on finance receivables, net of certain deferred origination costs that are included as a reduction of financing revenue, and such revenue is recognized over the term of the receivable using the interest method. Also, revenue from operating leases is recognized on a straight-line basis over the term of the lease. Income is generated to the extent revenues exceed expenses, most of which are interest, depreciation, and operating expenses.
+Transactions between our Automotive and Financial Services segments occur in the ordinary course of business. For example, we offer special retail financing and lease incentives to dealers’ customers who choose to finance or lease our vehicles from Ford Credit. The cost for these incentives is included in our estimate of variable consideration at the later of the date the related vehicle sales to our dealers are recorded or the date the incentive program is both approved and communicated. In order to compensate Ford Credit for the lower interest or lease payments offered to the retail customer, we pay the discounted value of the incentive directly to Ford Credit when it originates the retail finance or lease contract with the dealer’s customer. Ford Credit recognizes the amount over the life of retail finance contracts as an element of financing revenue and over the life of lease contracts as a reduction to depreciation. See 
+Note 1
+ of the Notes to the Financial Statements for a more detailed discussion of transactions between our Automotive and Financial Services segments.
+Costs and Expenses
+Our income statement classifies our Automotive segment total costs and expenses into two categories: (i) cost of sales, and (ii) selling, administrative, and other expenses. We include within cost of sales those costs related to the development, manufacture, and distribution of our vehicles, parts, and accessories. Specifically, we include in cost of sales each of the following: material costs (including commodity costs); freight costs; warranty, including product recall costs; labor and other costs related to the development and manufacture of our products; depreciation and amortization; and other associated costs. We include within selling, administrative, and other expenses labor and other costs not directly related to the development and manufacture of our products, including such expenses as advertising and sales promotion costs. 
+Certain of our costs, such as material costs, generally vary directly with changes in volume and mix of production. In our industry, production volume often varies significantly from quarter to quarter and year to year. Quarterly production volumes experience seasonal shifts throughout the year (including peak retail sales seasons and the impact on production of model changeover and new product launches). As we have seen in recent years, annual production volumes are heavily impacted by external economic factors, including the pace of economic growth and factors such as the availability of consumer credit and cost of fuel. 
+26
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+As a result, we analyze the profit impact of certain cost changes holding constant present-year volume and mix and currency exchange, in order to evaluate our cost trends absent the impact of varying production and currency exchange levels. We analyze these cost changes in the following categories: 
+•
+Contribution Costs
+ – these costs typically vary with production volume. These costs include material, commodity, warranty, and freight and duty costs.
+•
+Structural Costs
+ – these costs typically do not have a directly proportionate relationship to production volume. These costs include manufacturing, engineering, spending-related, advertising and sales promotion, administrative and selling, and pension and OPEB costs. 
+While contribution costs generally vary directly in proportion to production volume, elements within our structural costs category are impacted to differing degrees by changes in production volume. We also have varying degrees of discretion when it comes to controlling the different elements within our structural costs. For example, depreciation and amortization expense largely is associated with prior capital spending decisions. On the other hand, while labor costs do not vary directly with production volume, manufacturing labor costs may be impacted by changes in volume, for example when we increase overtime, add a production shift, or add personnel to support volume increases. Other structural costs, such as advertising or engineering costs, do not necessarily have a directly proportionate relationship to production volume. Our structural costs generally are within our discretion, although to varying degrees, and can be adjusted over time in response to external factors. 
+We consider certain structural costs to be a direct investment in future growth and revenue. For example, increases in structural costs are necessary to grow our business and improve profitability as we expand around the world, invest in new products and technologies, respond to increasing industry sales volume, and grow our market share. 
+Cost of sales
+ and 
+Selling, administrative, and other expenses
+ for full-year 2017 were $142.9 billion. Our Automotive segment’s material and commodity costs make up the largest portion of these costs and expenses, representing in 2017 about two-thirds of the total amount. Structural costs are the largest piece of the remaining balance. Although material costs are our largest absolute cost, our margins can be affected significantly by changes in any category of costs.
+Key Economic Factors and Trends Affecting the Automotive Industry
+Currency Exchange Rate Volatility. 
+The U.S. Federal Reserve raised its policy interest rate three times in 2017, after single rate increases in 2015 and 2016. Central banks in other developed markets have also initiated or signaled the end of an extended period of monetary policy easing. The related shifts in capital flows have contributed to increased volatility for both developed and emerging market currencies globally. Emerging markets also face differing inflation backdrops and, in some cases, political instability, contributing to unpredictable movements in the value of their exchange rates. In addition to direct impacts on the financial flows of global automotive companies, currency movements can also impact pricing of vehicles exported to overseas markets, most notably in the case of the yen. In most markets, exchange rates are market-determined, and all are impacted by many different macroeconomic and policy factors, and thus likely to remain volatile. However, in some markets, exchange rates are heavily influenced or controlled by governments.
+Excess Capacity. 
+According to IHS Automotive, an automotive research firm, the estimated automotive industry global production capacity for light vehicles of about 130 million units exceeded global production by about 35 million units in 2017. In North America and Europe, two regions where a significant share of industry revenue is earned, excess capacity as a percent of production was an estimated 17% and 20%, respectively, in 2017. In China, the auto industry also witnessed excess capacity at 57% of production in 2017, as manufacturers compete to capitalize on China’s future market potential. According to production capacity data projected by IHS Automotive, global excess capacity conditions could continue for several years at an average of about 40 million units per year during the period from 2018 to 2023.
+ 
+Pricing Pressure. 
+Excess capacity, coupled with a proliferation of new products being introduced in key segments, will keep pressure on manufacturers’ ability to increase prices. In North America, the industry restructuring of the past few years has allowed manufacturers to better match production with demand, although Japanese and Korean manufacturers also have capacity located outside of the region directed to North America. In the future, Chinese and Indian manufacturers are expected to enter U.S. and European markets, further intensifying competition. Over the long term, intense competition and excess capacity will continue to put downward pressure on inflation-adjusted prices for similarly-contented vehicles in the United States and contribute to a challenging pricing environment for the automotive industry. In Europe, the excess capacity situation was exacerbated by weakening demand and the lack of reductions in existing capacity, such that negative pricing pressure is expected to continue for the foreseeable future.
+ 
+27
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Commodity and Energy Price Changes. 
+The price of oil has increased since late 2017, supported by global demand growth and an extended agreement among oil-producing nations to maintain modest output reductions. Still, oil prices remain well below prior peaks. In addition, after several years of low prices, stronger global demand has put upward pressure on other commodity prices, including steel, aluminum, and other metals used in the manufacturing of our vehicles. 
+ 
+Vehicle Profitability. 
+Our financial results depend on the profitability of the vehicles we sell, which may vary significantly by vehicle line. In general, larger vehicles tend to command higher prices and be more profitable than smaller vehicles, both across and within vehicle segments. For example, in North America, our larger, more profitable
+vehicles had an average contribution margin that was about 135% of our total average contribution margin across all
+vehicles, whereas our smaller vehicles had significantly lower contribution margins. In addition, government regulations aimed at reducing emissions and increasing fuel efficiency may increase the cost of vehicles by more than the perceived benefit to the consumer. Given the backdrop of excess capacity, these regulations could dampen contribution margins. 
+Trade Policy. 
+To the extent governments in various regions erect or intensify barriers to imports, or implement currency policy that advantages local exporters selling into the global marketplace, there can be a significant negative impact on manufacturers based in markets that promote free trade. While we believe the long-term trend is toward the growth of free trade, we have noted with concern recent developments in a number of regions. In Asia Pacific, for example, a weak yen significantly reduces the cost of exports into the United States, Europe, and other global markets by Japanese manufacturers. Over a period of time, a weak yen can contribute to other countries pursuing weak currency policies by intervening in the exchange rate markets. This is particularly likely in other Asian countries, such as South Korea. We will continue to monitor and address developing issues around trade policy. 
+Other Economic Factors. 
+Although in recent months interest rates have risen, mature market government bond yields and inflation have remained lower than expected. At the same time, government deficits and debt remain at high levels in many major markets. The eventual implications of higher government deficits and debt, with potentially higher long-term interest rates, may drive a higher cost of capital over our planning period. Higher interest rates and/or taxes to address the higher deficits also may impede real growth in gross domestic product and, therefore, vehicle sales over our planning period.
+28
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Trends and Strategies
+Cities are becoming more congested. Fortunately, vehicles that move people in city infrastructures are becoming smarter. Our opportunity is to leverage the capability of smart vehicles in smart environments to attack the congestion problem through a new transportation operating system. 
+We also have an opportunity to improve logistics. Currently, there is an inefficient operating system for the delivery of goods. The growth of internet sales has resulted in more deliveries, which is compounding the problem of city congestion. We can imagine a world where smart vehicles in a smart world improve traffic flow, reduce congestion, and improve logistics.
+In response to these trends, we refined our strategy in 2017 to focus on resetting revenue and attacking costs in the short-term, and redesigning our business to compete and win in the future. To that end, we have identified five priorities:
+1.
+Rapidly improving our fitness to lower costs, release capital, and finance growth
+2.
+Accelerating the introduction of connected, smart vehicles and services
+3.
+Re-allocating capital to where we can win in the future
+4.
+Continuously innovating to create the most human-centered mobility solutions
+5.
+Empowering our team to work together effectively to compete and win
+In 2017, we took several actions to help achieve these priorities, including:
+•
+We launched fitness redesign efforts that are focused on customer centricity, simplicity, speed and agility, efficiency, and accountability
+•
+We announced collaborations with Dominos, Lyft, and Postmates in the United States to support autonomous vehicle development and testing. We also announced collaborations with Mahindra in India and Zotye in China to provide access to technology, capabilities, and scale that will enhance our competitive position
+•
+We invested in Autonomic to accelerate growth in digital services
+•
+We announced a plan to achieve 100% connectivity for new vehicles in the United States by 2019 and 90% globally by 2020
+•
+We announced that we are shifting toward a lower volume passenger car lineup in North America and Europe, and we are playing to our strengths by investing in authentic off-roaders and high performance city crossovers
+•
+We announced a plan to launch a performance SUV battery electric vehicle that offers at least a 300-mile range 
+At the start of 2018, we announced a plan to increase our investment in electrification—expected to be over $11 billion by 2022—to substantially increase the number of battery electric vehicles we offer around the world. And we will have more to announce in 2018 as we remain focused on designing smart vehicles for a smart world that help people move more safely, confidently, and freely.
+29
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+RESULTS OF OPERATIONS - 2017
+TOTAL COMPANY
+Net income attributable to Ford. 
+The chart below shows our net income attributable to Ford for full year 2017:
+Net income attributable to Ford for full year 2017 was $7.6 billion or $1.90 diluted earnings per share of Common and Class B Stock, an increase of $3 billion or $0.75 per share compared with 2016, due to the significantly lower remeasurement loss on pension and OPEB plans and favorable tax planning actions. Full year 2017 pre-tax results of our Automotive segment, Financial Services segment, All Other, Special Items, and Taxes are discussed in the following sections in “Results of Operations - 2017.”
+Revenue. 
+Company revenue for full year 2017 was $156.8 billion, $5 billion higher than 2016. 
+Cost of sales 
+and
+ Selling, administrative, and other expenses 
+for full year 2017 were $142.9 billion, an increase of $5.7 billion compared with 2016. The detail for the change is shown below (in billions):
+ 
+ 
+Lower/(Higher)
+Volume and mix, exchange, and other
+ 
+$
+(3.9
+)
+Contribution costs
+ 
+ 
+Material excluding commodities
+ 
+(0.1
+)
+Commodities
+ 
+(1.2
+)
+Freight and other
+ 
+0.1
+Warranty
+ 
+—
+Structural costs
+ 
+(0.7
+)
+Special items
+ 
+0.1
+Total
+ 
+$
+(5.7
+)
+30
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Equity. 
+At December 31, 2017, total equity attributable to Ford was $34.9 billion, an increase of $5.7 billion compared with December 31, 2016. The detail for this change is shown below (in billions):
+ 
+Increase/(Decrease)
+Net income
+$
+7.6
+Shareholder distributions
+(2.7
+)
+Other comprehensive income
+—
+Adoption of accounting standards
+0.6
+Common Stock issued (including share-based compensation impacts)
+0.2
+Total
+$
+5.7
+The chart below shows our full year 2017 total Company adjusted pre-tax results and pre-tax results of our Automotive segment by regional business unit, our Financial Services segment, and All Other. 
+ 
+Our Company adjusted pre-tax profit for full year 2017 was $8.4 billion, a decrease of $1.9 billion from 2016. Our Company adjusted pre-tax profit consisted of Automotive segment profit of $7.3 billion, a strong profit of $2.2 billion in the Financial Services segment, and a loss of $1.1 billion in All Other. 
+Automotive results were driven by North America. In total, our Automotive operations outside North America generated a loss of $252 million, $673 million lower than in 2016 driven largely by expected Brexit effects in Europe.
+Our adjusted earnings per share of Common and Class B Stock was $1.78, an increase of $0.02 per share, due to favorable tax planning actions. 
+31
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+AUTOMOTIVE SEGMENT
+In general, we measure year-over-year change in Automotive segment pre-tax results using the causal factors listed below, with net pricing and cost variances calculated at present-year volume and mix and exchange:
+•
+Market Factors
+:
+◦
+Volume and Mix 
+– primarily measures profit variance from changes in wholesale volumes (at prior-year average contribution margin per unit) driven by changes in industry volume, market share, and dealer stocks, as well as the profit variance resulting from changes in product mix, including mix among vehicle lines and mix of trim levels and options within a vehicle line
+◦
+Net Pricing 
+– primarily measures profit variance driven by changes in wholesale prices to dealers and marketing incentive programs such as rebate programs, low-rate financing offers, special lease offers, and stock adjustments on dealer inventory
+•
+Contribution Costs 
+– primarily measures profit variance driven by per-unit changes in cost categories that typically vary with volume, such as material costs (including commodity and component costs), warranty expense, and freight and duty costs
+•
+Structural Costs 
+– primarily measures profit variance driven by absolute change in cost categories that typically do not have a directly proportionate relationship to production volume. Structural costs include the following cost categories: 
+◦
+Manufacturing, Including Volume Related 
+–
+ 
+consists primarily of costs for hourly and salaried manufacturing personnel, plant overhead (such as utilities and taxes), and new product launch expense. These costs could be affected by volume for operating pattern actions such as overtime, line-speed, and shift schedules 
+◦
+Engineering 
+–
+ 
+consists primarily of costs for engineering personnel, prototype materials, testing, and outside engineering services
+◦
+Spending-Related 
+–
+ 
+consists primarily of depreciation and amortization of our manufacturing and engineering assets, but also includes asset retirements and operating leases 
+◦
+Advertising and Sales Promotions 
+–
+ 
+includes costs for advertising, marketing programs, brand promotions, customer mailings and promotional events, and auto shows 
+◦
+Administrative and Selling 
+–
+ 
+includes primarily costs for salaried personnel and purchased services related to our staff activities and selling functions, as well as associated information technology costs
+◦
+Pension and OPEB 
+–
+ 
+consists primarily of past service pension costs and other postretirement employee benefit costs 
+•
+Exchange 
+– primarily measures profit variance driven by one or more of the following: (i) transactions denominated in currencies other than the functional currencies of the relevant entities, (ii) effects of converting functional currency income to U.S. dollars, (iii) effects of remeasuring monetary assets and liabilities of the relevant entities in currencies other than their functional currency, or (iv) results of our foreign currency hedging
+•
+Other 
+–
+ 
+includes a variety of items, such as parts and services profits, royalties, government incentives and compensation-related changes
+In addition, definitions and calculations used in this report include:
+•
+Wholesales and Revenue 
+– wholesale unit volumes include all Ford and Lincoln badged units (whether produced by Ford or by an unconsolidated affiliate) that are sold to dealerships, units manufactured by Ford that are sold to other manufacturers, units distributed by Ford for other manufacturers, and local brand units produced by our China joint venture, Jiangling Motors Corporation, Ltd. (“JMC”), that are sold to dealerships. Vehicles sold to daily rental car companies that are subject to a guaranteed repurchase option (i.e., rental repurchase), as well as other sales of finished vehicles for which the recognition of revenue is deferred (e.g., consignments), also are included in wholesale unit volumes. Revenue from certain vehicles in wholesale unit volumes (specifically, Ford badged vehicles produced and distributed by our unconsolidated affiliates, as well as JMC brand vehicles) are not included in our revenue
+•
+Automotive Segment Operating Margin
+ – defined as Automotive segment pre-tax profit divided by Automotive segment revenue
+•
+Industry Volume and Market Share
+ – based, in part, on estimated vehicle registrations; includes medium and heavy duty trucks
+•
+A
+utomotive Cash 
+– includes cash, cash equivalents, and marketable securities
+32
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+References to Automotive records for operating cash flow, operating margin, and business units are since at least 2000.
+The charts on the following pages detail full year 2017 key metrics and the change in full year 2017 pre-tax results compared with full year 2016 by causal factor for our Automotive segment and its business units — North America, South America, Europe, Middle East & Africa, and Asia Pacific. 
+Shown above are the key financial metrics for our Automotive segment for full year 2017. 
+Wholesale volumes were about flat while Automotive revenue was up 3% due to favorable mix, higher volume from consolidated operations, and favorable net pricing.
+Global industry volume, estimated at 94.9 million units, was up 2.2 million units or 2% compared to a year ago. The increase was driven by Asia Pacific, Europe, and South America.
+Global market share, at 7%, was down two-tenths of a percentage point, reflecting lower share in Asia Pacific, Europe, and Middle East & Africa. Market share was up in South America and flat in North America.
+Our Automotive operating margin was 5% and pre-tax profit was $7.3 billion. Both metrics were lower than a year ago.
+33
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Shown above are the factors that contributed to the $2.2 billion decline in full year Automotive segment pre-tax profit. The lower profit was primarily explained by higher commodities and adverse exchange. All other factors about offset.
+Higher commodities were driven by metals, primarily steel, and adverse exchange was driven by the sterling, reflecting Brexit effects of about $600 million, along with the Canadian dollar, Chinese renminbi, and Argentine peso.
+Favorable market factors were driven by improved mix in all regions, excluding South America, and higher net pricing in all regions, except Asia Pacific, reflecting negative industry pricing in China.
+34
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2017, North America generated a full year pre-tax profit of $7.5 billion with an operating margin of 8%.
+Wholesale volume was down 2% while revenue was up 1% from a year ago.
+North America and U.S. industry volume, at 21.5 million units and 17.5 million units, respectively, were each down 300,000 units.
+Our North America market share was flat, with U.S. share up two-tenths of a point to 14.8%. The increase was driven by F-Series (with share up four-tenths), utilities, and Lincoln.
+35
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+North America’s full year 2017 pre-tax profit was $1.5 billion lower than a year ago. The decrease was driven by higher commodities, mainly steel and other metals; Expedition/Navigator launch effects, reflecting lower volume and higher costs, both product and structural costs, offset partially by favorable net pricing; and adverse exchange driven primarily by the Canadian dollar.
+The higher engineering expense primarily reflects utilities, autonomous vehicles, and commercial vehicles.
+The favorable mix was driven by the strength of F-Series and utilities.
+Within the United States, average retail transaction prices were $1,300 per vehicle higher compared to a year ago, more than double the industry average increase. (Average retail transaction prices are based on J.D. Power and Associates PIN data). Our incentives were up slightly as a percent of revenue, but less than the industry average.
+36
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2017, South America generated a pre-tax loss of $784 million, an improvement of $325 million, or 29%, from a year ago.
+All full year key metrics were improved from a year ago, as macroeconomic conditions continue to show signs of improvement.
+Wholesale volume increased by 15% and revenue was up 21% from a year ago.
+Industry volume for the region, at 4.2 million units, was 13% higher than 2016 due to growth in Brazil and Argentina.
+Our market share for the region, at 8.9%, was up one-tenth of a percentage point due to the strong performance of Ka in Brazil.
+37
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+South America’s full year 2017 pre-tax loss improved $325 million compared to a year ago due to higher industry volume and favorable net pricing. This was partially offset by unfavorable cost performance due to the effects of high inflation and higher product costs net of efficiencies, driven by the all-new EcoSport. 
+Unfavorable exchange was primarily due to the weaker Argentine peso.
+38
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2017, Europe delivered a full year pre-tax profit of $234 million and an operating margin of 0.8%, both down sharply from a year ago.
+Wholesale volume increased by 3% and revenue was up 4% from a year ago.
+Europe industry volume, at 20.9 million units, was 4% higher than a year ago. 
+Europe’s market share, at 7.5%, was down two-tenths of a percentage point reflecting limited product availability, primarily due to the all-new Fiesta launch ramp-up.
+39
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Europe’s full year 2017 pre-tax profit was $971 million lower than a year ago driven by Brexit effects, reflecting the weaker sterling and lower U.K. industry, offset partially by favorable net pricing in the United Kingdom; higher commodities, mainly steel and other metals; Fiesta launch effects, reflecting lower volume and higher costs, both product and structural costs, offset partially by favorable net pricing; and higher warranty costs.
+Although not shown, results in Russia continued to improve.
+40
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2017, Middle East & Africa generated a pre-tax loss of $263 million, an improvement of $39 million, or 13%, from a year ago.
+Wholesale volume was lower than a year ago, as the sharp and sustained decline of the Middle East industries required the distributors to adjust their stock level in line with the lower industry level.
+Industry volume for the region, at 3.6 million units, was down 100,000 units from 2016. Within this, the markets where we participate declined 300,000 units.
+Our market share was 3.9%, down six-tenths of a percentage point due to unfavorable market mix and market performance in the Middle East.
+41
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Middle East & Africa’s full year 2017 pre-tax result improved $39 million from a year ago. All factors improved other than volume.
+Favorable cost performance and exchange, reflecting the stronger South African rand and euro, offset lower volume.
+42
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2017, Asia Pacific generated a pre-tax profit of $561 million and an operating margin of 4%, both down from a year ago.
+Wholesale volume was down 3% while revenue from consolidated operations was up 17%.
+Asia Pacific industry volume was 44.8 million units, up 1.4 million units from 2016, including a 700,000 unit increase in China industry volume, estimated at 28.2 million units, and a 300,000 unit increase in India industry volume, estimated at 4 million units. 
+Our Asia Pacific market share was 3.4%, down three-tenths of a percentage point. China share decreased four-tenths of a percentage point to 4.2%, reflecting increased competitive entries, primarily in the SUV segment.
+Asia Pacific achieved record full-year Lincoln sales in China, up 55% from a year ago.
+Our China joint ventures contributed $916 million to pre-tax profit, reflecting our equity share of the unconsolidated JVs’ after-tax earnings. This was $523 million lower than last year. Net income margin was 10.9%, down 3.7 percentage points. The decline in margin reflects negative industry pricing in China and a higher mix of vehicles with engine displacement of 1.6 liters or lower. 
+43
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Asia Pacific’s full year 2017 pre-tax profit was $66 million lower than a year ago due to market performance in China and unfavorable exchange. 
+Lower net pricing compared to a year ago reflects negative pricing trends in China.
+Favorable cost performance reflects our continued focus on material cost reductions.
+Unfavorable exchange was driven by the Chinese renminbi and Thai baht.
+44
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+FINANCIAL SERVICES SEGMENT
+In general, we measure year-over-year changes in Ford Credit’s pre-tax results using the causal factors listed below:
+•
+Volume and Mix:
+◦
+Volume primarily measures changes in net financing margin driven by changes in average managed receivables at prior period financing margin yield (defined below in financing margin) at prior period exchange rates. Volume changes are primarily driven by the volume of new and used vehicle sales and leases, the extent to which Ford Credit purchases retail installment sale and lease contracts, the extent to which Ford Credit provides wholesale financing, the sales price of the vehicles financed, the level of dealer inventories, Ford-sponsored special financing programs available exclusively through Ford Credit, and the availability of cost-effective funding for the purchase of retail installment sale and lease contracts and to provide wholesale financing
+◦
+Mix primarily measures changes in net financing margin driven by period over period changes in the composition of Ford Credit’s average managed receivables by product and by country or region
+•
+Financing Margin: 
+◦
+Financing margin variance is the period-to-period change in financing margin yield multiplied by the present period average managed receivables at prior period exchange rates. This calculation is performed at the product and country level and then aggregated. Financing margin yield equals revenue, less interest expense and scheduled depreciation for the period, divided by average managed receivables for the same period
+◦
+Financing margin changes are driven by changes in revenue and interest expense. Changes in revenue are primarily driven by the level of market interest rates, cost assumptions in pricing, mix of business, and competitive environment. Changes in interest expense are primarily driven by the level of market interest rates, borrowing spreads, and asset-liability management
+•
+Credit Loss:
+ 
+◦
+Credit loss is the change in the provision for credit losses at prior period exchange rates. For analysis purposes, management splits the provision for credit losses into net charge-offs and the change in the allowance for credit losses
+◦
+Net charge-off changes are primarily driven by the number of repossessions, severity per repossession, and recoveries. Changes in the allowance for credit losses are primarily driven by changes in historical trends in credit losses and recoveries, changes in the composition and size of Ford Credit’s present portfolio, changes in trends in historical used vehicle values, and changes in economic conditions. For additional information on the allowance for credit losses, refer to the “Critical Accounting Estimates 
+-
+ Allowance for Credit Losses” section
+•
+Lease Residual:
+ 
+◦
+Lease residual measures changes to residual performance at prior period exchange rates. For analysis purposes, management splits residual performance primarily into residual gains and losses, and the change in accumulated supplemental depreciation
+◦
+Residual gain and loss changes are primarily driven by the number of vehicles returned to Ford Credit and sold, and the difference between the auction value and the depreciated value (which includes both base and accumulated supplemental depreciation) of the vehicles sold. Changes in accumulated supplemental depreciation are primarily driven by changes in Ford Credit’s estimate of the expected auction value at the end of the lease term, and changes in the estimate of the number of vehicles that will be returned to it and sold. For additional information on accumulated supplemental depreciation, refer to the “Critical Accounting Estimates 
+-
+ Accumulated Depreciation on Vehicles Subject to Operating Leases” section
+•
+Exchange:
+◦
+Reflects changes in pre-tax results driven by the effects of converting functional currency income to U.S. dollars
+•
+Other:
+ 
+◦
+Primarily includes operating expenses, other revenue, and insurance expenses at prior period exchange rates
+◦
+Changes in operating expenses are primarily driven by salaried personnel costs, facilities costs, and costs associated with the origination and servicing of customer contracts
+◦
+In general, other revenue changes are primarily driven by changes in earnings related to market valuation adjustments to derivatives (primarily related to movements in interest rates) and other miscellaneous items
+45
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In addition, the following definitions and calculations apply to Ford Credit when used in this report:
+•
+Cash
+ (as shown on the Funding Structure, Liquidity Sources, and Leverage charts) – Cash, cash equivalents, and marketable securities, excluding amounts related to insurance activities
+•
+Securitizations
+ (as shown on the Public Term Funding Plan chart) – Public securitizations, Rule 144A offerings sponsored by Ford Credit, and widely distributed offerings by Ford Credit Canada
+•
+Term Asset-Backed Securities
+ (as shown on the Funding Structure chart) – Obligations issued in securitization transactions that are payable only out of collections on the underlying securitized assets and related enhancements
+•
+Total Debt
+ (as shown on the Leverage chart) – Debt on Ford Credit’s balance sheet. Includes debt issued in securitizations and payable only out of collections on the underlying securitized assets and related enhancements. Ford Credit holds the right to receive the excess cash flows not needed to pay the debt issued by, and other obligations of, the securitization entities that are parties to those securitization transactions
+•
+Total Net Receivables
+ (as shown on the Key Metrics and Receivables Reconciliation charts) – Includes finance receivables (retail and wholesale) sold for legal purposes and net investment in operating leases included in securitization transactions that do not satisfy the requirements for accounting sale treatment. These receivables and operating leases are reported on Ford Credit’s balance sheet and are available only for payment of the debt issued by, and other obligations of, the securitization entities that are parties to those securitization transactions; they are not available to pay the other obligations of Ford Credit or the claims of Ford Credit’s other creditors
+In 2017, Ford Credit’s full year pre-tax profit was $2.3 billion. Receivables were higher with growth globally led by retail receivables.
+Average placement FICO scores remained strong, and Ford Credit’s origination, servicing, and collection practices continued to be disciplined and consistent. The loss-to-receivables ratio of 53 basis points was up 6 basis points and within expectations.
+46
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Ford Credit’s full year 2017 pre-tax profit was $431 million higher than 2016, led primarily by receivables growth, lease residual performance, and financing margin.
+The improvement in lease residual performance was driven by higher than expected auction values.
+47
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+ALL
+ 
+OTHER
+All Other is a combination of Central Treasury Operations and Ford Smart Mobility LLC, two operating segments that did not meet the quantitative thresholds in this reporting period to qualify as reportable segments. 
+The Central Treasury Operations segment is primarily engaged in decision making for investments, risk management activities, and providing financing for the Automotive segment. Interest income (excluding interest earned on our extended service contract portfolio that is included in our Automotive segment), interest expense, gains and losses on cash equivalents and marketable securities, and foreign exchange derivatives associated with intercompany lending are included in the results of Central Treasury Operations. The underlying assets and liabilities, primarily cash and cash equivalents, marketable securities, debt, and derivatives, remain with the Automotive segment. 
+Ford Smart Mobility LLC is a subsidiary formed to design, build, grow, and invest in mobility services. Designed to compete like a start-up company, Ford Smart Mobility LLC designs and builds mobility services on its own, and collaborates with start-ups and tech companies.
+In 2017, pre-tax results for All Other were a loss of $1.1 billion, a $203 million greater loss compared with a year ago. This increase is primarily explained by higher net interest expense and Ford Smart Mobility LLC’s results.
+SPECIAL ITEMS
+Our pre-tax and tax special items were as follows:
+TAXES
+Our provision for income taxes for full year 2017 was $520 million, resulting in an effective tax rate of 6.4%, both lower than 2016, reflecting benefits for foreign tax credits expected to be realized in the foreseeable future, non-U.S. restructuring, and the impact of the Tax Cuts and Jobs Act of 2017. 
+Our full year 2017 adjusted effective tax rate, which excludes special items, was 15.3%, reflecting the same benefits from foreign tax credits mentioned above.
+48
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+RESULTS OF OPERATIONS - 2016
+TOTAL COMPANY
+Net income attributable to Ford. 
+The chart below shows our net income attributable to Ford for full year 2016:
+Net income attributable to Ford for full year 2016 was $4.6 billion or $1.15 diluted earnings per share of Common and Class B Stock, a decrease of $2.8 billion or $0.69 per share compared with 2015. Full year 2016 pre-tax results of our Automotive segment, Financial Services segment, All Other, and Special Items, as well as Taxes are discussed in the following sections in “Results of Operations - 2016.”
+Revenue. 
+Company revenue for full year 2016 was $151.8 billion, $2.2 billion higher than a year ago. 
+Cost of sales 
+and
+ Selling, administrative, and other expenses 
+for the full year 2016 were $137.2 billion, an increase of about $1.9 billion compared with 2015. The detail for the change is shown below (in billions):
+ 
+ 
+Lower/(Higher)
+Volume and mix, exchange, and other
+ 
+$
+(0.1
+)
+Contribution costs
+ 
+ 
+Material excluding commodities
+ 
+(0.3
+)
+Commodities
+ 
+0.9
+Warranty and other
+ 
+(0.4
+)
+Structural costs
+ 
+(1.5
+)
+Special items
+ 
+(0.5
+)
+Total
+ 
+$
+(1.9
+)
+49
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Equity. 
+At December 31, 2016, total equity attributable to Ford was $29.2 billion, an increase of $0.5 billion compared with December 31, 2015. The detail for this change is shown below (in billions):
+ 
+Increase/
+(Decrease)
+Net income
+$
+4.6
+Dividends
+(3.4
+)
+Other comprehensive income
+(0.8
+)
+Compensation-related equity issuances
+0.2
+Treasury stock share repurchases
+(0.1
+)
+Total
+$
+0.5
+ 
+The chart below shows our full year 2016 total Company adjusted pre-tax results and pre-tax results of our Automotive segment by regional business unit, our Financial Services segment, and All Other, which is mainly net interest expense. 
+ 
+Our total Company adjusted pre-tax profit for full year 2016 was $10.4 billion, or $1.76 of adjusted earnings per share of Common and Class B Stock, a decrease of $425 million or $0.17 per share compared with 2015. Our total Company adjusted pre-tax profit consisted of our second-best Automotive segment profit of $9.4 billion, a solid profit of $1.8 billion in the Financial Services segment, and a loss of $867 million in All Other.
+Automotive results were driven by North America, a record profit in Europe, and the second-best profit in Asia Pacific.
+In total, our Automotive operations outside North America delivered a full year profit of $421 million, $198 million higher than in 2015. 
+50
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+AUTOMOTIVE SEGMENT
+The charts on the following pages detail full year 2016 key metrics and the change in full year 2016 pre-tax results compared with full year 2015 by causal factor for our Automotive segment and its business units — North America, South America, Europe, Middle East & Africa, and Asia Pacific. 
+Shown above are the key financial metrics for our Automotive segment for full year 2016. Wholesales and revenue were about the same as 2015 with all other metrics down, consistent with our expectations for the year. 
+Global industry volume, estimated at 91.4 million units, was up 3.2 million units or 4%. The increase was driven by industry gains in Asia Pacific, Europe, and North America.
+Global market share was down one-tenth of a percentage point driven by lower market share in North America and South America. Market share was flat in Europe and higher in Middle East & Africa and Asia Pacific. 
+Our Automotive operating margin was 6.7% and pre-tax profit was $9.4 billion. Both metrics were the second-best for a full year and only slightly lower than our record performance in 2015. 
+51
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Shown above are the factors that contributed to the $146 million decline in full year 2016 Automotive segment pre-tax profit. The lower profit was more than explained by higher warranty costs, including about $600 million for the door latch recall we announced in the third quarter of 2016. 
+Market factors were favorable, driven by strong mix in all regions except South America. This more than offset unfavorable dealer stock changes which reflected stock reductions this year compared to increases in 2015 in North America, Europe, and Asia Pacific. 
+52
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+North America generated a full year 2016 pre-tax profit of $9 billion with an operating margin of 9.7%. 
+North America industry, at 21.8 million units, was up 300,000 units, reflecting increases in Mexico, the United States, and Canada. U.S. industry, at 17.9 million units, was up 100,000 units.
+ 
+Our North America market share was down one-tenth of a percentage point, with U.S. share down by one-tenth of a point to 14.6%. The decrease was driven by lower retail sales, mainly cars. F-Series retail share was a partial offset, improving two-tenths from 2015. 
+Included in North America’s profit is about $600 million for the door latch recall we announced in the third quarter of 2016, which negatively impacted North America’s operating margin by six-tenths of a percentage point.
+53
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+North America’s full year pre-tax 2016 profit was $344 million lower than 2015 driven by unfavorable stock changes and higher recall costs. 
+The unfavorable stock changes reflect decreases in dealer stock this year compared to increases in 2015 when we were building F-150 stock after the Kansas City plant launch. It also reflects actions to align production to demand for several vehicles.
+The higher product costs reflect primarily the impact of our first major refresh of the Super Duty. 
+The non-repeat of 2015’s one-time ratification bonus related to the UAW agreement was a partial offset. 
+Within the United States, average retail transaction prices were $1,300 per vehicle higher compared to 2015, more than double the industry average increase. (Average retail transaction prices are based on J.D. Power and Associates PIN data). Our incentives were up as a percent of revenue, but less than the industry average.
+54
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+All full year 2016 key metrics were lower than 2015, reflecting the difficult external environment. 
+Industry volume for the region, at 3.7 million units, was 500,000 units lower than 2015 due to Brazil.
+Our market share for the region, at 8.8%, was down eight-tenths of a percentage point, reflecting our continued focus on optimizing more profitable share amid higher industry discounting.
+55
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+South America’s full year 2016 loss was $277 million greater than in 2015. This was more than explained by the unfavorable effects of high local inflation and weaker local currencies exceeding higher net pricing and favorable cost performance.
+56
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Europe delivered a record full year profit of $1.2 billion and a record operating margin of 4.2% in 2016, both up sharply from 2015. 
+Europe industry volume, at 20.1 million units, was 5% higher than 2015. 
+Europe’s market share, at 7.7%, was unchanged from 2015.
+57
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Europe’s full year 2016 pre-tax profit improved $946 million from 2015. This was driven by favorable mix, reflecting increasing demand for our higher trim series across all major vehicle lines, and improved cost performance, reflecting our continued focus on material cost reductions. Improved results in Russia also contributed to Europe’s favorable year-over-year profit improvement.
+58
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Middle East & Africa’s operating margin and pre-tax results in 2016 were down sharply from 2015, reflecting difficult external conditions resulting in lower volume and unfavorable exchange, primarily the South African rand. 
+Industry volume for the region, at 3.6 million units, was down 700,000 units from 2015. Lower industry volume was the primary driver in the 14% reduction in our wholesale volume. Our market share for the region was 4.5%, up one-tenth of a percentage point. 
+59
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2016, Asia Pacific generated its second-best full year pre-tax profit.
+Wholesale volume increased by 10% while revenue from consolidated operations was up 12%. 
+ Asia Pacific industry was 42.1 million units, up 3.0 million units from 2015, primarily explained by a 2.9 million unit increase in China industry volume, estimated at 26.4 million units. The increase was driven by the government purchase tax incentive for vehicles with engine displacements of 1.6 liters or lower.
+Our Asia Pacific market share was 3.8%, up two-tenths of a percentage point. The improvement in share was driven by new product introductions, including Taurus, Edge, Lincoln MKX, and Lincoln MKZ.
+Our China joint ventures contributed $1.4 billion to Asia Pacific’s pre-tax profit, reflecting our equity share of the unconsolidated JVs’ after-tax earnings; this was $75 million lower than in 2015. Our China joint ventures’ net income margin was 14.6%, a reduction of 1 percentage point from 2015. The decline in margin reflects negative industry pricing in China and a higher mix of vehicles with engine displacement of 1.6 liters or lower. 
+60
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Asia Pacific’s full year 2016 profit was $627 million, down $138 million from 2015, reflecting lower net pricing, adverse exchange effects (mainly a weaker Chinese renminbi), and unfavorable cost performance.
+Lower net pricing in 2016 compared to 2015 reflected continued negative pricing trends in China.
+Unfavorable cost performance was driven by cost increases to support higher volumes and continued investment for future product and regulatory actions. The investments in structural cost were offset partially by our continued focus on material cost efficiencies.
+Volume and mix were up reflecting higher industry volume in China and improved mix from new product launches.
+61
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+FINANCIAL SERVICES SEGMENT
+Ford Credit’s receivables in 2016 were higher than 2015, in line with expectations, and while full year pre-tax profit was lower, it remained solid at $1.9 billion. Portfolio performance remained robust, despite higher LTRs. Origination, servicing, and collection practices remained disciplined and consistent.
+62
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Ford Credit’s lower full year 2016 pre-tax profit is primarily explained by unfavorable lease residual performance and credit losses. Favorable volume and mix, driven by growth in consumer and non-consumer finance receivables globally and operating leases in North America, was a partial offset. Lease residual performance primarily reflects higher depreciation in North America as we expect lower auction values in the future. Credit loss performance primarily reflects higher charge-offs in North America.
+63
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+ALL
+ 
+OTHER
+Our full year 2016 All Other pre-tax results were a loss of $867 million, a $71 million higher loss compared with 2015. This increase is more than explained by higher net interest expense, offset partially by lower net losses on cash equivalents and marketable securities.
+SPECIAL ITEMS
+Our pre-tax and tax special items were as follows:
+TAXES
+Our provision for income taxes for full year 2016 was $2.2 billion, resulting in an effective tax rate of 32.2%. 
+Our full year 2016 adjusted effective tax rate, which excludes special items, was 31.9%. 
+64
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+LIQUIDITY AND CAPITAL RESOURCES
+Automotive Segment
+Liquidity
+. One of our key priorities is to maintain a strong balance sheet, while at the same time having resources available to invest in and grow our business. Based on our planning assumptions, we believe we have sufficient liquidity and capital resources to continue to invest in new products and services that customers want and value, transform and grow our business, pay our debts and obligations as and when they come due, pay a sustainable regular dividend at the current level, and provide protection within an uncertain global economic environment.
+Our key balance sheet metrics include total cash, cash equivalents, and marketable securities (collectively “Automotive cash”), Automotive liquidity, which includes Automotive cash and total available committed credit lines, and cash net of debt.
+ 
+At December 31, 2017, we had $26.5 billion of Automotive cash, of which about 90% was held by consolidated entities domiciled in the United States. We target to have an average ongoing Automotive cash balance of about $20 billion. We expect to have periods when we will be above or below this amount due to (i) future cash flow expectations, such as for investments in future opportunities, capital investments, debt maturities, pension contributions, or restructuring requirements, (ii) short-term timing differences, and (iii) changes in the global economic environment. 
+Our Automotive cash investments primarily include U.S. Department of Treasury obligations, federal agency securities, bank time deposits with investment-grade institutions, corporate investment-grade securities, commercial paper rated A-1/P-1 or higher, and debt obligations of a select group of non-U.S. governments, non-U.S. governmental agencies, and supranational institutions. The average maturity of these investments is approximately one year, and is adjusted based on market conditions and liquidity needs. We monitor our Automotive cash levels and average maturity on a daily basis.
+65
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In addition to our target Automotive cash balance, we also target to maintain a corporate credit facility, discussed below, for our Automotive business of about $10 billion to protect against exogenous shocks. We assess the appropriate long-term target for total Automotive liquidity, which includes Automotive cash and the corporate credit facility, to be about $30 billion, which is an amount we believe is sufficient to support our business priorities and to protect our business. At December 31, 2017, we had $37.4 billion of Automotive liquidity. Our Automotive cash and Automotive liquidity targets could be reduced over time based on improved operating performance and changes in our risk profile.
+Changes in Automotive Cash.
+ Changes in Automotive cash are summarized below:
+In managing our Automotive business, we classify changes in Automotive cash into operating and other items. Operating items include: Automotive segment pre-tax profits, capital spending, depreciation and tooling amortization, changes in working capital, and all other and timing differences. Non-operating items include: separation payments, transactions with other segments, acquisitions and divestitures, changes in Automotive debt, contributions to funded pension plans, and shareholder distributions.
+Automotive operating cash flow was $3.9 billion in 2017, more than explained by Automotive segment pre-tax profits. Automotive total cash outflow of $1 billion in 2017 includes $1.4 billion of funded pension contributions and $2.7 billion of shareholder distributions.
+Capital spending was $7 billion in 2017 and is projected to be about $7.5 billion in 2018. Based on expected cash flows and the identification of additional opportunities for profitable growth, the ongoing amount of capital spending to support product development, growth, restructuring, and infrastructure is expected to be about $8 billion annually through 2021. 
+66
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+With respect to “Changes in working capital,” in general we carry relatively low Automotive segment trade receivables compared with our trade payables because the majority of our Automotive wholesales are financed (primarily by Ford Credit) immediately upon sale of vehicles to dealers, which generally occurs shortly after being produced. In addition, our inventories are lean because we build to order, not for inventory. In contrast, our Automotive trade payables are based primarily on industry-standard production supplier payment terms generally ranging between 30 days to 45 days. As a result, our cash flow tends to improve as wholesale volumes increase, but can deteriorate significantly when wholesale volumes drop sharply. These working capital balances generally are subject to seasonal changes that can impact cash flow. For example, we typically experience cash flow timing differences associated with inventories and payables due to our annual summer and December shutdown periods, when production, and therefore inventories and wholesale volumes, are usually at their lowest levels, while payables continue to come due and be paid. The net impact of this typically results in cash outflows from changes in our working capital balances during these shutdown periods.
+Available Credit Lines
+. Total committed Automotive credit lines at December 31, 2017 were $12.1 billion, consisting of $10.4 billion of our corporate credit facility and $1.7 billion of local credit facilities available to non-U.S. Automotive affiliates. At December 31, 2017, the utilized portion of the corporate credit facility was about $35 million, representing amounts utilized for letters of credit. At December 31, 2017, the utilized portion of the local credit facilities was about $1.1 billion.
+Lenders under our corporate credit facility have commitments to us totaling $13.4 billion, with 75% of the commitments maturing on April 30, 2022 and 25% of the commitments maturing on April 30, 2020. We have allocated $3 billion of commitments to Ford Credit on an irrevocable and exclusive basis to support its liquidity. Any borrowings by Ford Credit under the corporate credit facility would be guaranteed by us.
+The corporate credit facility is unsecured and free of material adverse change conditions to borrowing, restrictive financial covenants (for example, interest or fixed charge coverage ratio, debt-to-equity ratio, and minimum net worth requirements), and credit rating triggers that could limit our ability to obtain funding. The corporate credit facility contains a liquidity covenant that requires us to maintain a minimum of $4 billion in aggregate of domestic cash, cash equivalents, and loaned and marketable securities and/or availability under the facility. If our senior, unsecured, long-term debt does not maintain at least two investment grade ratings from Fitch, Moody’s, and S&P (each as defined under “Credit Ratings” below), the guarantees of certain subsidiaries will be required.
+Debt. 
+Total Automotive debt at December 31, 2017 was $15.9 billion, unchanged from December 31, 2016. 
+U.S. Department of Energy (“DOE”) Advanced Technology Vehicle Manufacturer (“ATVM”) Incentive Program
+. See 
+Note 18
+ of the Notes to the Financial Statements for information regarding the ATVM loan.
+Leverage. 
+We manage Automotive debt levels with a leverage framework to maintain strong, investment grade credit ratings through a normal business cycle. The leverage framework includes a ratio of Automotive debt, underfunded pension liabilities, operating leases, and other adjustments, divided by Automotive income before income tax, adjusted for depreciation, amortization, interest expense on Automotive debt, and other adjustments. Ford Credit’s leverage is described in the Liquidity - Financial Services section of Item 7. Ford Credit is self-funding and its debt, which is used to fund its operations, is separate from our Automotive debt.
+67
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Financial Services Segment
+Ford Credit
+Funding Overview.
+ Ford Credit’s primary funding and liquidity objective is to be well capitalized with a strong, investment grade balance sheet and ample liquidity to support its financing activities and growth under a variety of market conditions, including short-term and long-term market disruptions. Ford Credit’s funding strategy remains focused on diversification, and it plans to continue accessing a variety of markets, channels, and investors. 
+Ford Credit’s liquidity profile continues to be diverse, robust, and focused on maintaining liquidity levels that meet its business and funding requirements. Ford Credit annually stress tests its balance sheet and liquidity to ensure that it continues to meet its financial obligations through economic cycles.
+Funding Sources.
+ Ford Credit’s funding sources include primarily unsecured debt and securitization transactions (including other structured financings). Ford Credit issues both short-term and long-term debt that is held by both institutional and retail investors, with long-term debt having an original maturity of more than 12 months. Ford Credit sponsors a number of securitization programs that can be structured to provide both short-term and long-term funding through institutional investors in the United States and international capital markets.
+Ford Credit obtains short-term unsecured funding from the sale of floating rate demand notes under its Ford Interest Advantage program and by issuing unsecured commercial paper in the United States and other international markets. At December 31, 2017, the principal amount outstanding of Ford Interest Advantage notes, which may be redeemed at any time at the option of the holders thereof without restriction, was $5.5 billion. At December 31, 2017, the principal amount outstanding of Ford Credit’s unsecured commercial paper was $4.9 billion, which primarily represents issuance under its commercial paper program in the United States. Ford Credit maintains multiple sources of readily available liquidity to fund the payment of its unsecured short-term debt obligations.
+Funding Portfolio. 
+The chart below shows the trends in funding for Ford Credit’s managed receivables:
+Managed receivables of $151 billion as of December 31, 2017 were funded primarily with term debt and term asset-backed securities. Securitized funding as a percent of managed receivables was 35%.
+68
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Ford Credit expects the mix of securitized funding to remain around 35%. The calendarization of the funding plan will result in quarterly fluctuations of the securitized funding percentage.
+Public Term Funding Plan.
+ The chart below shows Ford Credit’s issuances for full-year 2015, 2016, and 2017, and its planned issuances for full-year 2018, excluding short-term funding programs:
+In 2017, Ford Credit completed $32 billion of public term funding. For 2018, Ford Credit projects full-year public term funding in the range of $27 billion to $33 billion. Ford Credit’s total unsecured public term funding plan is categorized by currency of issuance. Ford Credit plans to issue its euro-denominated debt from the United States. Through February 7, 2018, Ford Credit has completed $4.3 billion of public term issuances. 
+69
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Liquidity.
+ The chart below shows Ford Credit’s liquidity sources and utilization: 
+Ford Credit’s liquidity available for use will fluctuate quarterly based on factors including near-term debt maturities, receivable growth, and timing of funding transactions. Ford Credit targets liquidity of at least $25 billion. At December 31, 2017, Ford Credit’s liquidity available for use was $29.5 billion, $2.5 billion higher than year-end 2016. 
+Ford Credit’s sources of liquidity include cash, committed asset-backed facilities, unsecured credit facilities, and the corporate credit facility allocation.
+Ford Credit’s balance sheet is inherently liquid because of the short-term nature of its finance receivables, investment in operating leases, and cash. Ford Credit ensures its cumulative debt maturities have a longer tenor than its cumulative asset maturities. This positive maturity profile is intended to provide Ford Credit with additional liquidity after all of its assets have been funded. 
+70
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Leverage. 
+ Ford Credit uses leverage, or the debt-to-equity ratio, to make various business decisions, including evaluating and establishing pricing for finance receivable and operating lease financing, and assessing its capital structure.
+The chart below shows the calculation of Ford Credit’s financial statement leverage and managed leverage:
+Ford Credit believes that managed leverage is useful to its investors because it reflects the way Ford Credit manages its business. Ford Credit deducts cash, cash equivalents, and marketable securities (excluding amounts related to insurance activities) because they generally correspond to excess debt beyond the amount required to support its operations and amounts to support on-balance sheet securitization transactions. Ford Credit makes derivative accounting adjustments to its assets, debt, and equity positions to reflect the impact of interest rate instruments Ford Credit uses in connection with its term-debt issuances and securitization transactions. The derivative accounting adjustments related to these instruments vary over the term of the underlying debt and securitized funding obligations based on changes in market interest rates. Ford Credit generally repays its debt obligations as they mature. As a result, Ford Credit excludes the impact of these derivative accounting adjustments on both the numerator and denominator in order to exclude the interim effects of changes in market interest rates
+.
+Ford Credit plans its managed leverage by considering prevailing market conditions and the risk characteristics of its business. At December 31, 2017, Ford Credit’s financial statement leverage was 8.7:1, and managed leverage was 8.0:1. Ford Credit targets managed leverage in the range of 8:1 to 9:1.
+71
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Total Company
+Pension Plan Contributions and Strategy. 
+Our strategy is to reduce the risk of our funded defined benefit pension plans, including minimizing the volatility of the value of our pension assets relative to pension liabilities and the need for unplanned use of capital resources to fund the plans. The strategy reduces balance sheet, cash flow, and income exposures and, in turn, reduces our risk profile. We have made significant progress in implementing this strategy over the last several years. For example, we have limited liability growth by closing our funded plans to new participants and have reduced plan deficits through discretionary contributions. Going forward, we expect to:
+•
+Limit our pension contributions to offset ongoing service cost or meet regulatory requirements, if any;
+•
+Continue progressively re-balancing assets to more fixed income investments, with a target asset allocation of about 80% fixed income investments and 20% growth assets, which will provide a better matching of plan assets to the characteristics of the liabilities, thereby reducing our net exposure; and
+•
+Evaluate strategic actions to reduce pension liabilities, such as plan design changes, curtailments, or settlements
+Worldwide, our defined benefit pension plans were underfunded by $6.6 billion at December 31, 2017, an improvement of $2.3 billion from December 31, 2016, primarily as a result of asset returns, demographics, and contributions offsetting lower discount rates. Of the $6.6 billion underfunded status at year-end 2017, $6.5 billion, or about 98%, is associated with our unfunded plans. These are “pay as you go,” with benefits paid from general Company cash. These unfunded plans primarily include certain plans in Germany, and U.S. defined benefit plans for senior management.
+The U.S. weighted-average discount rate decreased 43 basis points to 3.60% at year-end 2017 from 4.03% at year-end 2016. The non-U.S. weighted average discount rate decreased 11 basis points to 2.33% at year-end 2017 from 2.44% at year-end 2016.
+Asset returns in 2017 for our U.S. plans were 13.4%, reflecting fixed income gains as long-term interest rates fell. The fixed income mix in our U.S. plans at year-end 2017 was 76%, one percentage point higher than year-end 2016. Asset returns for our non-U.S. plans were 4.5%, reflecting fixed income gains offset by unfavorable exchange. The fixed income mix in our non-U.S. plans at year-end 2017 was 80%, four percentage points higher than year-end 2016. 
+72
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+In 2017, we contributed $1.4 billion (most of which were mandatory contributions) to our global funded pension plans, an increase of $200 million compared with 2016. The contributions in 2017 included a pull-ahead of about $500 million of 2018 planned funding into the fourth quarter of 2017 to achieve a cash tax benefit. As a result of this pull-ahead, during 2018, we expect to contribute about $500 million (most of which are mandatory contributions) from Automotive cash to our global funded pension plans. We also expect to make about $350 million of benefit payments to participants in unfunded plans, for a combined total of $850 million. Based on current assumptions and regulations, we do not expect to have a legal requirement to fund our major U.S. plans in 2018. After 2018, we expect contributions to our global funded plans of about $1 billion per year, limited to ongoing service cost. Our global funded plans are now fully funded in aggregate, which is an important milestone demonstrating the effectiveness of our de-risking strategy and our commitment to a strong balance sheet.
+For a detailed discussion of our pension plans, see 
+Note 17
+ of the Notes to the Financial Statements.
+Return on Invested Capital. 
+We analyze total company performance using a Return on Invested Capital (“ROIC”) financial metric based on an after-tax rolling five-year average, which we believe is appropriate given our industry’s product and investment cycles. The following table contains the calculation of our ROIC for the years shown: 
+73
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+CREDIT RATINGS
+ 
+Our short-term and long-term debt is rated by four credit rating agencies designated as nationally recognized statistical rating organizations (“NRSROs”) by the U.S. Securities and Exchange Commission:
+•
+DBRS Limited (“DBRS”);
+•
+Fitch, Inc. (“Fitch”);
+•
+Moody’s Investors Service, Inc. (“Moody’s”); and
+•
+Standard & Poor’s Ratings Services, a division of McGraw Hill Financial (“S&P”)
+In several markets, locally-recognized rating agencies also rate us. A credit rating reflects an assessment by the rating agency of the credit risk associated with a corporate entity or particular securities issued by that entity. Rating agencies’ ratings of us are based on information provided by us and other sources. Credit ratings are not recommendations to buy, sell, or hold securities, and are subject to revision or withdrawal at any time by the assigning rating agency. Each rating agency may have different criteria for evaluating company risk and, therefore, ratings should be evaluated independently for each rating agency.
+The following rating actions were taken by these NRSROs since the filing of our Quarterly Report on Form 10-Q for the quarter ended September 30, 2017:
+•
+On January 30, 2018, Moody’s revised the outlook to negative from stable for Ford and Ford Credit and affirmed their ratings.
+The following chart summarizes certain of the credit ratings and outlook presently assigned by these four NRSROs:
+ 
+NRSRO RATINGS
+ 
+Ford
+ 
+Ford Credit
+ 
+NRSROs
+ 
+Issuer
+Default / 
+Corporate / 
+Issuer Rating
+ 
+Long-Term Senior Unsecured
+ 
+Outlook / Trend
+ 
+Long-Term Senior Unsecured
+ 
+Short-Term
+Unsecured
+ 
+Outlook / Trend
+ 
+Minimum Long-Term Investment Grade Rating
+DBRS
+BBB
+ 
+BBB
+ 
+Stable
+ 
+BBB
+ 
+R-2M
+ 
+Stable
+ 
+BBB (low)
+Fitch
+BBB
+ 
+BBB
+ 
+Stable
+ 
+BBB
+ 
+F2
+ 
+Stable
+ 
+BBB-
+Moody’s
+N/A
+ 
+Baa2
+ 
+Negative
+ 
+Baa2
+ 
+P-2
+ 
+Negative
+ 
+Baa3
+S&P 
+BBB
+ 
+BBB
+ 
+Stable
+ 
+BBB
+ 
+A-2
+ 
+Stable
+ 
+BBB-
+74
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2018 MAJOR EXTERNAL FACTORS ASSUMPTIONS
+Based on the current environment, we have assumed the following for 2018:
+We have assumed the following industry volumes:
+•
+U.S. volume in the low-17 million unit range, including medium-heavy trucks, slightly lower than 2017;
+•
+Brazil volume in the mid-2 million unit range, up roughly 20 percent from 2017;
+•
+Total Europe volume in the low-21 million unit range, up slightly from 2017; and
+•
+China volume in the mid-28 million units range, up slightly from 2017
+We expect prices of most key metals to rise in 2018 and remain above the 10-year historical mean. We also expect continued headwinds from currency exchange rates.
+75
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+PRODUCTION VOLUMES
+Our full year 2017 production volumes and first quarter 2018 forecast production volumes for our Automotive business units are as follows:
+76
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+OUTLOOK
+2018 Company Guidance
+Based on the current economic environment, our Company guidance for 2018 includes the following:
+We expect Company revenue to be about flat to up modestly as favorable Company-specific drivers more than offset slightly lower volumes in the United States.
+We expect adjusted EPS in the range of $1.45 to $1.70. The low end of the range reflects the normal volatility we could see from recalls and further pressure from exchange and commodity prices. It also recognizes potential challenges in fully delivering the recovery actions we have developed and deployed to offset the adverse year-over-year impact of commodities and exchange. We also expect:
+•
+Automotive profit to be flat to lower than in 2017 with continued headwinds from commodities and exchange, and higher market factors driven by mix and net pricing;
+•
+Mobility to have a higher loss due to increased investments in autonomous vehicles and mobility-related capabilities and services; and
+•
+Ford Credit profit to remain strong but lower than 2017 due to adverse financing margin from interest rates and derivative revaluation. 
+We expect an adjusted effective tax rate in 2018 of about 15%, which is similar to 2017. 
+We expect to generate positive Company operating cash flow, though lower than 2017, driven by adverse working capital and unfavorable timing and other differences.
+77
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Cautionary Note on Forward-Looking Statements
+Statements included or incorporated by reference herein may constitute “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are based on expectations, forecasts, and assumptions by our management and involve a number of risks, uncertainties, and other factors that could cause actual results to differ materially from those stated, including the following factors:
+•
+Ford’s long-term competitiveness depends on the successful execution of fitness actions;
+•
+Industry sales volume, particularly in the United States, Europe, or China, could decline if there is a financial crisis, recession, or significant geopolitical event;
+•
+Ford’s new and existing products and mobility services are subject to market acceptance;
+•
+Ford’s results are dependent on sales of larger, more profitable vehicles, particularly in the United States;
+•
+Ford may face increased price competition resulting from industry excess capacity, currency fluctuations, or other factors;
+•
+Fluctuations in commodity prices, foreign currency exchange rates, and interest rates can have a significant effect on results;
+•
+With a global footprint, Ford’s results could be adversely affected by economic, geopolitical, protectionist trade policies, or other events;
+•
+Ford’s production, as well as Ford’s suppliers’ production, could be disrupted by labor disputes, natural or man-made disasters, financial distress, production difficulties, or other factors; 
+•
+Ford’s ability to maintain a competitive cost structure could be affected by labor or other constraints;
+•
+Pension and other postretirement liabilities could adversely affect Ford’s liquidity and financial condition;
+•
+Economic and demographic experience for pension and other postretirement benefit plans (e.g., discount rates or investment returns) could be worse than Ford has assumed; 
+•
+Ford’s vehicles could be affected by defects that result in delays in new model launches, recall campaigns, or increased warranty costs;
+•
+Safety, emissions, fuel economy, and other regulations affecting Ford may become more stringent;
+•
+Ford could experience unusual or significant litigation, governmental investigations, or adverse publicity arising out of alleged defects in products, perceived environmental impacts, or otherwise;
+•
+Ford’s receipt of government incentives could be subject to reduction, termination, or clawback;
+•
+Operational systems, security systems, and vehicles could be affected by cyber incidents;
+•
+Ford Credit’s access to debt, securitization, or derivative markets around the world at competitive rates or in sufficient amounts could be affected by credit rating downgrades, market volatility, market disruption, regulatory requirements, or other factors;
+•
+Ford Credit could experience higher-than-expected credit losses, lower-than-anticipated residual values, or higher-than-expected return volumes for leased vehicles;
+•
+Ford Credit could face increased competition from banks, financial institutions, or other third parties seeking to increase their share of financing Ford vehicles; and
+•
+Ford Credit could be subject to new or increased credit regulations, consumer or data protection regulations, or other regulations.
+We cannot be certain that any expectation, forecast, or assumption made in preparing forward-looking statements will prove accurate, or that any projection will be realized. It is to be expected that there may be differences between projected and actual results. Our forward-looking statements speak only as of the date of their initial issuance, and we do not undertake any obligation to update or revise publicly any forward-looking statement, whether as a result of new information, future events, or otherwise. For additional discussion, see “Item 1A. Risk Factors” above. 
+78
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+NON-GAAP FINANCIAL MEASURE RECONCILIATIONS
+The following charts show our Non-GAAP financial measure reconciliations for: Adjusted Pre-Tax Profit, Adjusted Earnings Per Share, Adjusted Effective Tax Rate, and Ford Credit Managed Receivables. The GAAP reconciliation for Ford Credit Managed Leverage can be found in the Financial Services Segment section of “Liquidity and Capital Resources.”
+79
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+80
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2017 SUPPLEMENTAL FINANCIAL INFORMATION
+The tables below provide supplemental consolidating financial information. The data is presented by our reportable segments, Automotive and Financial Services. All Other, Special Items, and Adjustments include our operating segments that did not meet the quantitative threshold to qualify as a reportable segment, special items (which primarily consists of our pension and OPEB remeasurement gains and losses), eliminations of intersegment transactions, and deferred tax netting. 
+Selected Income Statement Information. 
+The following table provides supplemental income statement information by segment (in millions):
+ 
+ 
+For the year ended December 31, 2017
+ 
+ 
+Automotive
+ 
+Financial
+Services
+ 
+All Other, Special Items, & Adjustments
+ 
+Consolidated
+Total revenues
+ 
+$
+145,653
+ 
+$
+11,113
+ 
+$
+10
+ 
+$
+156,776
+Total costs and expenses
+ 
+142,268
+ 
+9,104
+ 
+591
+ 
+151,963
+Interest expense on Automotive debt
+ 
+—
+ 
+—
+ 
+1,133
+ 
+1,133
+Other income/(loss), net
+ 
+2,705
+ 
+207
+ 
+355
+ 
+3,267
+Equity in net income of affiliated companies
+ 
+1,169
+ 
+32
+ 
+—
+ 
+1,201
+Income/(loss) before income taxes
+ 
+7,259
+ 
+2,248
+ 
+(1,359
+)
+ 
+8,148
+Provision for/(Benefit from) income taxes
+ 
+2,365
+ 
+(696
+)
+ 
+(1,149
+)
+ 
+520
+Net income/(Loss)
+ 
+4,894
+ 
+2,944
+ 
+(210
+)
+ 
+7,628
+Less: Income/(Loss) attributable to noncontrolling interests
+26
+ 
+—
+ 
+—
+ 
+26
+Net income/(Loss) attributable to Ford Motor Company
+$
+4,868
+ 
+$
+2,944
+ 
+$
+(210
+)
+ 
+$
+7,602
+81
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Selected Balance Sheet Information. 
+The following tables provide supplemental balance sheet information by segment (in millions):
+ 
+ 
+December 31, 2017
+Assets
+ 
+Automotive
+ 
+Financial
+Services
+ 
+All Other & Adjustments
+ 
+Consolidated
+Cash and cash equivalents
+ 
+$
+8,930
+ 
+$
+9,558
+ 
+$
+4
+ 
+$
+18,492
+Marketable securities
+ 
+17,554
+ 
+2,881
+ 
+—
+ 
+20,435
+Financial Services finance receivables, net
+ 
+—
+ 
+52,210
+ 
+—
+ 
+52,210
+Trade and other receivables, less allowances
+ 
+4,049
+ 
+6,548
+ 
+2
+ 
+10,599
+Inventories
+ 
+10,277
+ 
+—
+ 
+—
+ 
+10,277
+Other assets
+ 
+2,631
+ 
+1,258
+ 
+—
+ 
+3,889
+Receivable from other segments
+ 
+57
+ 
+1,948
+ 
+(2,005
+)
+ 
+—
+ Total current assets
+ 
+43,498
+ 
+74,403
+ 
+(1,999
+)
+ 
+115,902
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Financial Services finance receivables, net
+ 
+—
+ 
+56,182
+ 
+—
+ 
+56,182
+Net investment in operating leases
+ 
+1,574
+ 
+26,661
+ 
+—
+ 
+28,235
+Net property
+ 
+35,133
+ 
+177
+ 
+17
+ 
+35,327
+Equity in net assets of affiliated companies
+ 
+2,984
+ 
+101
+ 
+—
+ 
+3,085
+Deferred income taxes
+ 
+13,367
+ 
+247
+ 
+(2,641
+)
+ 
+10,973
+Other assets
+ 
+6,329
+ 
+1,702
+ 
+73
+ 
+8,104
+Receivable from other segments
+ 
+—
+ 
+865
+ 
+(865
+)
+ 
+—
+ Total assets
+ 
+$
+102,885
+ 
+$
+160,338
+ 
+$
+(5,415
+)
+ 
+$
+257,808
+Liabilities
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Payables
+ 
+$
+22,115
+ 
+$
+1,162
+ 
+$
+5
+ 
+$
+23,282
+Other liabilities and deferred revenue
+ 
+18,278
+ 
+1,403
+ 
+16
+ 
+19,697
+Automotive debt payable within one year
+ 
+3,356
+ 
+—
+ 
+—
+ 
+3,356
+Financial Services debt payable within one year
+ 
+—
+ 
+48,265
+ 
+—
+ 
+48,265
+Payable to other segments
+ 
+1,945
+ 
+—
+ 
+(1,945
+)
+ 
+—
+ Total current liabilities
+ 
+45,694
+ 
+50,830
+ 
+(1,924
+)
+ 
+94,600
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Other liabilities and deferred revenue
+ 
+23,602
+ 
+1,107
+ 
+2
+ 
+24,711
+Automotive long-term debt 
+ 
+12,575
+ 
+—
+ 
+—
+ 
+12,575
+Financial Services long-term debt 
+ 
+—
+ 
+90,091
+ 
+—
+ 
+90,091
+Deferred income taxes
+ 
+155
+ 
+3,301
+ 
+(2,641
+)
+ 
+815
+Payable to other segments
+ 
+853
+ 
+—
+ 
+(853
+)
+ 
+—
+ Total liabilities
+ 
+$
+82,879
+ 
+$
+145,329
+ 
+$
+(5,416
+)
+ 
+$
+222,792
+82
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Selected Cash Flow Information. 
+The following tables provide supplemental cash flow information by segment (in millions):
+ 
+ 
+For the year ended December 31, 2017
+Cash flows from operating activities
+ 
+Automotive
+ 
+Financial
+Services
+ 
+All Other & Adjustments
+ 
+Consolidated
+Net income
+ 
+$
+4,894
+ 
+$
+2,944
+ 
+$
+(210
+)
+ 
+$
+7,628
+Depreciation and tooling amortization
+ 
+4,963
+ 
+4,159
+ 
+—
+ 
+9,122
+Other amortization
+ 
+134
+ 
+(803
+)
+ 
+—
+ 
+(669
+)
+Provision for credit and insurance losses
+ 
+6
+ 
+711
+ 
+—
+ 
+717
+Pension and OPEB expense/(income)
+ 
+(608
+)
+ 
+—
+ 
+—
+ 
+(608
+)
+Equity investment (earnings)/losses in excess of dividends 
+received
+ 
+271
+ 
+(31
+)
+ 
+—
+ 
+240
+Foreign currency adjustments
+ 
+(395
+)
+ 
+(8
+)
+ 
+—
+ 
+(403
+)
+Net (gain)/loss on changes in investments in affiliates
+ 
+(7
+)
+ 
+—
+ 
+—
+ 
+(7
+)
+Stock compensation
+ 
+233
+ 
+10
+ 
+3
+ 
+246
+Net change in wholesale and other receivables
+ 
+—
+ 
+(836
+)
+ 
+—
+ 
+(836
+)
+Provision for deferred income taxes
+ 
+651
+ 
+(883
+)
+ 
+—
+ 
+(232
+)
+Decrease/(Increase) in intersegment receivables/payables
+ 
+7
+ 
+(28
+)
+ 
+21
+ 
+—
+Decrease/(Increase) in accounts receivable and other assets
+ 
+(1,824
+)
+ 
+(470
+)
+ 
+(3
+)
+ 
+(2,297
+)
+Decrease/(Increase) in inventory
+ 
+(959
+)
+ 
+—
+ 
+—
+ 
+(959
+)
+Increase/(Decrease) in accounts payable and accrued and 
+other liabilities
+ 
+5,777
+ 
+301
+ 
+11
+ 
+6,089
+Other
+ 
+307
+ 
+(346
+)
+ 
+104
+ 
+65
+Interest supplements and residual value support to Financial 
+Services
+ 
+(4,524
+)
+ 
+4,524
+ 
+—
+ 
+—
+Net cash provided by/(used in) operating activities
+ 
+8,926
+ 
+$
+9,244
+ 
+$
+(74
+)
+ 
+$
+18,096
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Reconciling Adjustments to Automotive Segment Operating Cash Flows*
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Automotive capital spending
+ 
+(7,001
+)
+ 
+ 
+ 
+ 
+ 
+ 
+Settlements of derivatives
+ 
+217
+ 
+ 
+ 
+ 
+ 
+ 
+Funded pension contributions
+ 
+1,434
+ 
+ 
+ 
+ 
+ 
+ 
+Separation payments
+ 
+281
+ 
+ 
+ 
+ 
+ 
+ 
+Other
+ 
+51
+ 
+ 
+ 
+ 
+ 
+ 
+Automotive Segment Operating Cash Flows
+ 
+$
+3,908
+ 
+ 
+ 
+ 
+ 
+ 
+_________
+*
+We measure and evaluate our Automotive segment operating cash flow on a different basis than Net cash provided by/(used in) operating activities in our consolidated statement of cash flows. Automotive segment operating cash flow includes additional elements management considers to be related to our Automotive operating activities, primarily capital spending and non-designated derivatives, and excludes outflows for funded pension contributions, separation payments, and other items that are considered operating cash flows under U.S. GAAP. The table above quantifies the reconciling adjustments to Net cash provided by/(used in) operating activities for the period ended December 31, 2017. 
+83
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+ 
+ 
+For the year ended December 31, 2017
+Cash flows from investing activities
+ 
+Automotive
+ 
+Financial
+Services
+ 
+All Other & Adjustments
+ 
+Consolidated
+Capital spending
+ 
+$
+(7,001
+)
+ 
+$
+(45
+)
+ 
+$
+(3
+)
+ 
+$
+(7,049
+)
+Acquisitions of finance receivables and operating leases
+ 
+—
+ 
+(59,354
+)
+ 
+—
+ 
+(59,354
+)
+Collections of finance receivables and operating leases
+ 
+—
+ 
+44,641
+ 
+—
+ 
+44,641
+Purchases of equity and debt securities
+ 
+(21,665
+)
+ 
+(5,898
+)
+ 
+(4
+)
+ 
+(27,567
+)
+Sales and maturities of equity and debt securities
+ 
+23,582
+ 
+6,316
+ 
+—
+ 
+29,898
+Settlements of derivatives
+ 
+217
+ 
+(117
+)
+ 
+—
+ 
+100
+Other
+ 
+(71
+)
+ 
+17
+ 
+(7
+)
+ 
+(61
+)
+Investing activity (to)/from other segments
+ 
+231
+ 
+—
+ 
+(231
+)
+ 
+—
+Net cash provided by/(used in) investing activities
+ 
+$
+(4,707
+)
+ 
+$
+(14,440
+)
+ 
+$
+(245
+)
+ 
+$
+(19,392
+)
+Cash flows from financing activities
+ 
+Automotive
+ 
+Financial
+Services
+ 
+All Other & Adjustments
+ 
+Consolidated
+Cash dividends
+ 
+$
+(2,584
+)
+ 
+$
+—
+ 
+$
+—
+ 
+$
+(2,584
+)
+Purchases of common stock
+ 
+(131
+)
+ 
+—
+ 
+—
+ 
+(131
+)
+Net changes in short-term debt
+ 
+69
+ 
+1,160
+ 
+—
+ 
+1,229
+Proceeds from issuance of other debt
+ 
+807
+ 
+44,994
+ 
+—
+ 
+45,801
+Principal payments on other debt
+ 
+(1,398
+)
+ 
+(39,372
+)
+ 
+—
+ 
+(40,770
+)
+Other
+ 
+(46
+)
+ 
+(105
+)
+ 
+—
+ 
+(151
+)
+Financing activity to/(from) other segments
+ 
+—
+ 
+(315
+)
+ 
+315
+ 
+—
+Net cash provided by/(used in) financing activities
+ 
+$
+(3,283
+)
+ 
+$
+6,362
+ 
+$
+315
+ 
+$
+3,394
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Effect of exchange rate changes on cash and cash equivalents
+$
+174
+ 
+$
+315
+ 
+$
+—
+ 
+$
+489
+84
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+CRITICAL ACCOUNTING ESTIMATES
+We consider an accounting estimate to be critical if: 1) the accounting estimate requires us to make assumptions about matters that were highly uncertain at the time the accounting estimate was made, and 2) changes in the estimate that are reasonably likely to occur from period to period, or use of different estimates that we reasonably could have used in the current period, would have a material impact on our financial condition or results of operations.
+Management has discussed the development and selection of these critical accounting estimates with the Audit Committee of our Board of Directors. In addition, there are other items within our financial statements that require estimation, but are not deemed critical as defined above. Changes in estimates used in these and other items could have a material impact on our financial statements.
+Warranty and Field Service Actions
+Nature of Estimates Required.
+ We provide warranties on the products we sell. Separately, we also periodically perform field service actions related to safety recalls, emission recalls, and other product campaigns. Pursuant to these warranties and field service actions, we will repair, replace, or adjust all parts on a vehicle that are defective in factory-supplied materials or workmanship. We accrue the estimated cost of both basic warranty coverages and field service actions at the time of sale. 
+ 
+Assumptions and Approach Used.
+ We establish estimates for warranty and field service action obligations using a patterned estimation model. We use historical information regarding the nature, frequency, and average cost of claims for each vehicle line by model year. We reevaluate our estimate of warranty and field service obligations on a regular basis. Experience has shown that initial data for any given model year may be volatile; therefore, our process relies on long-term historical averages until sufficient data are available. As actual experience becomes available, we use the data to modify the historical averages in order to ensure that the estimate is within the range of likely outcomes. We then compare the resulting accruals with present spending rates to ensure that the balances are adequate to meet expected future obligations. Based on this data, we revise our estimates as necessary. Warranty coverages vary; therefore, our warranty accruals vary depending upon the type of product and the geographic location of its sale for specific periods of time and/or mileage. Field service actions are distinguishable from warranties in that they may occur in periods beyond the basic warranty coverage period. Our best estimate of the obligation related to field service actions includes expected future payments.
+Due to the uncertainty and potential volatility of these factors, changes in our assumptions could materially affect our financial condition and results of operations. See 
+Note 23
+ of the Notes to the Financial Statements for information regarding warranty and product recall related costs.
+Pensions and Other Postretirement Employee Benefits 
+Nature of Estimates Required.
+ The estimation of our defined benefit pension and OPEB plan obligations and expenses requires that we make use of estimates of the present value of the projected future payments to all participants, taking into consideration the likelihood of potential future events such as demographic experience and health care cost increases. Plan obligations and expenses are based on existing retirement plan provisions. No assumption is made regarding any potential future changes to benefit provisions beyond those to which we are presently committed (e.g., in existing labor contracts).
+Assumptions and Approach Used.
+ The assumptions used in developing the required estimates include the following key factors:
+•
+Discount rates.
+ Our discount rate assumption is based primarily on the results of a cash flow matching analysis, which matches the future cash outflows for each major plan to a yield curve based on high-quality bonds specific to the country of the plan. Benefit payments are discounted at the rates on the curve to determine the year-end obligations. 
+•
+Expected long-term rate of return on plan assets.
+ Our expected long-term rate of return considers various sources, primarily inputs from a range of advisors for capital market returns, inflation, bond yields, and other variables, adjusted for specific aspects of our investment strategy by plan. Historical returns also are considered where appropriate. The assumption is based on consideration of all inputs, with a focus on long-term trends to avoid short-term market influences.
+ 
+•
+Salary growth.
+ Our salary growth assumption reflects our actual experience, long-term outlook, and assumed inflation.
+•
+Inflation.
+ Our inflation assumption is based on an evaluation of external market indicators, including real gross domestic product growth and central bank inflation targets.
+85
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+•
+Expected contributions. 
+Our expected amount and timing of contributions are based on an assessment of minimum requirements, cash availability, and other considerations (e.g., funded status, avoidance of regulatory premiums and levies, and tax efficiency).
+•
+Retirement rates. 
+Retirement rates are developed to reflect actual and projected plan experience.
+•
+Mortality rates. 
+Mortality rates are developed to reflect actual and projected plan experience.
+•
+Health care cost trends
+. Our health care cost trend assumptions are developed based on historical cost data, the near-term outlook, and an assessment of likely long-term trends. 
+Assumptions are set at each year-end and are generally not changed during the year unless there is a major plan event such as a significant curtailment or settlement that would trigger a plan remeasurement.
+See 
+Note 17
+ of the Notes to the Financial Statements for more information regarding pension and OPEB costs and assumptions.
+Pension Plans
+Effect of Actual Results
+. The year-end 2017 weighted average discount rate was 3.60% for U.S. plans and 2.33% for non-U.S. plans, reflecting decreases of 43 and 11 basis points, respectively, compared with year-end 2016. In 2017, the U.S. actual return on assets was 13.4%, which was higher than the expected long-term rate of return of 6.75%. Non-U.S. actual return on assets was 4.5%, which was lower than the expected long-term rate of return of 5.19%. In total, these differences, in addition to demographic and other updates, resulted in a net gain of $131 million which has been recognized within net periodic benefit cost and reported as a special item.
+For 2018, the expected long-term rate of return on assets is 6.75% for U.S. plans, unchanged from 2017, and 4.51% for non-U.S. plans, down about 70 basis points compared with a year ago, primarily reflecting an increased allocation to fixed income assets and a lower consensus on capital market return expectations from advisors.
+ 
+De-risking Strategy
+. We employ a broad global de-risking strategy which increases the matching characteristics of our assets relative to our obligation as funded status improves. Changes in interest rates (which directly influence changes in discount rates), in addition to other factors, have a significant impact on the value of our pension obligation and fixed income asset portfolio. As we de-risk our plans and increase the allocation to fixed income investments over time, we expect the funded status sensitivity to changes in interest rates will be significantly reduced. Changes in interest rates should result in offsetting effects in the value of our pension obligation and the value of the fixed income asset portfolio.
+Sensitivity Analysis. 
+The December 31, 2017 pension funded status and 2018 expense are affected by year-end 2017 assumptions. Sensitivities to these assumptions may be asymmetric and are specific to the time periods noted. The effects of changes in the factors which generally have the largest impact on year-end funded status and pension expense are discussed below.
+Discount rates and interest rates have the largest impact on our obligations and fixed income assets. The table below estimates the impact on our funded status of an increase/decrease in discount rates and interest rates (in millions): 
+ 
+ 
+Basis
+ 
+Increase/(Decrease) in
+ 
+ 
+Point
+ 
+December 31, 2017 Funded Status
+Factor
+ 
+Change
+ 
+U.S. Plans
+ 
+Non-U.S. Plans
+Discount rate - obligation
+ 
++/- 100 bps.
+ 
+$5,000/$(6,200)
+ 
+$5,000/$(6,500)
+Interest rate - fixed income assets
+ 
++/- 100
+ 
+(4,800)/5,900
+ 
+(3,400)/4,400
+Net impact on funded status
+ 
+ 
+ 
+$200/$(300)
+ 
+$1,600/$(2,100)
+The fixed income asset sensitivity shown excludes other fixed income return components (e.g., changes in credit spreads, bond coupon and active management excess returns), and growth asset returns. Other factors that impact net funded status (e.g., contributions) are not reflected.
+86
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Interest rates and the expected long-term rate of return on assets have the largest impact on pension expense. These assumptions are generally set at each year-end for expense recorded throughout the following year. The table below estimates the impact on pension expense of a higher/lower assumption for these factors (in millions):
+ 
+ 
+Basis
+ 
+Increase/(Decrease) in
+ 
+ 
+Point
+ 
+2018 Expense
+Factor
+ 
+Change
+ 
+U.S. Plans
+ 
+Non-U.S. Plans
+Interest rate - service cost and interest cost
+ 
++/- 25 bps.
+ 
+$40/$(40)
+ 
+$10/$(10)
+Expected long-term rate of return on assets
+ 
++/- 25
+ 
+ (110)/110
+ 
+ (70)/70
+The impact of changing multiple factors simultaneously cannot be calculated by combining the individual sensitivities. The sensitivity of pension expense to an increase in discount rates assumptions may not be linear. 
+Other Postretirement Employee Benefits
+Effect of Actual Results
+. The weighted average discount rate used to determine the benefit obligation for worldwide OPEB plans at December 31, 2016 was 4%, compared with 3.61% at December 31, 2017, resulting in a worldwide loss of about $293 million which has been recognized within net periodic benefit cost and reported as a special item.
+Sensitivity Analysis. 
+Discount rates and interest rates have the largest impact on our OPEB obligation and expense. The table below estimates the impact on 2018 OPEB expense of higher/lower assumptions for these factors (in millions): 
+ 
+ 
+ 
+ 
+Worldwide OPEB
+ 
+ 
+Basis
+ 
+(Increase)/Decrease 
+2017 YE Obligation
+ 
+Increase/(Decrease) 
+2018 Expense
+ 
+ 
+Point
+ 
+ 
+Factor
+ 
+Change
+ 
+ 
+Discount rate - obligation
+ 
++/- 100 bps.
+ 
+$700/$(900)
+ 
+N/A
+Interest rate - service cost and interest cost
+ 
++/- 25
+ 
+N/A
+ 
+$5/$(5)
+Income Taxes
+Nature of Estimates Required. 
+We must make estimates and apply judgment in determining the provision for income taxes for financial reporting purposes. We make these estimates and judgments primarily in the following areas: (i) the calculation of tax credits, (ii) the calculation of differences in the timing of recognition of revenue and expense for tax and financial statement purposes that will ultimately be reported in tax returns, as well as (iii) the calculation of interest and penalties related to uncertain tax positions. Changes in these estimates and judgments may result in a material increase or decrease to our tax provision, which would be recorded in the period in which the change occurs.
+Assumptions and Approach Used. 
+We are subject to the income tax laws and regulations of the many jurisdictions in which we operate. These tax laws and regulations are complex and involve uncertainties in the application to our facts and circumstances that may be open to interpretation. We recognize benefits for these uncertain tax positions based upon a process that requires judgment regarding the technical application of the laws, regulations, and various related judicial opinions. If, in our judgment, it is more likely than not that the uncertain tax position will be settled favorably to us, we estimate an amount that ultimately will be realized. This process is inherently subjective, since it requires our assessment of the probability of future outcomes. We evaluate these uncertain tax positions on a quarterly basis, including consideration of changes in facts and circumstances, such as new regulations or recent judicial opinions, as well as the status of audit activities by taxing authorities. Changes to our estimate of the amount to be realized are recorded in our provision for income taxes during the period in which the change occurred.
+We must also assess the likelihood that we will be able to recover our deferred tax assets against future sources of taxable income. GAAP requires a reduction of the carrying amount of deferred tax assets by recording a valuation allowance if, based on all available evidence, it is more likely than not (defined as a likelihood of more than 50%) that all or a portion of such assets will not be realized. 
+We presently believe that a valuation allowance of $1.5 billion is required, primarily related to deferred tax assets in various non-U.S. operations. We believe that we ultimately will recover the remaining $10.2 billion of deferred tax assets. We have assessed recoverability of these assets and concluded that no valuation allowance is required. 
+For additional information regarding income taxes, see 
+Note 7
+ of the Notes to the Financial Statements.
+87
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Allowance for Credit Losses
+The allowance for credit losses represents Ford Credit
+’
+s estimate of the probable credit loss inherent in finance receivables and operating leases as of the balance sheet date. The adequacy of Ford Credit’s allowance for credit losses is assessed quarterly and the assumptions and models used in establishing the allowance are evaluated regularly. Because credit losses can vary substantially over time, estimating credit losses requires a number of assumptions about matters that are uncertain. See 
+Note 11
+ of the Notes to the Financial Statements for more information regarding allowance for credit losses.
+Nature of Estimates Required. 
+Ford Credit estimates the probable credit losses inherent in finance receivables and operating leases based on several factors.
+Consumer Portfolio. 
+Ford Credit estimates the allowance for credit losses on consumer receivables and on operating leases using a combination of measurement models and management judgment. The models consider factors such as historical trends in credit losses and recoveries (including key metrics such as delinquencies, repossessions, and bankruptcies), the composition of Ford Credit
+’
+s present portfolio (including vehicle brand, term, risk evaluation, and new/used vehicles), trends in historical used vehicle values, and economic conditions. Estimates from these models rely on historical information and may not fully reflect losses inherent in the present portfolio. Therefore, Ford Credit may adjust the estimate to reflect management judgment regarding observable changes in recent economic trends and conditions, portfolio composition, and other relevant factors.
+Assumptions Used. 
+Ford Credit’s allowance for credit losses is based on assumptions regarding:
+ 
+•
+Frequency.
+ The number of finance receivables and operating lease contracts that are expected to default over the loss emergence period, measured as repossessions; repossession ratio reflects the number of finance receivables and operating lease contracts that we expect will default over a period of time divided by the average number of contracts outstanding; and
+•
+Loss severity.
+ The expected difference between the amount a customer owes when the finance contract is charged off and the amount received, net of expenses, from selling the repossessed vehicle.
+Collective Allowance for Credit Losses. 
+The collective allowance is evaluated primarily using a collective loss-to- receivables (“LTR”) model that, based on historical experience, indicates credit losses have been incurred in the portfolio even though the particular accounts that are uncollectible cannot be specifically identified. The LTR model is based on the most recent years of history. An LTR for each product is calculated by dividing credit losses (i.e., charge-offs net of recoveries) by average net finance receivables or average net investment in operating leases, excluding unearned interest supplements and residual support, allowance for credit losses, and other (primarily accumulated supplemental depreciation). The average LTR that is calculated for each product is multiplied by the end-of-period balances for that given product.
+Ford Credit’s largest markets also use a loss projection model to estimate losses inherent in the portfolio. The loss projection model applies recent monthly performance metrics, stratified by contract type (retail or lease), contract term (e.g., 60-month), and risk rating to Ford Credit’s active portfolio to estimate the losses that have been incurred.
+The loss emergence period (“LEP”) is an assumption within Ford Credit’s models and represents the average amount of time between when a loss event first occurs to when it is charged off. This time period starts when the consumer begins to experience financial difficulty. It is evidenced, typically through delinquency, before eventually resulting in a charge-off. The LEP is a multiplier in the calculation of the collective consumer allowance for credit losses.
+For accounts greater than 120 days past due, the uncollectible portion is charged off, such that the remaining recorded investment is equal to the estimated fair value of the collateral less costs to sell.
+Specific Allowance for Impaired Receivables
+. Consumer receivables involved in Troubled Debt Restructurings are specifically assessed for impairment. A specific allowance is estimated based on the present value of the expected future cash flows of the receivable discounted at the contract’s original effective interest rate or the fair value of any collateral adjusted for estimated costs to sell.
+After establishing the collective and specific allowance for credit losses, if Ford Credit management believes the allowance does not reflect all losses inherent in the portfolio due to changes in recent economic trends and conditions, or other relevant factors, an adjustment is made based on management judgment.
+88
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Sensitivity Analysis. 
+Changes in the assumptions used to derive frequency and severity would affect the allowance for credit losses. The effect of the indicated increase/decrease in the assumptions for Ford Credit’s U.S. Ford and Lincoln retail financing and operating lease portfolio is as follows (in millions):
+Assumption
+ 
+Basis Point Change
+ 
+Increase/(Decrease)
+Frequency - repossession ratio
+ 
++/- 10 bps
+ 
+$41/$(41)
+Loss severity per unit
+ 
++/- 100
+ 
+5/(5)
+Non-Consumer Portfolio. 
+Ford Credit estimates the allowance for credit losses for non-consumer receivables based on historical LTR ratios, expected future cash flows, and the fair value of collateral.
+Collective Allowance for Credit Losses.
+ Ford Credit estimates an allowance for non-consumer receivables that are not specifically identified as impaired using a LTR model for each financing product based on historical experience. This LTR is an average of the most recent historical experience and is calculated consistent with the consumer receivables LTR approach. All accounts that are specifically identified as impaired are excluded from the calculation of the non-specific or collective allowance.
+Specific Allowance for Impaired Receivables.
+ Dealer financing is evaluated by segmenting individual loans by the risk characteristics of the loan (such as the amount of the loan, the nature of the collateral, and the financial status of the debtor). The loans are analyzed to determine whether individual loans are impaired, and a specific allowance is estimated based on the present value of the expected future cash flows of the receivable discounted at the loan’s original effective interest rate or the fair value of the collateral adjusted for estimated costs to sell.
+After establishing the collective and specific allowance for credit losses, if Ford Credit management believes the allowance does not reflect all losses inherent in the portfolio due to changes in recent economic trends and conditions, or other relevant factors, an adjustment is made based on management judgment.
+Changes in Ford Credit’s assumptions affect the 
+Financial Services interest, operating, and other expenses 
+on our income statement and the allowance for credit losses contained within 
+Financial Services finance receivables, net 
+and 
+Net investment in
+ 
+operating leases 
+on our balance sheet.
+Accumulated Depreciation on Vehicles Subject to Operating Leases
+Accumulated depreciation on vehicles subject to operating leases reduces the value of the leased vehicles in Ford Credit’s operating lease portfolio from their original acquisition value to their expected residual value at the end of the lease term. 
+ 
+Ford Credit monitors residual values each month, and it reviews the adequacy of accumulated depreciation on a quarterly basis. If Ford Credit believes that the expected residual values for its vehicles have changed, it revises depreciation to ensure that net investment in operating leases (equal to the acquisition value of the vehicles less accumulated depreciation) will be adjusted to reflect Ford Credit’s revised estimate of the expected residual value at the end of the lease term. Such adjustments to depreciation expense would result in a change in the depreciation rates of the vehicles subject to operating leases and are recorded prospectively on a straight-line basis.
+ 
+Each lease customer has the option to buy the leased vehicle at the end of the lease or to return the vehicle to the dealer. 
+Nature of Estimates Required. 
+ Each operating lease in Ford Credit’s portfolio represents a vehicle it owns that has been leased to a customer. At the time Ford Credit purchases a lease, it establishes an expected residual value for the vehicle. Ford Credit estimates the expected residual value by evaluating recent auction values, return volumes for its leased vehicles, industrywide used vehicle prices, marketing incentive plans, and vehicle quality data.
+ 
+Assumptions Used. 
+Ford Credit’s accumulated depreciation on vehicles subject to operating leases is based on assumptions regarding:
+ 
+•
+Auction value.
+ Ford Credit’s projection of the market value of the vehicles when sold at the end of the lease; and
+•
+Return volume.
+ Ford Credit’s projection of the number of vehicles that will be returned at lease-end.
+See 
+Note 13
+ of the Notes to the Financial Statements for more information regarding accumulated depreciation on vehicles subject to operating leases.
+89
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Sensitivity Analysis. 
+For returned vehicles, Ford Credit faces a risk that the amount it obtains from the vehicle sold at auction will be less than its estimate of the expected residual value for the vehicle. The impact of the change in assumptions on future auction values and return volumes would increase or decrease accumulated supplemental depreciation and depreciation expense over the remaining terms of the operating leases. The effect of the indicated increase/decrease in the assumptions for Ford Credit’s U.S. Ford and Lincoln operating lease portfolio is as follows (in millions):
+Assumption
+ 
+Basis Point
+Change
+ 
+Increase/(Decrease)
+Future auction values
+ 
++/- 100 bps
+ 
+$(123)/$123
+Return volumes
+ 
++/- 100
+ 
+23/(23)
+Adjustments to the amount of accumulated supplemental depreciation on operating leases would be reflected on our balance sheet as 
+Net investment in operating leases 
+and on the income statement in 
+Financial Services interest, operating, and other expenses. 
+90
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+ACCOUNTING STANDARDS ISSUED BUT NOT YET ADOPTED
+The Financial Accounting Standards Board (“FASB”) has issued the following standards, which are not expected to have a material impact (with the exception of standards 2016-02 and 2016-13) to our financial statements or financial statement disclosures:
+Standard
+ 
+Effective Date (a)
+2016-18
+Statement of Cash Flows - Restricted Cash
+ 
+January 1, 2018
+2016-16
+Income Taxes - Intra-Entity Transfers of Assets Other Than Inventory
+ 
+January 1, 2018
+2016-15
+Statement of Cash Flows - Classification of Certain Cash Receipts and Cash Payments
+ 
+January 1, 2018
+2016-01
+Financial Instruments - Recognition and Measurement of Financial Assets and Financial Liabilities
+ 
+January 1, 2018 (b)
+2017-12
+Derivatives and Hedging
+ 
+January 1, 2019 (b)
+2017-08
+Nonrefundable Fees and Other Costs - Premium Amortization on Purchased Callable Debt Securities
+ 
+January 1, 2019
+2016-02
+Leases
+ 
+January 1, 2019 (b) (c)
+2016-13
+Credit Losses - Measurement of Credit Losses on Financial Instruments
+ 
+January 1, 2020 (b)
+__________
+(a)
+Early adoption for each of the standards, except standard 2016-01, is permitted.
+(b)
+For additional information, see Note 
+3
+ of the Notes to the Financial Statements.
+(c)
+The FASB has issued the following update to the Leases standard: Accounting Standard Update (“ASU”) 2018-01 (Land Easement Practical Expedient for Transition to Topic 842). We will adopt the new leases guidance effective January 1, 2019.
+91
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+AGGREGATE CONTRACTUAL OBLIGATIONS
+We are party to many contractual obligations involving commitments to make payments to third parties. Most of these are debt obligations incurred by our Financial Services segment. Long-term debt may have fixed or variable interest rates. For long-term debt with variable-rate interest, we estimate the future interest payments based on projected market interest rates for various floating-rate benchmarks received from third parties. In addition, as part of our normal business practices, we enter into contracts with suppliers for purchases of certain raw materials, components, and services to facilitate adequate supply of these materials and services. These arrangements may contain fixed or minimum quantity purchase requirements. “Purchase obligations” are defined as off-balance sheet agreements to purchase goods or services that are enforceable and legally binding on the Company and that specify all significant terms. 
+The table below summarizes our contractual obligations as of December 31, 2017 (in millions):
+ 
+Payments Due by Period
+ 
+ 
+ 
+2018
+ 
+2019 - 2020
+ 
+2021 - 2022
+ 
+Thereafter
+ 
+Total
+Non-Financial Services
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+On-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Long-term debt (a)
+$
+1,946
+ 
+$
+2,216
+ 
+$
+1,383
+ 
+$
+9,208
+ 
+$
+14,753
+Interest payments relating to long-term debt
+748
+ 
+1,209
+ 
+1,108
+ 
+7,779
+ 
+10,844
+Capital leases (b)
+48
+ 
+109
+ 
+19
+ 
+12
+ 
+188
+Pension funding (c)
+243
+ 
+352
+ 
+349
+ 
+—
+ 
+944
+Off-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Purchase obligations
+1,538
+ 
+1,595
+ 
+801
+ 
+459
+ 
+4,393
+Operating leases
+330
+ 
+485
+ 
+229
+ 
+331
+ 
+1,375
+Total Non-Financial Services
+4,853
+ 
+5,966
+ 
+3,889
+ 
+17,789
+ 
+32,497
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Financial Services
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+On-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Long-term debt (a) 
+31,115
+ 
+53,679
+ 
+26,259
+ 
+10,405
+ 
+121,458
+Interest payments relating to long-term debt 
+2,859
+ 
+3,783
+ 
+1,647
+ 
+1,057
+ 
+9,346
+Off-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Purchase obligations
+4
+ 
+18
+ 
+—
+ 
+—
+ 
+22
+Operating leases
+7
+ 
+11
+ 
+7
+ 
+6
+ 
+31
+Total Financial Services
+33,985
+ 
+57,491
+ 
+27,913
+ 
+11,468
+ 
+130,857
+ Total Company
+$
+38,838
+ 
+$
+63,457
+$
+31,802
+$
+29,257
+$
+163,354
+__________
+ 
+(a)
+Excludes unamortized debt discounts/premiums, debt issuance costs, and fair value adjustments.
+(b)
+Includes interest payments of $17 million.
+(c)
+Amounts represent our estimate of contractually obligated deficit contributions to U.K. and Ford-Werke plans. See 
+Note 17
+ for further information regarding our expected 2018 pension contributions and funded status.
+The amount of unrecognized tax benefits for 2017 of $2.1 billion (see 
+Note 7
+ of the Notes to the Financial Statements for additional discussion) is excluded from the table above. Final settlement of a significant portion of these obligations will require bilateral tax agreements among us and various countries, the timing of which cannot reasonably be estimated.
+For additional information regarding operating lease obligations, pension and OPEB obligations, and long-term debt, see Notes 
+13
+, 
+17
+, and 
+18
+, respectively, of the Notes to the Financial Statements.
+92

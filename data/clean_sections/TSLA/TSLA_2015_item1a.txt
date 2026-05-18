@@ -1,0 +1,492 @@
+I
+TEM 1A.
+
+RISK FACTORS 
+
+You should carefully consider the risks described below together with the other information set forth in this report, which could materially affect our business, financial condition and future results. The risks described below are not the only risks facing our company. Risks and uncertainties not currently known to us or that we currently deem to be immaterial also may materially adversely affect our business, financial condition and operating results.
+
+Risks Related to Our Business and Industry
+ 
+
+We may experience significant delays or other complications in the design, manufacture, launch and production ramp of new vehicles such as Model X and future vehicles such as Model 3, which could harm our brand, business, prospects, financial condition and operating results.
+
+We may experience significant delays or other complications in bringing to market and ramping production of new vehicles, such as Model X. While we commenced Model X deliveries late in the third quarter of 2015, we have only recently begun manufacturing Model X vehicles, and various factors could result in delays in its production ramp, including the capacity of our suppliers to deliver us components at the timing and volumes we require and production limitations that are needed to maintain our quality production standards. In addition, since Model X shares certain production facilities with the Model S, the volume or efficiency of Model S production may be impacted if the ramp of Model X is not as efficient as we plan.
+
+We have experienced delays or other complications in connection with new vehicle models in the past, such as production ramp delays for Model S in 2012 and the All-Wheel Drive Dual Motor Model S, and the launch of Model X. Any significant additional delay or other complication in the ramp of Model X or the development, manufacture, launch and production ramp of our future vehicles, including complications associated with expanding our production capacity, supply chain or regulatory approvals, could materially damage our brand, business, prospects, financial condition and operating results. 
+
+The complexity in our business continues to grow as we introduce new products and variants.
+
+We have limited experience simultaneously designing, testing, manufacturing, upgrading, adapting and selling our electric vehicles as well as limited experience allocating our available resources among the design and production of multiple vehicles, such as Model S, Model X and Model 3, and the variants thereof. In the past, when we have added complexity to our production line, we have occasionally experienced unexpected delays. Similar problems may occur in the future as we simultaneously produce Model X and Model S vehicles, as well as future vehicles and Tesla Energy products. 
+
+We may be unable to meet our production and delivery plans for Model S and Model X, both of which could harm our business and prospects.
+
+We have significantly increased vehicle production and deliveries, and our plans call for significant increases in vehicle production and deliveries going forward. Our ability to further increase vehicle production, including the ramp of Model X production, will depend upon a number of factors, including our ability to use new manufacturing processes as planned while maintaining our desired quality levels, our suppliers’ ability to deliver sufficient volumes of quality parts to us in a timely manner, and carefully but efficiently making design and production changes to ensure consistently high quality. Certain suppliers have historically experienced delays in meeting our demand or have sought to renegotiate the terms of the supply arrangements, and we continue to focus on supplier capabilities and constraints. While our plans call for us to significantly increase vehicle production and deliveries in a short amount of time, we may be unable to do so. Any delays or disruption in our production of Model S and Model X in line with our plans could materially damage our brand, business, prospects, financial condition and operating results.
+
+In addition, we have introduced a number of new manufacturing technologies and techniques for our vehicles, such as aluminum spot welding systems and high-speed blow forming of certain difficult to stamp vehicle parts. Our vehicles also have unique design features, such as a 17 inch display screen, retractable exterior door handles, and all-new dual motor and autopilot hardware introduced in Model S and falcon-wing doors and other unique features introduced in Model X, each of which poses different manufacturing challenges.
+
+Concurrent with the significant increase in our planned vehicle production levels, we will also need to continue to significantly increase deliveries of our vehicles. We have limited experience in delivering a high volume of vehicles, and we may face difficulties meeting our delivery and growth plans into both existing markets as well as new markets into which we expand. If we are unable to ramp up to meet our delivery goals globally, this could have a material adverse effect on our business, prospects, financial condition and operating results.
+
+Finally, detailed long-term testing of quality, reliability and durability of our vehicles is ongoing, and in the case of Model X vehicles has only recently commenced, and any negative results from such testing could cause production or delivery delays or cost increases.
+
+13
+
+Our long-term success will be dependent upon our ability
+ to achieve market acceptance of our vehi
+cles, including Model S and Model X, and new vehicle models such as Model 3.
+
+There is no guarantee that Model S, Model X or our future vehicles such as Model 3 will continue to be successfully accepted by the general public, especially in the long-term. Although we have successfully grown demand for Model S to date and have seen strong initial demand for Model X, and we believe that we will be able to continue to grow demand for these vehicles, there is no guarantee that future demand for Model S or Model X will meet our expectations. 
+
+Additionally, we have limited experience in introducing new vehicles. Although our reservation conversion rate for Model X has been strong, we have only recently commenced production and deliveries of Model X. To the extent that we are not able to build Model X in accordance with consumer expectations, customers may cancel their reservations and our future sales could be harmed. 
+
+While we believe that there will continue to be separate and strong demand for both Model S and Model X, we have limited experience in selling multiple vehicle models at the same time. Although we believe that each of our vehicles and their variants meet a distinct segment of the automotive market, if our vehicles end up competing with one another in the market, then our ability to sell each vehicle model at planned quantities or prices may be impacted.
+
+Beyond Model X, we have announced our intent to develop Model 3, which we intend to offer at a lower price point and to produce at high volumes. We have not yet finalized the design, engineering or material and component sourcing plans for Model 3. If we are not successful in bringing it to market at the expected price point and the expected volume, our operating results may suffer. Additionally, while we expect Model 3 to be an extremely popular vehicle, we do not know what long-term demand for Model 3 will be and whether it will meet our expectations. Furthermore, the market for vehicles in the price range we expect for Model 3 is larger, but more competitive, than the markets for Model S and Model X.
+
+Problems or delays in bringing the Gigafactory online and operating it in line with our expectations could negatively affect the production and profitability of our products, such as Model 3 or Tesla Energy products.
+
+To lower the cost of cell production and produce cells in high volume, we intend to integrate the production of lithium-ion cells and finished battery packs for our vehicles, including Model 3, and Tesla Energy products at our new Gigafactory. We have limited experience in building a factory, and no direct experience in the production of lithium-ion cells. Also, the cost and complexity of building and operating the Gigafactory could exceed our current expectations and the Gigafactory may take longer to bring online for lithium-ion cell and battery pack production than we anticipate. If we are unable to build the Gigafactory in a timely manner to produce high volumes of quality lithium-ion cells at reasonable prices, our ability to supply battery packs to our vehicle and other products according to our schedule and/or at a price that allows us to sell them profitably and in the quantities we estimate could be constrained. Any such problems or delays with the Gigafactory could negatively affect our brand and harm our business, prospects, financial condition and operating results.
+
+If our vehicles or vehicles that contain our powertrains fail to perform as expected, our ability to develop, market and sell our electric vehicles could be harmed.
+
+If our vehicles or vehicles that contain our powertrains were to contain defects in design and manufacture that cause them not to perform as expected or that require repair, our ability to develop, market and sell our vehicles could be harmed. For example, the operation of our vehicles is highly dependent on software, which is inherently complex and could conceivably contain defects and errors. Issues that have historically been experienced by customers include those related to the software for the 17 inch display screen, the panoramic roof and the 12 volt battery in the Model S. Although we attempt to remedy any issues we observe in our vehicles as effectively and as rapidly as possible, such efforts may not be timely, may hamper production or may not be up to the satisfaction of our customers. While we have performed extensive internal testing, we currently have a limited frame of reference by which to evaluate the long-term performance of our battery packs, powertrains, vehicles and Tesla Energy products. There can be no assurance that we will be able to detect and fix any defects in our products prior to their sale to consumers.
+
+Any vehicle product defects or any other failure of our vehicles to perform as expected could harm our reputation and result in delivery delays, product recalls, product liability claims, significant warranty and other expenses, and could have a material adverse impact on our business, financial condition, operating results and prospects. Our Model X vehicles have not yet been evaluated by NHTSA for its 5-Star Safety Ratings, and while based on our internal testing we expect to obtain comparable ratings to those achieved by Model S, there is no assurance this will occur.
+
+We are dependent on our suppliers, the majority of which are single source suppliers, and the inability of these suppliers to continue to deliver, or their refusal to deliver, necessary components of our vehicles in a timely manner at prices, quality levels, and volumes acceptable to us would have a material adverse effect on our financial condition and operating results.
+ 
+
+Model S and Model X contain numerous purchased parts which we source globally from hundreds of direct suppliers, the majority of whom are currently single source suppliers despite efforts to qualify and obtain components from multiple sources whenever possible. Furthermore, we do not maintain long-term agreements with a number of our suppliers.
+
+14
+
+While we may be able to establish alternate supply relationships or engineer replacement components for our single sour
+ce components, we may be unable to do so in the short term, or at all, at prices or costs that are favorable to us. In particular, while we believe that we will be able to secure alternate sources of supply for most of our single sourced components in a re
+latively short time frame, qualifying alternate suppliers or developing our own replacements for certain highly customized components of our vehicles may be time consuming, costly and may force us to make additional modifications to a vehicle’s design.
+
+This limited supply chain exposes us to multiple potential sources of delivery failure or component shortages for the production of our vehicles and powertrain components. We may experience delays due to supply chain disruptions with respect to Model S, Model X, Model 3 and any other future vehicle we may produce, such as those we experienced in 2012 in connection with our slower-than-anticipated Model S ramp. In addition, our currently ongoing transition from low to high volume production tooling for Model X may take longer than expected which may adversely impact our short-term financial results.
+
+Changes in business conditions, labor issues, wars, governmental changes, natural disasters such as the March 2011 earthquakes in Japan and other factors beyond our control or which we do not presently anticipate, could also affect our suppliers’ ability to deliver components to us on a timely basis. Furthermore, if we experience significantly increased demand, or need to replace certain existing suppliers, there can be no assurance that additional supplies of component parts will be available when required on terms that are favorable to us, or that any supplier would allocate sufficient supplies to us in order to meet our requirements or fill our orders in a timely manner, or that we could engineer replacement components ourselves. 
+
+Changes in our supply chain have resulted in the past, and may result in the future, in increased cost. We have also experienced cost increases from certain of our suppliers in order to meet our quality targets and development timelines as well as due to design changes that we made, and we may experience similar cost increases in the future. Additionally, we are negotiating with existing suppliers for cost reductions, seeking new and less expensive suppliers for certain parts, and attempting to redesign certain parts to make them less expensive to produce. If we are unsuccessful in our efforts to control and reduce supplier costs, our operating results will suffer. 
+
+Finally, in October 2013, we entered into an amendment to our existing supply agreement with Panasonic Corporation in order to address our anticipated short- to medium-term lithium-ion battery cell needs. While we expect that this supply agreement, as amended, will provide us with sufficient cells for the next few years, we may not be able to meet our long-term needs, including for Model 3 and other programs we may introduce, without securing additional suppliers or other sources for cells. We have signed an agreement with Panasonic to be our partner in the Gigafactory and be responsible for, among other things, manufacturing cells from there for use in our products. If we encounter unexpected difficulties with our current suppliers, including Panasonic, and if we are unable to fill these needs from other suppliers, we could experience production delays, which could have a material adverse effect on our financial condition and operating results.
+
+Our future growth is dependent upon consumers’ willingness to adopt electric vehicles.
+
+Our growth is highly dependent upon the adoption by consumers of alternative fuel vehicles in general and electric vehicles in particular. If the market for electric vehicles does not develop as we expect, or develops more slowly than we expect, our business, prospects, financial condition and operating results will be harmed. The market for alternative fuel vehicles is relatively new, rapidly evolving, and subject to numerous external factors, such as: 
+
+ 
+
+·
+
+p
+erceptions about electric vehicle quality, safety, performance, cost, and the convenience of charging; 
+
+ 
+
+·
+
+perceptions about the limited range over which electric vehicles may be driven on a single battery charge; 
+
+ 
+
+·
+
+the availability of other types of alternative fuel vehicles, including plug-in hybrid electric vehicles, improvements in the fuel economy of the internal combustion engine; 
+
+ 
+
+·
+
+volatility in the cost of oil and gasoline; 
+
+ 
+
+·
+
+government regulations and economic incentives;
+
+ 
+
+·
+
+and access to charging facilities.
+
+If we fail to manage future growth effectively as we rapidly grow our company, especially internationally, we may not be able to produce, market, sell and service our vehicles successfully.
+
+Any failure to manage our growth effectively could materially and adversely affect our business, prospects, operating results and financial condition. We continue to expand our operations significantly internationally, particularly in Asia. Our future operating results depend to a large extent on our ability to manage this expansion and growth successfully. Risks that we face in undertaking this global expansion include 
+controlling expenses; establishing sufficient sales, service and Supercharger facilities in a timely manner; adapting our products to meet local requirements; implementing the required infrastructure, systems and processes; and
+ finding and hiring a significant number of additional personnel, including manufacturing personnel, design personnel, engineers and service technicians. 
+
+15
+
+If we are unable to adequately reduce the manufacturing costs of Model S, 
+control manufacturing costs for Model X, or otherwise control the costs associated with operating our business, our financial condition and operating results will suffer. 
+
+As we have gradually ramped production of Model S, manufacturing costs per vehicle have decreased. While we expect ongoing cost reductions to be realized by both us and our suppliers, there is no guarantee we will be able to achieve sufficient cost savings to reach our gross margin and profitability goals. We incur significant costs related to procuring the raw materials required to manufacture our vehicles, assembling vehicles and compensating our personnel. We may also incur substantial costs or cost overruns in increasing the production capability of our Model S, Model X and powertrain manufacturing facilities. Furthermore, if we are unable to produce Model X pursuant to our plan due to cost overruns or other unexpected costs, we may not be able to meet our gross margin and other financial targets.
+
+Furthermore, many of the factors that impact our operating costs are beyond our control, such as potential increases in the costs of our raw materials and components, such as lithium-ion battery cells or aluminum used to produce body panels. If we are unable to keep our operating costs aligned with the level of revenues we generate, our operating results, business and prospects will be harmed. 
+
+We may fail to meet our publicly announced guidance or other expectations about our business, which would cause our stock price to decline. 
+
+We occasionally provide guidance regarding our expected financial and business performance, such as projections regarding sales and production, as well as anticipated future revenues, gross margins, profitability and cash flows. Correctly identifying key factors affecting business conditions and predicting future events is inherently an uncertain process and our guidance may not ultimately be accurate. Our guidance is based on certain assumptions such as those relating to anticipated production and sales volumes and average sales prices, supplier and commodity costs, and planned cost reductions. If our guidance is not accurate or varies from actual results due to our inability to meet our assumptions or the impact on our financial performance that could occur as a result of various risks and uncertainties, the market value of our common stock could decline significantly. 
+
+Our vehicles make use of lithium-ion battery cells, which have been observed to catch fire or vent smoke and flame, and such events have raised concerns, and future events may lead to additional concerns, about the batteries used in automotive applications. 
+
+The battery packs that we produce make use of lithium-ion cells. On rare occasions, lithium-ion cells can rapidly release the energy they contain by venting smoke and flames in a manner that can ignite nearby materials as well as other lithium-ion cells. 
+
+While we have designed the battery pack to passively contain any single cell’s release of energy without spreading to neighboring cells. There can be no assurance that a field or testing failure of our vehicles or other battery packs that we produce will not occur, which could subject us to lawsuits, product recalls, or redesign efforts, all of which would be time consuming and expensive. Also, negative public perceptions regarding the suitability of lithium-ion cells for automotive applications or any future incident involving lithium-ion cells such as a vehicle or other fire, even if such incident does not involve our vehicles, could seriously harm our business.
+
+In addition, we store a significant number of lithium-ion cells at our manufacturing facility. Any mishandling of battery cells may cause disruption to the operation of our facilities. While we have implemented safety procedures related to the handling of the cells, there can be no assurance that a safety issue or fire related to the cells would not disrupt our operations. Such damage or injury would likely lead to adverse publicity and potentially a safety recall. Moreover, any failure of a competitor’s electric vehicle may cause indirect adverse publicity for us and our electric vehicles. Such adverse publicity would negatively affect our brand and harm our business, prospects, financial condition and operating results. 
+
+We are exposed to fluctuations in currency exchange rates, which could negatively affect our financial results
+
+Our revenues and costs denominated in foreign currencies are not completely matched. As we have increased Model S deliveries in markets outside of the United States, we have much higher revenues than costs denominated in other currencies such as the euro, Norwegian kroner, Chinese yuan and Canadian dollar. The recent strengthening of the U.S. dollar therefore has reduced, and any further strengthening of the U.S. dollar would tend to further reduce our revenues as measured in U.S. dollars. In addition, a portion of our costs and expenses have been, and we anticipate will continue to be, denominated in foreign currencies, including the Japanese yen. If we do not have fully offsetting revenues in these currencies and if the value of the U.S. dollar depreciates significantly against these currencies, our costs as measured in U.S. dollars as a percent of our revenues will correspondingly increase and our margins will suffer. As a result, our operating results could be adversely affected.
+
+16
+
+Our resale value guarantee and leasing programs expose us to the risk that the resale values of vehicles returned to us are lower than our estimates and may result in lower revenues, gross margin, profitab
+ility and liquidity. 
+
+We offer resale value guarantees to many of our customers, under which such customers may sell their vehicles back to us at certain points in time at pre-determined resale values. Customers can lease our vehicles through both leasing partners and from us directly, through our captive finance companies. The resale values of any vehicles resold or returned to us pursuant to these programs may be lower than our estimates, which are based on a limited secondary market for our vehicles. If the volume of vehicles returned to us is higher than our estimates and/or we are not able to resell them, timely or at all, our liquidity could be negatively impacted. In cases where customers retain their vehicles past the guarantee period, our gross margin will be negatively impacted as all remaining revenues and costs related to the vehicle will be recognized at no gross profit. 
+
+We apply lease accounting on sales of vehicles with a resale value guarantee and on leases made directly by us. Under lease accounting, we recognize the associated revenues and costs of the vehicle sale over time rather than fully upfront at vehicle delivery. As a result, these programs generate lower revenues in the period the car is delivered and higher gross margins during the period of the resale value guarantee as compared to purchases in which the resale value guarantee does not apply. A higher than anticipated uptake under these programs could therefore have an adverse impact on our near term revenues and operating results. Moreover, unlike the resale value guarantee program or programs with leasing partners which do not impact our cash flows and liquidity at the time of vehicle delivery, under a lease held directly by us, we may receive only a very small portion of the total vehicle purchase price at the time of lease, followed by a stream of payments over the term of the lease. To the extent we expand our leasing program without securing external financing or business partners to support such expansion, our cash flow and liquidity could also be negatively impacted. 
+
+If we fail to effectively manage the residual, financing and credit risks related to our direct Tesla leasing programs our business may suffer. 
+
+We offer financing arrangements through our local subsidiaries in the United States, Canada, Germany and the UK, including leasing directly through certain of those subsidiaries. The profitability of the leasing program depends on our ability to accurately project residual values, secure adequate financing and/or business partners to fund and grow this program, and manage customer credit risk. If actual residual values of our vehicles are below our estimates, we may suffer lower profitability or potentially have losses. If we are unable to adequately fund our leasing program with either internal funds or external financing sources, we may be unable to grow our sales. Additionally, if we do not properly screen customers for their creditworthiness, we may be exposed to excessive credit risks and associated losses. Furthermore, if our leasing business grows substantially, our business may suffer if we cannot effectively manage the greater levels of residual and credit risks resulting from growth. Finally, if we do not successfully monitor and comply with applicable national, state and/or local financial regulations and consumer protection laws governing lease transactions, we may become subject to enforcement actions or penalties, either of which may harm our business.
+
+Increases in costs, disruption of supply or shortage of raw materials, in particular lithium-ion cells, could harm our business.
+
+We may experience increases in the cost or a sustained interruption in the supply or shortage of raw materials. Any such increase or supply interruption could materially and negatively impact our business, prospects, financial condition and operating results. We use various raw materials in our business including aluminum, steel, nickel and copper. The prices for these raw materials fluctuate depending on market conditions and global demand for these materials and could adversely affect our business and operating results. For instance, we are exposed to multiple risks relating to lithium-ion cells. These risks include:
+
+ 
+
+·
+
+the inability or unwillingness of current battery manufacturers to build or operate battery cell manufacturing plants to supply the numbers of lithium-ion cells we require;
+
+ 
+
+·
+
+disruption in the supply of cells due to quality issues or recalls by battery cell manufacturers;
+
+ 
+
+·
+
+an increase in the cost of raw materials used in the cells; and
+
+ 
+
+·
+
+fluctuations in the value of the Japanese yen against the U.S. dollar as our battery cell purchases are currently denominated in Japanese yen. 
+
+Our business is dependent on the continued supply of battery cells for the battery packs used in our vehicles and energy storage products. While we believe several sources of the battery cells are available for such battery packs, we have fully qualified only a very limited number of suppliers for the cells used in such battery packs and have very limited flexibility in changing cell suppliers. In particular, we have fully qualified only one supplier for the cells used in battery packs for our production vehicles. Any disruption in the supply of battery cells from such vendors could disrupt production of our vehicles and of the battery packs we produce for other automobile manufacturers until such time as a different supplier is fully qualified. Furthermore, fluctuations or shortages in petroleum and other economic conditions may cause us to experience significant increases in freight charges and raw material costs. Substantial increases in the prices for our raw materials or prices charged to us, such as those charged by our battery cell manufacturers, would increase our operating costs, and could reduce our margins if we cannot recoup the increased costs through increased vehicle prices. Any attempts to increase vehicle prices in response to increased raw material costs could result in cancellations of vehicle orders and reservations and therefore materially and adversely affect our brand, image, business, prospects and operating results.
+
+17
+
+We may become subject to product liability claims, which could harm our financial condition and liquidity if we are not able to successfully defend or insure ag
+ainst such claims.
+
+Product liability claims could harm our business, prospects, operating results and financial condition. The automobile industry experiences significant product liability claims and we face inherent risk of exposure to claims in the event our vehicles do not perform as expected resulting in personal injury or death. We also may face claims related to any misuse or failures of our new autopilot technology. A successful product liability claim against us with respect to any aspect of our vehicles could require us to pay a substantial monetary award. Our risks in this area are particularly pronounced given the limited number of vehicles delivered to date and limited field experience of those vehicles. Moreover, a product liability claim could generate substantial negative publicity about our vehicles and business and would have material adverse effect on our brand, business, prospects and operating results. We self-insure against the risk of product liability claims, meaning that any product liability claims will have to be paid from company funds, not by insurance. 
+
+The automotive market is highly competitive, and we may not be successful in competing in this industry. We currently face competition from new and established U.S. and international competitors and expect to face competition from others in the future, including competition from companies with new technology. 
+
+The worldwide automotive market, particularly for alternative fuel vehicles, is highly competitive today and we expect it will become even more so in the future. Many established and new automobile manufacturers have entered or have announced plans to enter the alternative fuel vehicle market. For example, BMW, Daimler, Nissan and many other large companies have announced or are also reported to be developing electric vehicles. In addition, several manufacturers, including General Motors, Toyota, Ford and Honda, are selling hybrid vehicles, including plug-in hybrid vehicles. Most of our current and potential competitors have significantly greater financial, technical, manufacturing, marketing and other resources than we do and may be able to devote greater resources to the design, development, manufacturing, distribution, promotion, sale and support of their products. Virtually all of our competitors have more extensive customer bases and broader customer and industry relationships than we do and almost all of these companies have longer operating histories and greater name recognition than we do. Increased competition could result in lower vehicle unit sales, price reductions, revenue shortfalls, loss of customers and loss of market share, which could harm our business, prospects, financial condition and operating results.
+
+Demand in the automobile industry is volatile, which may lead to lower vehicle unit sales and adversely affect our operating results. 
+
+Volatility of demand in the automobile industry may materially and adversely affect our business, prospects, operating results and financial condition. The markets in which we currently compete and plan to compete in the future have been subject to considerable volatility in demand in recent periods, including recent softening of the premium sedan category. As a low volume vehicle producer, we have less financial resources than more established automobile manufacturers to withstand changes in the market and disruptions in demand. Volatility in demand may lead to lower vehicle unit sales and increased inventory, which may result in further downward price pressure and adversely affect our business, prospects, financial condition and operating results. These effects may have a more pronounced impact on our business given our relatively smaller scale and financial resources as compared to many incumbent automobile manufacturers.
+
+If we are unable to establish and maintain confidence in our long-term business prospects among consumers, analysts and within our industry, then our financial condition, operating results, business prospects and stock price may suffer materially.
+
+Consumers may be less likely to purchase our vehicles now if they are not convinced that our business will succeed or that our operations will continue for many years. Similarly, suppliers and other third parties will be less likely to invest time and resources in developing business relationships with us if they are not convinced that our business will succeed. Accordingly, in order to build and maintain our business, we must maintain confidence among customers, suppliers, analysts and other parties in our liquidity and long-term business prospects. Maintaining such confidence may be particularly complicated by certain factors, such as our limited operating history, unfamiliarity with our products, competition and uncertainty regarding the future of electric vehicles. Many of these factors are largely outside our control, and any negative perceptions about our long-term business prospects, even if exaggerated or unfounded, would likely harm our business and make it more difficult to raise additional funds if needed.
+
+Our vehicles have unique servicing requirements, and we are using a different service model from the one typically used in the automobile industry. If we are unable to address the service requirements of our existing and future customers, our business will be materially and adversely affected. 
+
+Servicing electric vehicles is different than servicing vehicles with internal combustion engines and requires specialized skills, including high voltage training and servicing techniques. If we are unable to satisfactorily service our vehicles, our ability to generate customer loyalty, grow our business and sell additional vehicles could be impaired.
+
+18
+
+We service our vehicles through our company-owned Tesla service cen
+ters, certain of our stores, and through our mobile service technicians known as the Tesla Rangers. We will need to open new standalone service centers in locations around the world and hire and train significant numbers of new employees to staff these ser
+vice centers and act as Tesla Rangers in order to successfully maintain our fleet of delivered vehicles. If we do not continue to adequately address the service requirements of our customers to their satisfaction, particularly as the volume of vehicles we 
+are able to deliver annually increases, our business would be harmed.
+
+Our plan to expand our network of Tesla stores, service centers and Superchargers will require significant cash investments and management resources and may not meet our expectations with respect to additional sales of our electric vehicles. In addition, we may not be able to open stores or service centers in certain states or Superchargers in desired locations.
+
+Our plan to expand our network of Tesla stores, service centers and Superchargers will require significant cash investments and management resources and may not meet our expectations with respect to additional sales of our vehicles. This ongoing global expansion may not have the desired effect of increasing sales and expanding our brand presence to the degree we are anticipating. We will also need to ensure we are in compliance with any regulatory requirements applicable to the sale and service of our vehicles in those jurisdictions, which could take considerable time and expense. If we experience any delays in expanding our network of Tesla stores, service centers and Superchargers, this could lead to a decrease in sales of our vehicles and could negatively impact our business, prospects, financial condition and operating results. 
+
+We face risks associated with our international operations and expansion, including unfavorable regulatory, political, tax and labor conditions and establishing ourselves in new markets, all of which could harm our business.
+
+We currently have international operations and subsidiaries in various countries and jurisdictions that are subject to the legal, political, regulatory and social requirements and economic conditions in these jurisdictions. Additionally, as part of our growth strategy, we will continue to expand our sales, service and Supercharger locations internationally. We have limited experience, however, selling and servicing our products internationally, as well as limited experience installing and operating Superchargers internationally. Furthermore, international expansion requires us to make significant expenditures, including the establishment of local operating entities, hiring of local employees and establishing facilities in advance of generating any revenue. 
+
+We are subject to a number of risks associated with international business activities that may increase our costs, impact our ability to sell our electric vehicles and require significant management attention. These risks include 
+conforming our vehicles to various international regulatory and safety requirements, difficulty in establishing, staffing and managing foreign operations, challenges in attracting customers, foreign government taxes, regulations and permit requirements, our ability to enforce our contractual rights; trade restrictions, customs regulations, tariffs and price or exchange controls, and preferences of foreign nations for domestically produced vehicles.
+
+Additionally, as we have expanded into new international markets, we historically faced challenges with ensuring that our charging equipment works successfully with the charging infrastructure in such markets, including in Norway and China. If customers experience problems with the way our charging equipment works with the local charging infrastructure, or we are unable to adapt our equipment to resolve such problems, then the viability and acceptance of our vehicles in such markets could be materially and adversely affected. If we fail to successfully address these risks, our business, prospects, operating results and financial condition could be materially harmed.
+
+The unavailability, reduction or elimination of government and economic incentives in the U.S. and abroad supporting the development and adoption of electric vehicles could have some impact on demand for our vehicles.
+
+We currently benefit from certain government and economic incentives supporting the development and adoption of electric vehicles. In the United States and abroad, such incentives include, among other things, tax credits or rebates that encourage the purchase of electric vehicles. In Norway, for example, the purchase of electric vehicles is not currently subject to import taxes, taxes on non-recurring vehicle fees, the 25% value added tax or the purchase taxes that apply to the purchase of gas-powered vehicles. Notably, the quantum of incentive programs promoting electric vehicles is a tiny fraction of the amount of incentives that are provided to gas-powered vehicles through the oil and gas industries, notwithstanding that the former promotes social good while the latter contributes to significant social harm. Nevertheless, even the limited benefits from such programs could be reduced, eliminated or exhausted. For example, on January 1, 2016, a previously available incentive in Denmark that favored the purchase of electric vehicles expired and was replaced with a newly phased-in incentive that is less generous than the incentive that it replaced. In certain circumstances, there is pressure from the oil and gas lobby or related special interests to bring about such developments, which could have some negative impact on demand for our vehicles.
+
+19
+
+Our strategic relationships with third parties, such as Panasonic, are subject to various risks which could adversely affect our business and future prospects.
+
+Our strategic relationships with third parties, such as Panasonic which supplies us with battery cells for use in Model S and Model X and which is our strategic partner in the Gigafactory, pose various risks to us, including potential loss of access to important technology and parts for producing, servicing and supporting our products, potential loss of business and adverse publicity. Moreover, factors that may not be within our partners’ control, such as materials pricing, may impact our ability to realize the goals of certain strategic relationships, such as cost and gross margin targets. In addition, these third parties may not perform as expected under our agreements with them, such as with respect to quality of production parts and timeliness of their deliveries, and we may have disagreements or disputes with these third parties. The occurrence of any of the foregoing could adversely affect our business, prospects, financial condition and operating results.
+
+If we are unable to attract and/or retain key employees and hire qualified personnel, our ability to compete could be harmed.
+
+The loss of the services of any of our key employees could disrupt our operations, delay the development and introduction of our vehicles and services, and negatively impact our business, prospects and operating results. In particular, we are highly dependent on the services of Elon Musk, our Chief Executive Officer, and JB Straubel, our Chief Technical Officer. 
+
+None of our key employees is bound by an employment agreement for any specific term and we may not be able to successfully attract and retain senior leadership necessary to grow our business. Our future success depends upon our ability to attract and retain executive officers and other key technology, sales, marketing, engineering, manufacturing and support personnel and any failure to do so could adversely impact our business, prospects, financial condition and operating results. 
+
+Key talent may leave Tesla due to various factors, such as a very competitive labor market for talented individuals with automotive experience. Currently in California, there is increasing competition for talented individuals with the specialized knowledge of electric vehicles, software engineers, manufacturing engineers and other skilled employees and this competition affects both our ability to retain key employees and hire new ones. Our continued success depends upon our continued ability to hire new employees in a timely manner and retain current employees. Additionally, we compete with both mature and prosperous companies that have far greater financial resources than we do and start-ups and emerging companies that promise short-term growth opportunities. Any difficulties in retaining current employees or recruiting new ones would have an adverse effect on our performance.
+
+We are highly dependent on the services of Elon Musk, our Chief Executive Officer.
+
+We are highly dependent on the services of Elon Musk, our Chief Executive Officer, Product Architect, Chairman of our Board of Directors and largest stockholder. Although Mr. Musk spends significant time with Tesla and is highly active in our management, he does not devote his full time and attention to Tesla. Mr. Musk also currently serves as Chief Executive Officer and Chief Technical Officer of Space Exploration Technologies, a developer and manufacturer of space launch vehicles, and Chairman of SolarCity, a solar provider. 
+
+We are subject to various environmental and safety laws and regulations that could impose substantial costs upon us and negatively impact our ability to operate our manufacturing facilities.
+
+As an automobile manufacturer, we are subject to complex environmental, health and safety laws and regulations at numerous levels, including laws relating to the use, handling, storage, disposal and human exposure to hazardous materials, both in the United States and abroad. The costs of compliance, including remediating contamination if any is found on our properties, and of any changes to our operations mandated by new laws or amendments to existing laws may be significant. We may also face unexpected delays in obtaining the necessary permits and approvals required by such laws in connection with our manufacturing facilities, which would hinder our operation of these facilities. Such costs and delays may adversely impact our business prospects and operating results. Furthermore, any violations of these laws may result in substantial fines and penalties, remediation costs, third party damages, or a suspension or cessation of our operations.
+
+Our business may be adversely affected by any disruptions caused by union activities. 
+
+Although none of our employees is currently represented by a labor union, it is common for employees at automobile companies to belong to a union, which can result in higher employee costs and increased risk of work stoppages. Although we work diligently to provide the best possible work environment for our employees, they may still decide to join or seek recognition to form a labor union, or we may be required to become a union signatory. Furthermore, we are directly or indirectly dependent upon companies with unionized work forces, such as parts suppliers and trucking and freight companies, and work stoppages or strikes organized by such unions could have a material adverse impact on our business, financial condition or operating results. If a work stoppage occurs, it could delay the manufacture and sale of our products and have a material adverse effect on our business, prospects, operating results or financial condition.
+
+20
+
+We are subject to substantial regulation, which is evolving, and unfavorable changes or failure by us to comp
+ly with these regulations could substantially harm our business and operating results. 
+
+Motor vehicles are subject to substantial regulation under international, federal, state, and local laws. We incur significant costs in complying with these regulations, and may be required to incur additional costs to comply with any changes to such regulations. Also, we are subject to laws and regulations applicable to the import, sale and service of automobiles internationally. For example, we are required to meet vehicle-specific safety standards that are often materially different from U.S. requirements, thus resulting in additional investment into the vehicles and systems to ensure regulatory compliance. This process necessitates that foreign regulatory official’s review and certify our vehicles prior to market entry. In addition, we must comply with regulations applicable to vehicles after they enter the market, including foreign reporting requirements and recall management systems.
+
+Additionally, we recently released a vehicle software update that delivers a range of new Autopilot features that relieve drivers of the most tedious and potentially dangerous aspects of road travel. As Autopilot is a completely new feature that U.S. and foreign regulators have limited experience with, there is a risk that regulators could take actions impacting whether and how our customers are able to use our vehicles equipped for Autopilot, which could adversely affect our business.
+
+We are subject to various privacy and consumer protection laws.
+
+Our privacy policy is posted on our website, and any failure by us or our vendor or other business partners to comply with it or with federal, state or international privacy, data protection or security laws or regulations could result in regulatory or litigation-related actions against us, legal liability, fines, damages and other costs. Although we take steps to protect the security of our customers’ personal information, we may be required to expend significant resources to comply with data breach requirements if third parties improperly obtain and use the personal information of our customers or we otherwise experience a data loss with respect to customers’ personal information. A major breach of our network security and systems could have negative consequences for our business and future prospects, including possible fines, penalties and damages, reduced customer demand for our vehicles, and harm to our reputation and brand.
+
+We may be compelled to undertake product recalls or take other actions, which could adversely affect our brand image and financial performance. 
+
+Any product recall in the future may result in adverse publicity, damage our brand and adversely affect our business, prospects, operating results and financial condition. We previously experienced product recalls in May 2009, October 2010, June 2013 and November 2015, none of which was related to our electric powertrain or that resulted in a vehicle crash or personal injury reported to us. In April 2009, we determined that a condition caused by insufficient torqueing of the rear inner hub flange bolt existed in some of our Tesla Roadsters, as a result of a missed process during the manufacture of the Tesla Roadster glider. In October 2010, we initiated a product recall after the 12 volt, low voltage auxiliary cable in a single vehicle chafed against the edge of a carbon fiber panel in the vehicle causing a short, smoke and possible fire behind the right front headlamp of the vehicle. In June 2013, we initiated a recall of slightly more than one thousand Model S vehicles to inspect and repair rear seat strikers that may have been compromised during the assembly process. Rear seat strikers are used to retain the rear seat backs in an upright position. Failure of this component may have resulted in collapse of the rear seat back during a crash. In November 2015, we initiated a recall 
+after we discovered a single customer-owned Model S with a front seat belt that was not properly connected to the outboard lap pretensioner.
+ Furthermore, in January 2014, we implemented a firmware update to address issues with certain Universal Mobile Connector NEMA 14-50 adapters, which are part of the charging units and are not part of the vehicles themselves, potentially overheating during charging. In the future, we may at various times, voluntarily or involuntarily, initiate a recall if any of our vehicles or our electric powertrain components that we provide to other OEMs, including any systems or parts sourced from our suppliers, prove to be defective or noncompliant with applicable federal motor vehicle safety standards. Such recalls, whether voluntary or involuntary or caused by systems or components engineered or manufactured by us or our suppliers, involve significant expense and diversion of management attention and other resources, and could adversely affect our brand image in our target markets, as well as our business, prospects, financial condition and results of operations.
+
+Our current and future warranty reserves may be insufficient to cover future warranty claims which could adversely affect our financial performance. 
+
+If our warranty reserves are inadequate to cover future warranty claims on our vehicles, our business, prospects, financial condition and operating results could be materially and adversely affected. Warranty reserves include management’s best estimate of the projected costs to repair or to replace items under warranty. These estimates are based on actual claims incurred to-date and an estimate of the nature, frequency and costs of future claims. These estimates are inherently uncertain and changes to our historical or projected experience may cause material changes to our warranty reserves in the future. Subject to separate limited warranties for the supplemental restraint system and battery, we provide a four year or 50,000 mile New Vehicle Limited Warranty for the purchasers of new Model S and Model X vehicles. The New Vehicle Limited Warranty for Model S and Model X also covers the drive unit for eight years and the battery for a period of eight years or 125,000 miles or unlimited miles, depending on the size of the vehicle’s battery, although the battery’s charging capacity is not covered under the New Vehicle Limited Warranty or any Extended Service plan.
+
+21
+
+In addition, customers h
+ave the opportunity to purchase an Extended Service plan for the period after the end of the New Vehicle Limited Warranty for Model S and Model X to cover additional services for an additional four years or 50,000 miles, provided it is purchased within a s
+pecified period of time. The New Vehicle Limited Warranty and Extended Service plans for the Model S and Model X are subject to certain limitations, exclusions or separate warranties, including certain wear items, such as tires, brake pads, paint and gener
+al appearance, and battery performance, and is intended to cover parts and labor to repair defects in material or workmanship in the vehicle including the body, chassis, suspension, interior, electronic systems, powertrain and brake system. Additionally, i
+n 2013, as part of our ongoing efforts to improve the customer ownership experience, we expanded the battery pack warranty and also eliminated the annual service requirement that was needed to keep the New Vehicle Limited Warranty in effect. Should this ch
+ange in warranty coverage lead to an increase in warranty claims, we may need to record additional warranty reserves, which would negatively affect our profitability.
+
+We are currently expanding and improving our information technology systems and use security measures designed to protect our systems against breaches and cyber-attacks. If these efforts are not successful, our business and operations could be disrupted and our operating results and reputation could be harmed. 
+
+We are currently expanding and improving our information technology systems, including implementing new internally developed systems, to assist us in the management of our business. In particular, our volume production of multiple vehicles necessitates continued development, maintenance and improvement of our information technology systems in the U.S. and abroad, which include product data management, procurement, inventory management, production planning and execution, sales, service and logistics, dealer management, financial, tax and regulatory compliance systems. The implementation, maintenance and improvement of these systems require significant management time, support and cost. Moreover, there are inherent risks associated with developing, improving and expanding our core systems as well as implementing new systems, including the disruption of our data management, procurement, manufacturing execution, finance, supply chain and sales and service processes. These risks may affect our ability to manage our data and inventory, procure parts or supplies or manufacture, sell, deliver and service vehicles, or achieve and maintain compliance with, or realize available benefits under, tax laws and other applicable regulations. We also maintain information technology measures designed to protect us against system security risks, data breaches and cyber-attacks.
+
+We cannot be sure that these systems or their required functionality will be effectively implemented, maintained or expanded as planned. If we do not successfully implement, maintain or expand these systems as planned, our operations may be disrupted, our ability to accurately and/or timely report our financial results could be impaired, and deficiencies may arise in our internal control over financial reporting, which may impact our ability to certify our financial results. Moreover, our proprietary information could be compromised and our reputation may be adversely affected. If these systems or their functionality do not operate as we expect them to, we may be required to expend significant resources to make corrections or find alternative sources for performing these functions.
+
+Our insurance strategy may not be adequate to protect us from all business risks.
+
+We may be subject, in the ordinary course of business, to losses resulting from products liability, accidents, acts of God and other claims against us, for which we may have no insurance coverage. While we currently maintain general liability, automobile, property, workers’ compensation, and directors’ and officers’ insurance policies, as a general matter, we do not maintain as much insurance coverage as many other companies do, and in some cases, we do not maintain any at all. Additionally, the policies that we do have may include significant deductibles, and we cannot be certain that our insurance coverage will be sufficient to cover all future claims against us. A loss that is uninsured or which exceeds policy limits may require us to pay substantial amounts, which could adversely affect our financial condition and operating results.
+
+Our financial results may vary significantly from period-to-period due to fluctuations in our operating costs.
+
+We expect our period-to-period operating results to vary based on our operating costs which we anticipate will increase significantly in future periods as we, among other things, design, develop and manufacture Model 3, Tesla Energy products and other future products, increase the production capacity at our manufacturing facilities to produce vehicles at higher volumes, including ramping up the production of Model X, develop the Gigafactory, open new Tesla service centers with maintenance and repair capabilities, open new Supercharger locations, increase our sales and marketing activities, and increase our general and administrative functions to support our growing operations. As a result of these factors, we believe that quarter-to-quarter comparisons of our operating results, especially in the short-term, are not necessarily meaningful and that these comparisons cannot be relied upon as indicators of future performance. Moreover, our operating results may not meet expectations of equity research analysts or investors. If any of this occurs, the trading price of our stock could fall substantially, either suddenly or over time.
+
+22
+
+Any u
+nauthorized control or manipulation of our vehicles’ systems could result in loss of confidence in us and our vehicles and harm our business.
+
+Our vehicles contain complex information technology systems. For example, our vehicles are designed with built-in data connectivity to accept and install periodic remote updates from us to improve or update the functionality of our vehicles. We have designed, implemented and tested security measures intended to prevent unauthorized access to our information technology networks, our vehicles and their systems. However, hackers have reportedly attempted, and may attempt in the future, to gain unauthorized access to modify, alter and use such networks, vehicles and systems to gain control of, or to change, our vehicles’ functionality, user interface and performance characteristics, or to gain access to data stored in or generated by the vehicle. We encourage reporting of potential vulnerabilities in the security of our vehicles via our security vulnerability reporting policy, and we aim to remedy any reported and verified vulnerabilities. Accordingly, we have received reports of potential vulnerabilities in the past and have attempted to remedy them. However, there can be no assurance that vulnerabilities will not be identified in the future, or that our remediation efforts are or will be successful.
+
+Any unauthorized access to or control of our vehicles or their systems or any loss of data could result in legal claims or proceedings. In addition, regardless of their veracity, reports of unauthorized access to our vehicles, their systems or data, as well as other factors that may result in the perception that our vehicles, their systems or data are capable of being “hacked,” could negatively affect our brand and harm our business, prospects, financial condition and operating results.
+
+If we had a desire or need to raise additional funds and could not do so, our operations and prospects could be negatively affected
+
+We expect that our principal sources of liquidity will provide us adequate liquidity based on our current plans. However, if the costs for developing, manufacturing and delivering our current or future vehicles exceed our expectations or if we incur any significant unplanned expenses or embark on or accelerate new significant strategic investments, such as the Gigafactory, we may need to raise additional funds. We need sufficient capital to fund our ongoing operations, continue research and development projects, including those for our planned Model 3 vehicle, establish sales and service centers, build and deploy Superchargers and to make the investments in tooling and manufacturing capital required to introduce new vehicles. If we cannot raise additional funds on favorable terms or at all when we need them, our financial condition, results of operations, business and prospects could be materially adversely affected.
+
+We may face regulatory limitations on our ability to sell vehicles directly which could materially and adversely affect our ability to sell our electric vehicles. 
+
+We sell our vehicles from our Tesla stores as well as over the internet. We may not be able to sell our vehicles through this sales model in each state in the United States as some states have laws that may be interpreted to impose limitations on this sales model, including laws that prohibit manufacturers from selling vehicles directly to consumers without the use of an independent dealership or without a physical presence in the state. In certain states in which we are not able to obtain dealer licenses, we have worked with state regulators to open galleries, which are not full retail locations.
+
+The application of these state laws to our operations continues to be difficult to predict. Laws in some states have limited our ability to obtain dealer licenses from state motor vehicle regulators and may continue to do so.
+
+In addition, decisions by regulators permitting us to sell vehicles may be subject to challenges as to whether such decisions comply with applicable state motor vehicle industry laws. For example, vehicle dealer associations in New York, Ohio, Georgia and Massachusetts have filed lawsuits to revoke dealer licenses issued to us. These lawsuits have been dismissed, and in one court decision, the Supreme Court of Massachusetts held that state franchise laws like the one in Massachusetts do not restrict a manufacturer, like Tesla, that does not use franchised dealers from selling its vehicles directly to consumers. Such results have reinforced our continuing belief that state laws were not designed to prevent our distribution model. A similar lawsuit has been filed in Missouri. Possible additional challenges in other states, if successful, could restrict or prohibit our ability to sell our vehicles to residents in such states. In some states, there have also been regulatory and legislative efforts by vehicle dealer associations to propose bills and regulations that, if enacted, would prevent us from obtaining dealer licenses in their states given our current sales model. Other states, such as New Jersey, New York, Ohio and Pennsylvania, have passed legislation that clarifies our ability to operate, but at the same time limits the number of dealer licenses we can obtain or stores that we can operate.
+
+Internationally, there may be laws in jurisdictions we have not yet entered or laws we are unaware of in jurisdictions we have entered that may restrict our sales or other business practices. Even for those jurisdictions we have analyzed, the laws in this area can be complex, difficult to interpret and may change over time. 
+
+23
+
+We may need to defend ourselves against patent or trademark infringement claims, which may be time-consuming and would cause us to incur substantial costs. 
+
+Companies, organizations or individuals, including our competitors, may hold or obtain patents, trademarks or other proprietary rights that would prevent, limit or interfere with our ability to make, use, develop, sell or market our vehicles or components, which could make it more difficult for us to operate our business. From time to time, we may receive communications from holders of patents or trademarks regarding their proprietary rights. Companies holding patents or other intellectual property rights may bring suits alleging infringement of such rights or otherwise assert their rights and urge us to take licenses. In addition, if we are determined to have infringed upon a third party’s intellectual property rights, we may be required to do one or more of the following:
+
+ 
+
+·
+
+cease selling, incorporating certain components into, or using vehicles or offering goods or services that incorporate or use the challenged intellectual property;
+
+ 
+
+·
+
+pay substantial damages;
+
+ 
+
+·
+
+seek a license from the holder of the infringed intellectual property right, which license may not be available on reasonable terms or at all;
+
+ 
+
+·
+
+redesign our vehicles or other goods or services; or
+
+ 
+
+·
+
+establish and maintain alternative branding for our products and services.
+
+In the event of a successful claim of infringement against us and our failure or inability to obtain a license to the infringed technology or other intellectual property right, our business, prospects, operating results and financial condition could be materially adversely affected. In addition, any litigation or claims, whether or not valid, could result in substantial costs, negative publicity and diversion of resources and management attention.
+
+Our patent applications may not result in issued patents, which may have a material adverse effect on our ability to prevent others from interfering with our commercialization of our products. 
+
+The status of patents involves complex legal and factual questions and the breadth and effectiveness of patented claims is uncertain. We cannot be certain that we are the first creator of inventions covered by pending patent applications or the first to file patent applications on these inventions, nor can we be certain that our pending patent applications will result in issued patents or that any of our issued patents will afford sufficient protection against someone creating a knockoff of our products, or as a defensive portfolio against a competitor who claims that we are infringing its patents. In addition, patent applications filed in foreign countries are subject to laws, rules and procedures that differ from those of the United States, and thus we cannot be certain that foreign patent applications will result in issued patents in those foreign jurisdictions or that such patents can be effectively enforced, even if they relate to patents issued in the U.S. In addition, others may obtain patents that we need to take a license to or design around, either of which would increase costs and may adversely affect our business, prospects, financial condition and operating results.
+
+Our trademark applications in certain countries remain subject to outstanding opposition proceedings.
+
+We have filed trade and service mark applications for our Tesla marks in various countries in which we currently sell and plan to sell our products and services. Certain of our applications are subject to outstanding opposition proceedings brought by owners or applicants alleging prior applications for or use of similar marks, or refusals issued by trademark offices citing prior applications or registrations for allegedly similar marks. If we cannot resolve these oppositions and refusals and thereby secure registered rights in these countries, the value of the marks representing our exclusive brand name in these countries will be diluted. In addition, there is a risk that the prior rights owners could in the future take actions to challenge our use of the Tesla marks in these countries. Such actions could have a severe impact on our position in these countries and may inhibit our ability to use the Tesla marks in these countries. If we were prevented from using the Tesla marks in any or all of these countries, we would need to expend significant additional financial and marketing resources on establishing an alternative brand identity in these markets.
+
+Our facilities or operations could be damaged or adversely affected as a result of disasters.
+
+Our corporate headquarters and primary manufacturing facilities are all located in Northern California, a region known for seismic activity. If major disasters such as earthquakes or other events occur, or our information system or communications network breaks down or operates improperly, our headquarters and production facilities may be seriously damaged, or we may have to stop or delay production and shipment of our products. We may incur expenses relating to such damages, which could have a material adverse impact on our business, operating results and financial condition.
+
+24
+
+Servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to pay our substanti
+al debt.
+
+We have incurred $3.0 billion in aggregate principal amount of convertible senior notes issued in registered public offerings. Under certain circumstances relating to the reported trading price of our common stock, the holders of our convertible senior notes may convert their notes at their option, upon which we would be obligated to deliver cash payments and/or shares of our common stock to the converting holders. Currently, holders of an aggregate $660.0 million tranche of notes have the right to convert their notes. Moreover, holders of the notes have the right to require us to repurchase their notes upon the occurrence of a fundamental change with respect to us. In addition, we have a senior secured asset-based revolving credit facility (the Credit Facility), under which we had $135 million of borrowings as of December 31, 2015.
+
+Our ability to make scheduled payments of principal when due, to make periodic interest payments or to make other payments pursuant to the terms of our indebtedness, such as with respect to our convertible senior notes upon their conversion or upon demand following a fundamental change, depends on our future performance, which is subject to economic, financial, competitive and other factors beyond our control. Our business may not continue to generate cash flow from operations in the future sufficient to satisfy these obligations or obligations under any future indebtedness we may incur and to make necessary capital expenditures. If we are unable to generate such cash flow, we may be required to adopt one or more alternatives, such as reducing or delaying investments or capital expenditures, selling assets, refinancing or obtaining additional equity capital on terms that may be onerous or highly dilutive. Our ability to refinance our existing or any future indebtedness will depend on the capital markets and our financial condition at such time. In addition, our ability to make required payments under our indebtedness may be limited by law, by regulatory authority or by agreements governing our future indebtedness. We may not be able to engage in any of these activities or engage in these activities on desirable terms or at all, which could result in a default on our existing or future indebtedness. Furthermore, any repayment of any of our existing or future indebtedness prior to their scheduled maturity could have a material adverse effect on our business, results of operations and financial condition.
+
+Our debt agreements contain covenant restrictions that may limit our ability to operate our business. 
+
+The terms of our Credit Facility contain, and any of our other future debt agreements may contain, covenant restrictions that limit our ability to operate our business, including restrictions on our ability to, among other things, 
+incur additional debt or issue guarantees, create liens and make certain voluntary prepayments of specified debt. In addition, under certain circumstances we are required to comply with a fixed charge coverage ratio. 
+
+As a result of these
+ covenants, our ability to respond to changes in business and economic conditions and to obtain additional financing, if needed, may be restricted, and we may be prevented from engaging in transactions that might otherwise be beneficial to us. In addition, our failure to comply with our debt covenants could result in a default under our debt agreements, which could permit the holders to accelerate our obligation to repay the debt. If any of our debt is accelerated, we may not have sufficient funds available to repay it. 
+
+We may still incur substantially more debt or take other actions, which would intensify the risks discussed immediately above.
+
+We and our subsidiaries may, subject to the limitations in the terms of our Credit Facility, incur additional debt, secure existing or future debt, recapitalize our debt or take a number of other actions that are not limited by the terms of the indenture governing our convertible senior notes that could have the effect of diminishing our ability to make payments on the notes when due. 
+
+The classification of our convertible senior notes may have a material effect on our reported financial results.
+
+As described in the Risk Factor “
+Servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to pay our substantial debt,” 
+our convertible senior notes have been historically, and may become in the future, convertible at the option of their holders prior to their scheduled terms under certain circumstances. Even if holders do not elect to convert their notes, the notes become convertible prior to their scheduled maturity dates, we would be required to reclassify such notes and the related debt issuance costs as current liabilities and certain portions of our equity outside of equity to mezzanine equity, which would have an adverse impact on our reported financial results for such quarter, and could have an adverse impact on the market price of our common stock.
+
+25
+
+Risks Related to the Ownership of our Common Stock
+
+The trading price of our common stock is likely to continue to be volatile.
+
+The trading price of our common stock has been highly volatile and could continue to be subject to wide fluctuations in response to various factors, some of which are beyond our control. Our common stock has experienced an intra-day trading high of $286.65 per share and a low of $141.05 per share over the last 52 weeks. The stock market in general, and the market for technology companies in particular, has experienced extreme price and volume fluctuations that have often been unrelated or disproportionate to the operating performance of those companies. Broad market and industry factors may seriously affect the market price of companies’ stock, including ours, regardless of actual operating performance. In addition, in the past, following periods of volatility in the overall market and the market price of a particular company’s securities, securities class action litigation has often been instituted against these companies. For example, a shareholder litigation like this was filed against us in 2013. While the trial court dismissed the plaintiffs’ complaint with prejudice, this litigation (if the trial court’s order is successfully appealed) or others like it could result in substantial costs and a diversion of our management’s attention and resources. 
+
+Conversion of our convertible senior notes may dilute the ownership interest of existing stockholders, including holders who had previously converted their notes, or may otherwise depress the price of our common stock.
+
+The conversion of some or all of our convertible senior notes will dilute the ownership interests of existing stockholders to the extent we deliver shares upon conversion of any of the notes. As described in the Risk Factor “
+Servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to pay our substantial debt,” 
+our convertible senior notes have been historically, and may become in the future, convertible at the option of their holders prior to their scheduled terms under certain circumstances. Any sales in the public market of the common stock issuable upon such conversion could adversely affect prevailing market prices of our common stock. In addition, the existence of the notes may encourage short selling by market participants because the conversion of the notes could be used to satisfy short positions, or anticipated conversion of the notes into shares of our common stock could depress the price of our common stock.
+
+The convertible note hedge and warrant transactions we entered into in connection with the issuance of our convertible senior notes may affect the value of the notes and our common stock.
+
+In connection with each issuance of our convertible senior notes, we entered into convertible note hedge transactions with the hedge counterparties. The convertible note hedge transactions cover, subject to customary anti-dilution adjustments, the number of shares of our common stock that initially underlay the applicable notes. The convertible note hedge transactions are expected to reduce the potential dilution and/or offset potential cash payments we are required to make in excess of the principal amount upon conversion of the applicable notes. We also entered into warrant transactions with the hedge counterparties relating to the same number of shares of our common stock, subject to customary anti-dilution adjustments. However, the warrant transactions could separately have a dilutive effect on our common stock to the extent that the market price per share of our common stock exceeds the applicable strike price of the warrants on the applicable expiration dates.
+
+In addition, the hedge counterparties or their affiliates may modify their hedge positions by entering into or unwinding various derivatives with respect to our common stock and/or purchasing or selling our common stock or other securities of ours in secondary market transactions prior to the maturity of the applicable notes (and are likely to do so during any observation period related to a conversion of notes). This activity could also cause or prevent an increase or a decrease in the market price of our common stock or the notes.
+
+We do not make any representation or prediction as to the direction or magnitude of any potential effect that the transactions described above may have on the prices of the notes or the shares of our common stock. In addition, we do not make any representation that the hedge counterparties have engaged or will engage in these transactions or that these transactions, once commenced, will not be discontinued without notice.
+
+Mr. Musk borrowed funds from affiliates of certain underwriters in our public offerings and/or private placements and has pledged shares of our common stock to secure these borrowings. The forced sale of these shares pursuant to a margin call could cause our stock price to decline and negatively impact our business.
+
+Beginning in June 2011, banking institutions that are affiliated with certain underwriters of our completed public offerings of common stock and our convertible senior notes made extensions of credit to Elon Musk and the Elon Musk Revocable Trust dated July 22, 2003, or the Trust, a portion of which Mr. Musk used to purchase shares of common stock in our public offerings in May 2013 and August 2015 and private placements in June 2011 and June 2013. We are not a party to these loans, which are full recourse against Mr. Musk and the Trust and are secured by pledges of a portion of the Tesla common stock currently owned by Mr. Musk and the Trust and other shares of capital stock of unrelated entities owned by Mr. Musk and the Trust. 
+
+26
+
+If the price of our common stock declines, Mr. Musk may be forced by one or more of the banking institutions to provide additional collater
+al for the loans or to sell shares of Tesla common stock in order to remain within the margin limitations imposed under the terms of his loans. The loans between these banking institutions on the one hand, and Mr. Musk and the Trust on the other hand, proh
+ibit the non-pledged shares currently owned by Mr. Musk and the Trust from being pledged to secure any other loans. These factors may limit Mr. Musk’s ability to either pledge additional shares of Tesla common stock or sell shares of Tesla common stock as 
+a means to avoid or satisfy a margin call with respect to his pledged Tesla common stock in the event of a decline in our stock price that is large enough to trigger a margin call. Any sales of common stock following a margin call that is not satisfied may
+ cause the price of our common stock to decline further.
+
+Anti-takeover provisions contained in our certificate of incorporation and bylaws, the provisions of Delaware law, and the terms of our convertible senior notes could impair a takeover attempt.
+
+Our certificate of incorporation, bylaws, Delaware law and the terms of our convertible senior notes contain provisions which could have the effect of rendering more difficult, delaying or preventing an acquisition deemed undesirable by our board of directors. Our corporate governance documents include provisions:
+
+ 
+
+·
+
+creating a classified board of directors whose members serve staggered three-year terms;
+
+ 
+
+·
+
+authorizing “blank check” preferred stock, which could be issued by the board without stockholder approval and may contain voting, liquidation, dividend and other rights superior to our common stock;
+
+ 
+
+·
+
+limiting the liability of, and providing indemnification to, our directors and officers;
+
+ 
+
+·
+
+limiting the ability of our stockholders to call and bring business before special meetings;
+
+ 
+
+·
+
+requiring advance notice of stockholder proposals for business to be conducted at meetings of our stockholders and for nominations of candidates for election to our board of directors;
+
+ 
+
+·
+
+controlling the procedures for the conduct and scheduling of board and stockholder meetings; and
+
+ 
+
+·
+
+providing the board of directors with the express power to postpone previously scheduled annual meetings and to cancel previously scheduled special meetings.
+
+As a Delaware corporation, we are also subject to provisions of Delaware law, including Section 203 of the Delaware General Corporation law, which prevents some stockholders holding more than 15% of our outstanding common stock from engaging in certain business combinations without approval of the holders of substantially all of our outstanding common stock.
+
+Any provision of our certificate of incorporation or bylaws or Delaware law that has the effect of delaying or deterring a change in control could limit the opportunity for our stockholders to receive a premium for their shares of our common stock, and could also affect the price that some investors are willing to pay for our common stock.
+
+In addition, the terms of the convertible senior notes require us to repurchase the notes in the event of a fundamental change. A takeover of our company would trigger an option of the holders of the notes to require us to repurchase the notes. This may have the effect of delaying or preventing a takeover of our company that would otherwise be beneficial to our stockholders.

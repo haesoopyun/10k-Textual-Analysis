@@ -1,0 +1,2998 @@
+ITEM 7. 
+Management’s Discussion and Analysis of Financial Condition and Results of Operations.
+OVERVIEW
+ 
+Revenue
+Our Automotive sector’s revenue is generated primarily by sales of vehicles, parts, and accessories; we generally treat sales and marketing incentives as a reduction to revenue. Revenue is recorded when all risks and rewards of ownership are transferred to our customers (generally, our dealers and distributors). For the majority of sales, this occurs when products are shipped from our manufacturing facilities. This is not the case, however, with respect to vehicles produced for sale to daily rental car companies that are subject to a guaranteed repurchase option. These vehicles are accounted for as operating leases, with lease revenue and profits recognized over the term of the lease. When we sell the returned vehicle at auction, we recognize a gain or loss on the difference, if any, between actual auction value and the projected auction value. In addition, revenue for finished vehicles we sell to customers or vehicle modifiers on consignment is not recognized until the vehicle is sold to the ultimate customer. 
+Most of the vehicles sold by us to our dealers and distributors are financed at wholesale by Ford Credit. Upon Ford Credit originating the wholesale receivable related to a dealer’s purchase of a vehicle, Ford Credit pays cash to the relevant legal entity in our Automotive sector in payment of the dealer’s obligation for the purchase price of the vehicle. The dealer then pays the wholesale finance receivable to Ford Credit when it sells the vehicle to a retail customer.
+Our Financial Services sector’s revenue is generated primarily from interest on finance receivables, net of certain deferred origination costs that are included as a reduction of financing revenue, and such revenue is recognized over the term of the receivable using the interest method. Also, revenue from operating leases is recognized on a straight-line basis over the term of the lease. Income is generated to the extent revenues exceed expenses, most of which are interest, depreciation, and operating expenses.
+Transactions between our Automotive and Financial Services sectors occur in the ordinary course of business. For example, we offer special retail financing and lease incentives to dealers’ customers who choose to finance or lease our vehicles from Ford Credit. The estimated cost for these incentives is recorded as revenue reduction to 
+Automotive sales 
+at the later of the date the related vehicle sales to our dealers are recorded or the date the incentive program is both approved and communicated. In order to compensate Ford Credit for the lower interest or lease rates offered to the retail customer, we pay the discounted value of the incentive directly to Ford Credit when it originates the retail finance or lease contract with the dealer’s customer. Ford Credit recognizes the amount over the life of retail finance contracts as an element of financing revenue and over the life of lease contracts as a reduction to depreciation. See Note 1 of the Notes to the Financial Statements for a more detailed discussion of transactions and payments between our Automotive and Financial Services sectors. 
+Costs and Expenses
+Our income statement classifies our Automotive total costs and expenses into two categories: (i) cost of sales, and (ii) selling, administrative, and other expenses. We include within cost of sales those costs related to the development, manufacture, and distribution of our vehicles, parts, and accessories. Specifically, we include in cost of sales each of the following: material costs (including commodity costs); freight costs; warranty, including product recall and customer satisfaction program costs; labor and other costs related to the development and manufacture of our products; depreciation and amortization; and other associated costs. We include within selling, administrative, and other expenses labor and other costs not directly related to the development and manufacture of our products, including such expenses as advertising and sales promotion costs. 
+Certain of our costs, such as material costs, generally vary directly with changes in volume and mix of production. In our industry, production volume often varies significantly from quarter to quarter and year to year. Quarterly production volumes experience seasonal shifts throughout the year (including peak retail sales seasons, and the impact on production of model changeover and new product launches). As we have seen in recent years, annual production volumes are heavily impacted by external economic factors, including the pace of economic growth and factors such as the availability of consumer credit and cost of fuel. 
+32
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+As a result, we analyze the profit impact of certain cost changes holding constant present-year volume and mix and currency exchange, in order to evaluate our cost trends absent the impact of varying production and currency exchange levels. We analyze these cost changes in the following categories: 
+•
+Material excluding commodity costs - primarily reflecting the change in cost of purchased parts used in the assembly of our vehicles. 
+•
+Commodity costs - reflecting the change in cost for raw materials (such as steel, aluminum, and resins) used in the manufacture of our products. 
+•
+Structural costs - reflecting the change in costs that generally do not have a directly proportionate relationship to our production volumes, such as labor costs, including pension and health care; other costs related to the development and manufacture of our vehicles; depreciation and amortization; and advertising and sales promotion costs. 
+•
+Warranty and other costs - reflecting the change in cost related to warranty coverage, including product recalls and customer satisfaction actions, as well as the change in freight and other costs related to the distribution of our vehicles and support for the sale and distribution of parts and accessories. 
+While material (including commodity), freight, and warranty costs generally vary directly in proportion to production volume, elements within our structural costs category are impacted to differing degrees by changes in production volume. We also have varying degrees of discretion when it comes to controlling the different elements within our structural costs. For example, depreciation and amortization expense largely is associated with prior capital spending decisions. On the other hand, while labor costs do not vary directly with production volume, manufacturing labor costs may be impacted by changes in volume, for example when we increase overtime, add a production shift or add personnel to support volume increases. Other structural costs, such as advertising or engineering costs, do not necessarily have a directly proportionate relationship to production volume. Our structural costs generally are within our discretion, although to varying degrees, and can be adjusted over time in response to external factors. 
+We consider certain structural costs to be a direct investment in future growth and revenue. For example, increases in structural costs are necessary to grow our business and improve profitability as we expand around the world, invest in new products and technologies, respond to increasing industry sales volume, and grow our market share. 
+Automotive total costs and expenses for full-year 2013 was $135.2 billion. Material costs (including commodity costs) make up the largest portion of our Automotive total costs and expenses, representing in 2013 about two-thirds of the total amount. Of the remaining balance of our Automotive costs and expenses, the largest piece is structural costs. Although material costs are our largest absolute cost, our margins can be affected significantly by changes in any category of costs.
+Key Economic Factors and Trends Affecting the Automotive Industry 
+Currency Exchange Rate Volatility. 
+The U.S. Federal Reserve has begun reducing the pace of financial asset purchases, and the resulting shifts in capital flows have contributed to downward pressure on several emerging market currencies. In some cases that pressure is aggravated by high inflation, unstable policy environments, or both. Additionally, the yen has depreciated significantly over the last year as a result of policy changes by the Japanese government and Bank of Japan. This adds significant potential downward pressure on vehicle pricing across many markets globally. In most markets, exchange rates are market-determined, and all are impacted by many different macroeconomic and policy factors, and thus likely to remain volatile. In some other markets, exchange rates are heavily influenced or controlled by governments. 
+Excess Capacity. 
+According to IHS Automotive, an automotive research firm, the estimated automotive industry global production capacity for light vehicles of about 107 million units exceeded global production by about 23 million units in 2013. In North America and Europe, the two regions where the majority of industry revenue and profits are earned, excess capacity as a percent of production in 2013 was an estimated 7% and 34%, respectively. In China, the auto industry also witnessed excess capacity at 31% of production in 2013, as manufacturers competed to capitalize on China’s future market potential. According to production capacity data projected by IHS Automotive, global excess capacity conditions could continue for several years at an average of about 25 million units per year during the period from 2014 to 2018.
+ 
+33
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Pricing Pressure. 
+Excess capacity, coupled with a proliferation of new products being introduced in key segments, will keep pressure on manufacturers’ ability to increase prices. In North America, the industry restructuring of the past few years has allowed manufacturers to better match production with demand, although Japanese and Korean manufacturers also have capacity (located outside of the region) directed to North America. In the future, Chinese and Indian manufacturers are expected to enter U.S. and European markets, further intensifying competition. Although there has been a modest increase in new vehicle pricing in the U.S. market during 2013, it seems likely that over the long term intense competition and excess capacity will continue to put downward pressure on inflation-adjusted prices for similarly-contented vehicles in the United States and contribute to a challenging pricing environment for the automotive industry. In Europe, the excess capacity situation was exacerbated by weakening demand and the lack of reductions in existing capacity, such that negative pricing pressure is expected to continue for the foreseeable future.
+ 
+Commodity and Energy Price Increases. 
+Despite weak demand conditions, light sweet crude oil prices increased from an average of $79 per barrel in 2010 to $95 per barrel in 2011, before declining slightly to about $94 per barrel in late 2012. In 2013, oil prices rose slightly to $98 per barrel. Commodity prices have declined recently, but over the longer term prices are likely to trend higher given global demand growth. 
+ 
+Vehicle Profitability. 
+Our financial results depend on the profitability of the vehicles we sell, which may vary significantly by vehicle line. In general, larger vehicles tend to command higher prices and be more profitable than smaller vehicles, both across and within vehicle segments. For example, in North America, our larger, more profitable vehicles had an average contribution margin that was about 130% of our total average contribution margin across all vehicles, whereas our smaller vehicles had significantly lower contribution margins. As we execute our One Ford plan, we are working to create best-in-class vehicles on global platforms that contribute higher margins, and offering a more balanced portfolio of vehicles with which we aim to be among the leaders in fuel efficiency in every segment in which we compete. 
+Increasing Sales of Smaller Vehicles
+. Like other manufacturers, we are increasing our participation in newly-developed and emerging markets, such as Brazil, Russia, India, and China, in which vehicle sales are expected to increase at a faster rate than in most mature markets. The largest segments in these markets are small vehicles (i.e., Sub-B, B, and C segments). To increase our participation in these fast-growing markets, we are significantly increasing our production capacity, directly or through joint ventures. In addition, we expect that increased demand for smaller, more fuel-efficient vehicles will continue in the mature markets of North America and Europe and, consequently, we have seen and expect in the future strong demand in those markets for our small car offerings (including our new Ford Fiesta and Focus models that are based on global platforms). Although we expect positive contribution margins from higher small vehicle sales, one result of increased production of small vehicles may be that, over time, our average per unit margin decreases because small vehicles tend to have lower margins than medium and large vehicles. 
+ 
+Trade Policy. 
+To the extent governments in various regions erect or intensify barriers to imports, or implement currency policy that advantages local exporters selling into the global marketplace, there can be a significant negative impact on manufacturers based in markets that promote free trade. While we believe the long-term trend is toward the growth of free trade, we have noted with concern recent developments in a number of regions. In Asia Pacific Africa, for example, the recent dramatic depreciation of the yen significantly reduces the cost of exports into the United States, Europe, and other global markets by Japanese manufacturers. Over a period of time, the emerging weakness of the yen can contribute to other countries pursuing weak currency policies by intervening in the exchange rate markets. This is particularly likely in other Asian countries, such as South Korea. As another example, government actions in South America to incentivize local production and balance trade are driving trade frictions between South American countries and also with Mexico, resulting in business environment instability and new trade barriers. We will continue to monitor and address developing issues around trade policy. 
+Other Economic Factors. 
+The eventual implications of higher government deficits and debt, with potentially higher long-term interest rates, could drive a higher cost of capital over our planning period. Higher interest rates and/or taxes to address the higher deficits also may impede real growth in gross domestic product and, therefore, vehicle sales over our planning period.
+For additional information on our assessment of the business environment, refer to the “Outlook” section below. 
+34
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Trends and Strategies 
+We remain firm in our belief that our continued focus on executing the four key priorities of our One Ford plan enables us to go further for our customers, dealers, suppliers, employees, shareholders, and other key constituencies:
+•
+Aggressively restructure to operate profitably at the current demand and changing model mix;
+•
+Accelerate development of new products our customers want and value;
+•
+Finance our plan and improve our balance sheet; and
+•
+Work together effectively as one team, leveraging our global assets.
+Despite the external economic environment in recent years, we have made significant progress in transforming our business.
+Aggressively Restructure to Operate Profitably
+Brands.
+ In recent years, we have eliminated a number of brands from our portfolio in order to devote fully our financial, product development, production, and marketing and sales and services resources toward growing our Ford and Lincoln brands. 
+Manufacturing. 
+We are committed to maintaining an appropriate manufacturing footprint in markets around the world, both in the more mature markets in which we have an established presence, and in fast-growing newly-developed and emerging markets. We are making substantial investments in newly-developed and emerging markets, including in China, India, and Thailand, to increase our production capacity with flexible new manufacturing plants. We and our unconsolidated affiliates in Asia Pacific Africa have launched four new plants in the past two years, and have announced that we expect to complete six more plants in the region by mid-decade. We also are making substantial investments in North America to grow production, including the addition of 200,000 annual incremental units of production capacity during 2013 and significant hiring in the United States as part of our manufacturing capacity expansions. In 2014, we are increasing capacity or adding production at six of our assembly plants in the United States. In Europe, however, we are reducing our capacity. As part of our Europe transformation plan, we completed the planned closures of two manufacturing facilities in the United Kingdom in 2013, and will close our Genk, Belgium manufacturing facility at the end of 2014. These and other actions are expected to reduce our employment levels and production capacity in Europe, excluding Russia, by 13% and 18%, respectively. 
+Suppliers
+. We continue to work to strengthen our global supply base. As part of this process, we have been reducing the global number of production suppliers from 3,300 in 2004 to about 1,200 at year-end 2013. We have identified plans that will take us to a target of about 750 suppliers, and we are confident that our consolidation efforts will result in a stronger and healthier supply base. We continue to work closely with our suppliers to address any near-term capacity constraints as we continue to ramp up production. In addition, our move to global vehicle platforms increases our ability to source to common suppliers for the total global volume of vehicle components resulting in a smaller number of suppliers receiving a greater volume of purchases to support our global vehicle platforms and allowing us to gain greater economies of scale.
+Ford and Lincoln Dealerships
+. We have over 11,000 dealerships worldwide.
+ 
+Our dealers are a source of strength around the world, representing the face of Ford to our customers and
+ 
+local communities. Our goal is to achieve a profitable dealer network by rightsizing the number of dealerships, identifying the right locations with modern facilities that deliver an innovative and engaging sales and service experience for our retail customers. In 2013, we added about 100 dealers in China, bringing the total number of Ford dealers in China to more than 600. We plan to add dealers in other growth markets as well. In the United States, our Ford and Lincoln network had about 3,260 outlets at the end of 2013. 
+Product Development.
+ Our One Ford global product development system is fully operationalized, utilizing global platforms to deliver customer-focused programs rapidly and efficiently across global markets. Through our “hub and satellite” approach, one lead product development engineering center—the hub—is assigned for each global vehicle line, thereby ensuring global scale and efficiency through common designs, parts, suppliers, and manufacturing processes. The hubs are supported by regional engineering centers - satellites - which also help deliver products tuned to local market customer preferences while maintaining global design DNA. 
+35
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Our One Ford global product development process utilizes global platforms to deliver customer-focused programs rapidly and efficiently across global markets. Significant progress has been made and continues on our commitment to consolidate platforms. In 2007, we utilized 27 different vehicle platforms; we now have 15 total platforms, and are on track to meet our target of nine core platforms globally. In 2013, about 85% of our global vehicle volume was produced off of nine global core platforms. By 2016, 99% of our global vehicle volume will come off of our nine global core platforms. We are able to reinvest the savings of this platform consolidation back into product development, introducing more products at a faster product cadence, and better profitability.
+Accelerate Development of New Products Our Customers Want and Value
+Our product launch schedule for 2014 is the most aggressive in our history. We will launch 23 all-new or significantly refreshed vehicles around the world—more than double the 11 global vehicles launched in 2013. In North America, we will have 16 launches—triple the number of vehicles launched in 2013. Globally, 150% of our product portfolio will change with all-new or significantly refreshed vehicles between 2014 and 2018. Our industry-leading refresh rate results in continuous improvement, and we expect to have the lowest average age for global passenger vehicles in 2014. 
+During 2014, we will launch an all-new Mustang, which will be available in the United States this fall, in Europe in early 2015, and in China and other Asia-Pacific markets in 2015. Mustang will be available with three engines offering a broader power of choice, and world-class ride and handling enabled by a fully independent suspension. 
+An all-new F-150 will be available in late 2014 with an all-new high-strength steel frame and advanced aluminum alloy body, which will result in up to 700 pounds of weight savings to help the F-150 tow more, haul more, accelerate quicker, and stop shorter, all with better gas mileage. The new F-150 also will introduce 11 new class-exclusive features, including a 360-degree camera view, integrated loading ramps stowed in the pickup bed, 400-watt power outlets inside the cab, LED headlights and sideview mirror spotlights, and remote tailgate release. Four engine choices will be available to provide unmatched power to meet almost any customer need. 
+We remain committed to reinventing Lincoln into a world-class luxury brand with a client experience to match. Our Lincoln brand transformation began with the Lincoln MKZ which was completely redesigned for 2013. The Lincoln MKZ is the first of four all-new vehicles that we will be launching through 2016 as part of our reinvention. The Lincoln MKZ was named 2013’s best compact premium vehicle in the J.D. Power APEAL Study, with January 2014 sales in the United States up 368% year-over-year. 
+In 2014, we are adding the Lincoln MKC to the Lincoln line-up, providing an entry in the important and fast-growing small premium utility segment, one of the fastest growing premium segments in both the United States and China. 
+Our global product strategy is to serve customers in all markets with a full family of best in class vehicles—small, medium and large; cars, utilities and trucks; each delivering the highest quality, fuel efficiency, safety, smart design, and value—and delivering profitable growth for all. The fundamentals of our global product strategy are consistent, producing vehicles that:
+•
+Have bold, emotive exterior designs
+•
+Are great to drive
+•
+Are great to sit in (second home comfort, convenience, exceptional quietness)
+•
+Provide fuel economy as a reason to buy
+•
+Are unmistakably a Ford or Lincoln in look, sound, and feel
+•
+Provide exceptional value and quality
+36
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Developing products customers want and delivering value for Ford and Lincoln demands consistent focus on our commitment in four key areas—Quality, Green, Safe, and Smart.
+ 
+Quality.
+ 
+We have made significant strides toward improving quality since 2005. One way we track this is in the incidence of warranty repairs per 1,000 vehicles in the first 3 months of service. Global warranty repairs have fallen 66% from 2005 to 2013. As the incidence of repair has come down, so has the average warranty cost per unit in the first 3 months in service. Over the same period, global warranty repair cost per unit has improved by 54%, including improvements of more than 70% in Asia Pacific Africa, more than 60% in Europe and South America, and about 45% in North America. 
+A challenge we have faced recently has been customer satisfaction issues brought on by the rapid rise in the level of consumer technology we have introduced in our vehicles. One area of significant focus is MyFord Touch. Since launch of the feature in the 2011 model year, we have reduced “Things Gone Wrong” (TGW) per affected unit by more than 50%. At the same time, we have introduced more products with MyFord Touch, and the demand for the technology remains high. In addition, overall vehicle customer satisfaction is higher on vehicles with MyFord Touch than those without. Two other areas of focus for us have been issues related to certain of our transmissions and some interior items. As we are doing with MyFord Touch, we have implemented high-leverage quality actions to address the transmission and interior issues. 
+ 
+Green
+.
+ Our commitment and approach to sustainability is unique in the industry. We prefer to provide our customers the power of choice, with a full technology range of gasoline, diesel, hybrid, plug-in hybrid, and electric propulsion systems. We are also electrifying our most popular global platforms instead of one-off specialty models, so we have the manufacturing flexibility to balance our production to meet customer demand. For example, we produce vehicles with gas engines, EcoBoost, hybrid, plug-in hybrid, and full electrics at our Michigan Assembly Plant. 
+The EcoBoost engine is the centerpiece of our Blueprint for Sustainability. In 2009, we embarked on a strategy to populate our product line with a portfolio of modern engines that uses advanced technologies to deliver high power output but with smaller displacements to provide big gains in fuel economy and emissions. The first application of this strategy was the 3.5L V6 EcoBoost engine, which accounts for more than 125 patents on EcoBoost technology and was named one of Ward’s Ten Best Engines in 2010. The EcoBoost technology migrated to the I4 architectures in 2010 and the 2.0L EcoBoost was named one of Ward’s Ten Best Engines in 2012 and again in 2013
+.
+ The 1.0L I3 EcoBoost launched in 2012 and was named International Engine of the Year in 2012 and again in 2013 by Engine Technology International magazine. Ward’s recently named the 1.0L EcoBoost one of its ten best engines for 2014. The 2014 Fiesta powered by the 1.0L EcoBoost delivers an EPA-estimated rating of 45 mpg on the highway, which is best-in-class highway fuel economy among all subcompacts offered in the United States. We have produced more than 2 million EcoBoost engines globally since we launched the engine line in 2009. 
+With the upcoming launches of our MKC, Mustang and F-150, we will introduce the new 2.3L I4 EcoBoost and 2.7L V6 EcoBoost engines. The 2.3L I4 FWD/AWD configuration will be available on the MKC, generating 285 horsepower / 305 lb-ft torque. The 2.3L I4 RWD configuration for the Mustang will generate more than 305 horsepower / 300 lb-ft torque. Finally, the new 2.7L V6 EcoBoost engine with Auto Start-Stop has been developed for the new F-150 and will deliver the same power as a mid-range V8 and better fuel economy.
+We also offer six electrified vehicles—delivering the power of choice for leading fuel economy across our lineup—the Focus Electric, C-MAX Hybrid, C-MAX Energi, Fusion Hybrid, Fusion Energi, and Lincoln MKZ Hybrid. Our share of the U.S. electrified vehicle market more than doubled in 2013—up approximately 9 percentage points to 15.3 percent for 2013, compared with 2012. The increase contributed to our 0.5 percentage point increase in overall U.S. market share in 2013, the biggest gain of any full-line automaker. 
+ 
+Our sustainability strategy also identifies opportunities to use recycled or renewable material while enabling markets for end-of-life vehicle recycling. We are committed to increasing the use of recycled and renewable content in our vehicles. In support of our product development strategy, our material engineers are developing standardized specifications for sustainable materials and working with the recycling industry and our supply base to reduce the environmental impact of components.
+ 
+37
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Safe
+. 
+Vehicle safety is a critical part of our brand promise to Go Further. We are specifically committed to designing and manufacturing vehicles that achieve high levels of performance in real-world safety and meet or exceed all regulatory requirements for safety. Ford remains among the leaders in vehicle safety, earning a total of 91 “Top Safety Picks” from the Insurance Institute for Highway Safety (“IIHS”)—more than any other manufacturer in the eight-year history of that crash testing program. For the 2013 model year, 13 of our vehicles earned Top Safety Picks from IIHS.
+We aim to give customers peace of mind and make the world safer by developing advanced safety technologies and making them available across a wide range of vehicles. Our available rear-seat inflatable safety belts, launched on the 2011 Ford Explorer, are an automotive industry exclusive and have won numerous awards. In the 2013 model year, we expanded the availability of these safety belts in North America to the Ford Flex and the Lincoln MKT and MKZ. The Lane Keeping System, a driver assist feature, was launched in 2011 in Europe on the Ford Focus. Its availability has been expanded to North America on the 2013 Lincoln MKS, MKT, and MKZ and the Ford Explorer and Fusion. For the 2013 model year, we expanded the availability of Curve Control, a driver assist technology that helps slow the vehicle when it senses the driver is taking a curve too quickly. In North America, Curve Control is now offered on the Ford Explorer, Taurus, Flex, and Escape, as well as the Lincoln MKS and MKT. In Europe, it is available on the Ford Kuga.
+Driver behavior is a key contributing factor in many vehicle crashes. We have developed an array of programs and technologies that help to encourage safer behavior on the roadways, for both experienced and novice drivers. The Ford Driving Skills for Life (“Ford DSFL”), our flagship driver-education program, demonstrates our commitment to help new drivers to improve their motoring skills. In the United States, Ford DSFL focuses on teen drivers; in our Asia Pacific Africa markets, the program is aimed at novice drivers of all ages.
+Smart.
+ 
+ Ford continues to build upon its technology leadership by launching new features that make customers’ lives easier and their driving experience safer and more enjoyable. Examples of recently launched features include Emergency Assistance, Active City Stop, Active Park Assist, Lane Departure Warning, Lane Keeping Assist, Traffic Sign Recognition, Door Edge Protector, Enhanced Traffic Message Channel, Hands-Free Liftgate, and Multi-Contour Seats. Other exciting concepts are under development—features that our customers see and appreciate, and make their driving experience safer and more enjoyable. 
+ 
+Ford set the benchmark for in-car connectivity systems with SYNC and we are now building on that success. We have produced more than 10 million vehicles that are equipped with SYNC, and we expect the total to increase to more than 14 million by 2015 as we launch SYNC globally. We are taking an agnostic approach to in-car connectivity which has three components: built-in, brought-in, and beamed-in to enable and enhance the customer’s digital lifestyle. Ford’s newly established connectivity organization will focus on creating a seamless customer experience both inside and outside the vehicle.
+38
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Finance Our Plan and Improve Our Balance Sheet
+Execution of our One Ford plan has generated significant positive Automotive operating-related cash flow in recent years, which has allowed us to strengthen our balance sheet while continuing to invest in new products that customers want and value, transform and grow our business, pay our debts and obligations as and when they come due, pay a sustainable dividend, and provide protection within an uncertain global economic environment. 
+A proof point of this in 2013 was our ability to improve the funded status of our global pension plans by nearly $10 billion, while continuing to invest in new products and grow our business. In addition, we plan to increase the ongoing amount of capital spending to support product development, growth, restructuring, and infrastructure to about $7.5 billion annually with variation by year. At the same time, we are targeting to reduce our Automotive debt levels to about $10 billion by mid-decade. Further, to provide attractive returns to our shareholders, our plan includes paying a regular, growing dividend that is sustainable over an economic or business cycle. In 2013, we doubled the quarterly dividend paid on our Common and Class B Stock to $0.10 per share, and we have increased it an additional 25% for the first quarter of 2014. 
+Work Together Effectively as One Team
+As part of the One Team approach, we have implemented a disciplined business plan process to regularly review our business environment, risks and opportunities, strategy, and plan, and to identify areas of our plan that need special attention while pursuing opportunities to improve our plan. Everyone is included and contributes, openness is encouraged, our leaders are responsible and accountable, we use facts and data to make our decisions, high performance teamwork is a performance criteria—and we follow this process every week, every month, and every quarter, driving continuous improvement. We believe this process gives us a clear picture of our business in real time and the ability to respond quickly and decisively to new issues and changing conditions—as we have done in the face of rapid changes in the market and business environment in the last few years. As needed, we convene daily management meetings to handle potentially acute situations, which allows us to ensure that we are vigorously managing daily developments and moving decisively in response to changing conditions.
+In addition, we are partnering with and enlisting all of our stakeholders to help us execute our plan to deal with our business realities and create an exciting and viable business going forward. We are reaching out and listening to customers, dealers, employees, labor unions, suppliers, investors, communities, retirees, and federal, state, and local governments. Each of these constituencies is a critical part of the success of our business going forward. Realizing our goal of profitable growth for all is as important to these stakeholders as it is to our shareholders.
+39
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+RESULTS OF OPERATIONS
+ 
+TOTAL COMPANY
+Our net income attributable to Ford Motor Company was $7.2 billion or $1.76 per share of Common and Class B Stock in 2013, an improvement of $1.5 billion or $0.34 per share from 2012.
+Total Company results are shown below:
+ 
+2013
+ 
+2012
+ 
+2011
+ 
+(Mils.)
+ 
+(Mils.)
+ 
+(Mils.)
+Income
+ 
+ 
+ 
+ 
+ 
+Pre-tax results (excl. special items)
+$
+8,569
+ 
+$
+7,966
+ 
+$
+8,763
+Special items
+(1,568
+)
+ 
+(246
+)
+ 
+(82
+)
+Pre-tax results (incl. special items)
+7,001
+ 
+7,720
+ 
+8,681
+ (Provision for)/Benefit from income taxes
+147
+ 
+(2,056
+)
+ 
+11,541
+Net income
+7,148
+ 
+5,664
+20,222
+ Less: Income/(Loss) attributable to noncontrolling interests
+(7
+)
+ 
+(1
+)
+ 
+9
+Net income attributable to Ford
+$
+7,155
+ 
+$
+5,665
+ 
+$
+20,213
+Net income
+ 
+includes certain items (“special items”) that we have grouped into “Personnel and Dealer-Related Items” and “Other Items” to provide useful information to investors about the nature of the special items. The first category includes items related to our efforts to match production capacity and cost structure to market demand and changing model mix and therefore helps investors track amounts related to those activities. The second category includes items that we do not generally consider to be indicative of our ongoing operating activities, and therefore allows investors analyzing our pre-tax results to identify certain infrequent significant items that they may wish to exclude when considering the trend of ongoing operating results.
+As detailed in Note 26 of the Notes to the Financial Statements, we allocate special items to a separate reconciling item, as opposed to allocating them among the operating segments and Other Automotive, reflecting the fact that management excludes these items from its review of operating segment results for purposes of measuring segment profitability and allocating resources among the segments. 
+ 
+The following table details Automotive sector pre-tax special items in each category:
+ 
+2013
+ 
+2012
+ 
+2011
+ 
+(Mils.)
+ 
+(Mils.)
+ 
+(Mils.)
+Personnel and Dealer-Related Items
+ 
+ 
+ 
+ 
+ 
+Separation-related actions (a)
+$
+(856
+)
+ 
+$
+(481
+)
+ 
+$
+(176
+)
+Mercury discontinuation/Other dealer actions
+—
+ 
+(71
+)
+ 
+(151
+)
+Total Personnel and Dealer-Related Items
+(856
+)
+ 
+(552
+)
+ 
+(327
+)
+Other Items
+ 
+ 
+ 
+ 
+ 
+U.S. pension lump-sum program
+(594
+)
+ 
+(250
+)
+ 
+—
+FCTA -- subsidiary liquidation
+(103
+)
+ 
+(4
+)
+ 
+—
+CFMA restructuring
+—
+ 
+625
+ 
+—
+Loss on sale of two component businesses
+—
+ 
+(174
+)
+ 
+—
+AAI consolidation (b)
+—
+ 
+136
+ 
+—
+FordSollers gain
+—
+ 
+—
+ 
+401
+Belgium pension settlement
+—
+ 
+—
+ 
+(109
+)
+Debt reduction actions
+—
+ 
+—
+ 
+(60
+)
+Other
+(15
+)
+ 
+(27
+)
+ 
+13
+Total Other Items
+(712
+)
+ 
+306
+ 
+245
+Total Special Items
+$
+(1,568
+)
+ 
+$
+(246
+)
+ 
+$
+(82
+)
+__________
+(a)
+For 2013, primarily related to separation costs for personnel at the Genk and U.K. facilities.
+(b)
+The special item of $136 million is comprised of the $155 million gain from the consolidation of AAI (see Note 23 of the Notes to the Financial Statements), less a related $19 million adjustment for sales in September 2012 of Ford-brand vehicles produced by AAI.
+40
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Not shown in the table above are tax benefits of $2.2 billion, $315 million, and $14.2 billion for 2013, 2012, and 2011, respectively, that we consider to be special items. For 2013, these included the impact of a favorable increase in deferred tax assets related to investments in our European operations and the release of valuation allowances held against U.S. state and local deferred tax assets. For 2011, these primarily consisted of the release of almost all of the valuation allowance against our net deferred tax assets in the United States, Canada, and Spain.
+Discussion of Automotive sector, Financial Services sector, and total Company results of operations below is on a pre-tax basis and excludes special items unless otherwise specifically noted. References to records by Automotive segments—North America, South America, Europe, and Asia Pacific Africa—are since at least 2000 when we began reporting results for these segments.
+The chart below shows 2013 pre-tax results by sector:
+Total Company 2013 pre-tax profit of $8.6 billion was among the best in our history. Compared with 2012, total Company pre-tax profit increased by $603 million, explained by higher Automotive sector results. 
+41
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+AUTOMOTIVE SECTOR 
+In general, we measure year-over-year change in Automotive pre-tax operating profit for our total Automotive sector and reportable segments using the causal factors listed below, with revenue and cost variances calculated at present-year volume and mix and exchange:
+•
+Market Factors
+:
+◦
+Volume and Mix - 
+Primarily measures profit variance from changes in wholesale volumes (at prior-year average margin per unit) driven by changes in industry volume, market share, and dealer stocks, as well as the profit variance resulting from changes in product mix, including mix among vehicle lines and mix of trim levels and options within a vehicle line
+◦
+Net Pricing -
+ Primarily measures profit variance driven by changes in wholesale prices to dealers and marketing incentive programs such as rebate programs, low-rate financing offers, and special lease offers
+•
+Contribution Costs - 
+Primarily measures profit variance driven by per-unit changes in cost categories that typically vary with volume, such as material costs (including commodity and component costs), warranty expense, and freight and duty costs
+•
+Other Costs -
+ Primarily measures profit variance driven by absolute change in cost categories that typically do not have a directly proportionate relationship to production volume. These include mainly structural costs, described below, as well as all other costs, which include items such as litigation costs and costs related to our after-market parts, accessories, and service business. Structural costs include the following cost categories: 
+◦
+Manufacturing and Engineering - 
+consists primarily of costs for hourly and salaried manufacturing- and engineering-related personnel, plant overhead (such as utilities and taxes), new product launch expense, prototype materials, and outside engineering services 
+◦
+Spending-Related - 
+consists primarily of depreciation and amortization of our manufacturing and engineering assets, but also includes asset retirements and operating leases 
+◦
+Advertising and Sales Promotions - 
+includes costs for advertising, marketing programs, brand promotions, customer mailings and promotional events, and auto shows 
+◦
+Administrative and Selling - 
+includes primarily costs for salaried personnel and purchased services related to our staff activities and selling functions, as well as associated information technology costs
+◦
+Pension and OPEB - 
+consists primarily of past service pension costs and other postretirement employee benefit costs 
+•
+Exchange -
+ Primarily measures profit variance driven by one or more of the following: (i) impact of gains or losses arising from transactions denominated in currencies other than the functional currency of the locations, including currency transactions, (ii) effect of remeasuring income, assets, and liabilities of foreign subsidiaries using U.S. dollars as the functional currency, or (iii) results of our foreign currency hedging activities
+•
+Net Interest and Other 
+◦
+Net Interest
+ - Primarily measures profit variance driven by changes in our Automotive sector’s centrally-managed net interest, which consists of interest expense, interest income, fair market value adjustments on our cash equivalents and marketable securities portfolio, and other adjustments
+◦
+Other 
+- consists of fair market value adjustments to our investment in Mazda, as well as other items not included in the causal factors defined above
+42
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2013 Compared with 2012
+Total Automotive.
+ The charts below detail key metrics and the change in 2013 pre-tax results compared with 2012 by causal factor. Automotive operating margin is defined as Automotive pre-tax results, excluding special items and Other Automotive, divided by Automotive revenue.
+As shown above, full-year wholesale volume and revenue for the Automotive sector were higher than a year ago by 12% and 10%, respectively. Operating margin, at 5.4%, and pre-tax profit, at $6.9 billion, were also higher. Higher pre-tax profit primarily reflects favorable marketable factors across all regions, offset partially by higher costs, mainly structural, and unfavorable exchange, principally in South America.
+43
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Total costs and expenses
+ for our Automotive sector for 2013 and 2012 was $135.2 billion and $122 billion, respectively, a difference of $13.2 billion. An explanation of the change is shown below (in billions):
+ 
+ 
+2013 
+Better/(Worse) 
+2012
+Explanation of change:
+ 
+ 
+Volume and mix, exchange, and other
+ 
+$
+(8.6
+)
+Contribution costs (a)
+ 
+ 
+Commodity costs (incl. hedging)
+ 
+0.2
+Material costs excluding commodity costs
+ 
+(0.6
+)
+Warranty/Freight
+ 
+(0.4
+)
+Other costs (a)
+ 
+ 
+Structural costs
+ 
+(2.9
+)
+Other
+ 
+(0.3
+)
+Special items
+ 
+(0.6
+)
+Total
+ 
+$
+(13.2
+)
+_________
+(a)
+Our key cost change elements are measured primarily at present-year exchange; in addition, costs that vary directly with volume, such as material, freight and warranty costs, are measured at present-year volume and mix. Excludes special items.
+Results by Automotive Segment. 
+Details by segment of 
+Income before income taxes 
+are shown below for 2013.
+In 2013, Automotive pre-tax profit was the highest in more than a decade, with record profits in North America and Asia Pacific Africa, an about breakeven result in South America, and a lower loss in Europe than last year. Other Automotive reflects net interest expense, offset partially by a favorable fair market value adjustment of our investment in Mazda. 
+44
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+North America Segment.
+ The charts below detail key metrics and the change in 2013 pre-tax results compared with 2012 by causal factor. 
+North America continued to perform well, driven by a strong industry, our strong product line-up, growth in U.S. market share, continued discipline in matching production to real demand, and a lean cost structure—even as we invested more in product and capacity for future growth.
+As shown above, North America’s full-year wholesale volume and revenue both improved 11% compared with 2012. Operating margin was 9.9%, 0.5 percentage points lower than a year ago, while pre-tax profit was $8.8 billion, up about $400 million. The increase in pre-tax profit for 2013 compared with 2012 is more than explained by favorable market factors, offset partially by higher costs, mainly structural and warranty costs. 
+For the full year, total U.S. market share was up 0.5 percentage points, more than explained by F-Series and Fusion, and U.S. retail share of retail industry was up 0.4 percentage points, more than explained by F-Series, Escape, and Fusion.
+45
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+South America Segment. 
+The charts below detail key metrics and the change in 2013 pre-tax results compared with 2012 by causal factor. 
+In South America we are continuing to execute our strategy of expanding our product line-up and progressively replacing legacy products with global One Ford offerings.
+As shown above, full-year wholesale volume and revenue both improved 8% compared with last year. Operating margin was negative 0.3%, and the pre-tax loss was $34 million, both lower than positive results a year ago. The decrease in pre-tax profit for 2013 compared with 2012 is more than explained by higher costs and unfavorable exchange, offset partially by favorable market factors. The higher net pricing reflects partial recovery of the adverse effects of high local inflation and weaker local currencies, along with pricing associated with our new products.
+46
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Europe Segment.
+ 
+The charts below detail key metrics and the change in 2013 pre-tax results compared with 2012 by causal factor. 
+The improvement in Europe’s 2013 results, as shown above, reflect our continued implementation of our transformation plan.
+ 
+Europe’s full-year wholesale volume and revenue were up less than 1% and 5%, respectively, from a year ago. Operating margin was negative 5.8% and the pre-tax loss was $1.6 billion, both improved from a year ago despite higher restructuring costs of about $400 million, lower industry volume, and unfavorable exchange. The improvement in pre-tax results is explained by favorable market factors, offset partially by higher costs and unfavorable exchange.
+Europe’s full-year market share, at 7.8%, was down 0.1 percentage points, mainly reflecting low availability of Mondeo, S-MAX, and Galaxy in the first quarter. For the year, total Europe retail share of the retail passenger car industry was up one percentage point, primarily due to B-MAX and Fiesta. Our commercial vehicle market share for the full year, at 9.2%, was up 0.7 percentage points compared with the prior year, our highest share since 2007. In 2013, Ford was the fastest-growing commercial vehicle brand, and Transit nameplate was the leader in the commercial van segment.
+47
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Asia Pacific Africa Segment.
+ The charts below detail key metrics and the change in 2013 pre-tax results compared with 2012 by causal factor. 
+Our strategy in Asia Pacific Africa continues to be to grow aggressively with an expanding portfolio of global One Ford products with manufacturing hubs in China, India, and ASEAN.
+ 
+As shown above, full-year wholesale volume and revenue improved 30% and 17%, respectively, compared with a year ago. Operating margin was 3.5% and pre-tax profit was $415 million, both substantially improved from last year’s results. The improvement in 2013 pre-tax results is explained by favorable market factors and other items, including higher royalties from our joint ventures and insurance recoveries, offset partially by higher costs associated with investments to support future growth, and unfavorable exchange. 
+Our market share in the region was a record 3.5% for the full year, up by 0.7 percentage points compared with 2012. The improvement was driven by China, where our market share for the full year rose to a record 4.1%, up by 0.9 percentage points compared with 2012. 
+48
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2012 Compared with 2011
+Total Automotive.
+ The charts below detail key metrics and the change in 2012 pre-tax results compared with 2011 by causal factor. Automotive operating margin is defined as Automotive pre-tax results, excluding special items and Other Automotive, divided by Automotive revenue.
+As shown above, all four key metrics were about equal for 2012 compared with 2011, with pre-tax profit primarily reflecting higher net pricing and lower compensation costs (primarily the non-repeat of 2011 UAW ratification bonuses), offset by higher costs, mainly structural, and unfavorable volume and mix. 
+49
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Total costs and expenses
+ for our Automotive sector for 2012 and 2011 was $122 billion and $122.7 billion, respectively, a difference of about $700 million. An explanation of the change is shown below (in billions):
+ 
+ 
+2012 
+Better/(Worse) 
+2011
+Explanation of change:
+ 
+ 
+Volume and mix, exchange, and other
+ 
+$
+2.9
+Contribution costs (a)
+ 
+ 
+Commodity costs (incl. hedging)
+ 
+—
+Material costs excluding commodity costs
+ 
+(0.9
+)
+Warranty/Freight
+ 
+0.8
+Other costs (a)
+ 
+ 
+Structural costs
+ 
+(1.5
+)
+Other
+ 
+(0.2
+)
+Special items
+ 
+(0.4
+)
+Total
+ 
+$
+0.7
+_________
+(a)
+Our key cost change elements are measured primarily at present-year exchange; in addition, costs that vary directly with volume, such as material, freight and warranty costs, are measured at present-year volume and mix. Excludes special items.
+Results by Automotive Segment. 
+Details by segment of 
+Income before income taxes 
+are shown below for 2012.
+ Total Automotive pre-tax profit in 2012 was more than explained by profit from North America. South America was profitable and Asia Pacific Africa incurred a small loss, while Europe reported a substantial loss. The loss in Other Automotive was more than explained by net interest expense.
+50
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+North America Segment.
+ The charts below detail key metrics and the change in 2012 pre-tax results compared with 2011 by causal factor. 
+As shown above, all four key metrics increased for 2012 compared with 2011. The increase in pre-tax profit for 2012 compared with 2011 primarily reflected favorable market factors, lower contribution costs, and lower compensation costs (primarily the non-repeat of 2011 UAW ratification bonuses), offset partially by higher structural cost. 
+For the year, total U.S. market share was down 1.3 percentage points, while U.S. retail share of retail industry declined 0.7 percentage points. The declines largely reflected the discontinuation of the Crown Victoria and Ranger, capacity constraints, and reduced availability associated with our Fusion and Escape model changeovers.
+51
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+South America Segment. 
+The charts below detail key metrics and the change in 2012 pre-tax results compared with 2011 by causal factor. 
+As shown above, all four key metrics decreased for 2012 compared with 2011. The decrease in pre-tax profit for 2012 compared with 2011 primarily reflects higher costs and unfavorable exchange, primarily in Brazil, offset partially by higher net pricing.
+52
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Europe Segment.
+ 
+The charts below detail key metrics and the change in 2012 pre-tax results compared with 2011 by causal factor. 
+All four key metrics declined for 2012 compared with 2011. The decline in wholesales and revenue primarily reflected lower industry sales and market share, and reductions in dealer stocks. Exchange was also a contributing factor adversely affecting net revenue. The decline in 2012 pre-tax results compared with 2011 primarily reflected unfavorable market factors.
+53
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Asia Pacific Africa Segment.
+ The charts below detail key metrics and the change in 2012 pre-tax results compared with 2011 by causal factor. 
+As shown above, all four key metrics improved for 2012 compared with 2011. The improvement in 2012 pre-tax results compared with 2011 is more than explained by higher net pricing, favorable volume and mix, and favorable exchange, offset partially by higher costs associated with new products and investments to support higher volumes and future growth. 
+Our market share in the region increased sequentially each quarter during 2012, with fourth quarter 2012 market share at 3.4%, as we continued to benefit from increased capacity and new products. Further demonstrating the growth we are experiencing in Asia Pacific Africa, since 2009, wholesale volume has about doubled, market share has improved by half a point and net revenue has increased by about two-thirds even though our reported revenue does not include the revenue of unconsolidated joint ventures in China. 
+54
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+FINANCIAL SERVICES SECTOR
+As shown in the total Company discussion above, we present our Financial Services sector results in two segments, Ford Credit and Other Financial Services. Ford Credit, in turn, has two operations, North America and International.
+In general, we measure year-over-year changes in Ford Credit’s pre-tax results using the causal factors listed below:
+•
+Volume:
+◦
+Volume primarily measures changes in net financing margin driven by changes in average finance receivables and net investment in operating leases at prior period financing margin yield (defined below in financing margin).
+◦
+Volume changes are primarily driven by the volume of new and used vehicle sales and leases, the extent to which Ford Credit purchases retail installment sale and lease contracts, the extent to which Ford Credit provides wholesale financing, the sales price of the vehicles financed, the level of dealer inventories, Ford-sponsored special financing programs available exclusively through Ford Credit, and the availability of cost-effective funding for the purchase of retail installment sale and lease contracts and to provide wholesale financing.
+•
+Financing Margin: 
+◦
+Financing margin variance is the period-to-period change in financing margin yield multiplied by the present period average receivables. Financing margin yield equals revenue, less interest expense and scheduled depreciation for the period, divided by average receivables for the same period.
+◦
+Financing margin changes are driven by changes in revenue and interest expense. Changes in revenue are primarily driven by the level of market interest rates, cost assumptions in pricing, mix of business, and competitive environment. Changes in interest expense are primarily driven by the level of market interest rates, borrowing spreads, and asset-liability management.
+•
+Credit Loss:
+ 
+◦
+Credit loss measures changes in the provision for credit losses. For analysis purposes, management splits the provision for credit losses primarily into net charge-offs and the change in the allowance for credit losses.
+◦
+Net charge-off changes are primarily driven by the number of repossessions, severity per repossession, and recoveries. Changes in the allowance for credit losses are primarily driven by changes in historical trends in credit losses and recoveries, changes in the composition and size of Ford Credit’s present portfolio, changes in trends in historical used vehicle values, and changes in economic conditions. For additional information on the allowance for credit losses, refer to the “Critical Accounting Estimates 
+-
+ Allowance for Credit Losses” section below.
+•
+Lease Residual:
+ 
+◦
+Lease residual measures changes to residual performance. For analysis purposes, management splits residual performance primarily into residual gains and losses, and the change in accumulated supplemental depreciation.
+◦
+Residual gain and loss changes are primarily driven by the number of vehicles returned to Ford Credit and sold, and the difference between the auction value and the depreciated value of the vehicles sold. Changes in accumulated supplemental depreciation are primarily driven by changes in Ford Credit’s estimate of the number of vehicles that will be returned to it and sold, and changes in the estimate of the expected auction value at the end of the lease term. For additional information on accumulated supplemental depreciation, refer to the “Critical Accounting Estimates 
+-
+ Accumulated Depreciation on Vehicles Subject to Operating Leases” section below.
+•
+Other:
+ 
+◦
+Primarily includes operating expenses, other revenue, and insurance expenses.
+◦
+Changes in operating expenses are primarily driven by salaried personnel costs, facilities costs, and costs associated with the origination and servicing of customer contracts.
+◦
+In general, other revenue changes are primarily driven by changes in earnings related to market valuation adjustments to derivatives (primarily related to movements in interest rates), which are included in unallocated risk management, and other miscellaneous items.
+55
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2013 Compared with 2012
+The chart below details the change in Ford Credit’s 2013 pre-tax results compared with 2012 by causal factor:
+The improvement of $59 million is more than explained by higher volume, primarily in North America, driven by an increase in leasing reflecting changes in Ford’s marketing programs, as well as higher non-consumer finance receivables due to higher dealer stocks.
+Partial offsets are higher credit losses due to lower credit loss reserve reductions in all operations, and unfavorable residual performance related to lower than expected auction values in North America.
+Results of Ford Credit’s operations and unallocated risk management for the years ended December 31 are shown below (in millions):
+Income before income taxes
+2013
+ 
+2012
+ 
+2013 
+Over/(Under) 
+2012
+ 
+ North America
+$
+1,438
+ 
+$
+1,550
+ 
+$
+(112
+)
+ 
+ International
+371
+ 
+249
+ 
+122
+ 
+ Unallocated risk management
+(53
+)
+ 
+(102
+)
+ 
+49
+ 
+Income before income taxes
+$
+1,756
+ 
+$
+1,697
+ 
+$
+59
+ 
+The full year decrease in North America pre-tax profit is primarily explained by lower financing margin reflecting the run-off of higher yielding assets originated in prior years, unfavorable residual performance due to lower auction values in the United States, and higher credit losses due to lower credit loss reserve reductions. A partial offset is higher volume, primarily driven by an increase in leasing reflecting changes in Ford’s marketing programs, and higher non-consumer finance receivables due to higher dealer stocks.
+The full year increase in International pre-tax profit is primarily attributable to Europe, explained by higher financing margin primarily driven by lower borrowing costs, as well as lower residual losses, partially offset by lower credit loss reserve reductions.
+The improvement in unallocated risk management primarily reflects the non-recurrence of unfavorable performance in market valuation adjustments to derivative features included in the Ford Upgrade Exchange Linked (“FUEL”) notes. 
+56
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Ford Credit’s receivables, including finance receivables and operating leases, at December 31 were as follows (in billions): 
+ 
+2013
+ 
+2012
+Net Receivables
+ 
+ 
+ 
+Finance receivables - North America
+ 
+ 
+ 
+Consumer - Retail financing
+$
+40.9
+ 
+$
+39.5
+Non-Consumer
+ 
+ 
+ 
+Dealer financing (a) 
+22.1
+ 
+19.5
+ Other
+1.0
+ 
+1.1
+Total finance receivables - North America (b)
+64.0
+ 
+60.1
+Finance receivables - International
+ 
+ 
+ 
+Consumer - Retail financing
+10.8
+ 
+9.0
+Non-Consumer
+ 
+ 
+ 
+Dealer financing (a) 
+8.3
+ 
+7.5
+Other
+0.4
+ 
+0.4
+Total finance receivables - International (b)
+19.5
+ 
+16.9
+Unearned interest supplements 
+(1.5
+)
+ 
+(1.5
+)
+Allowance for credit losses 
+(0.4
+)
+ 
+(0.4
+)
+Finance receivables, net 
+81.6
+ 
+75.1
+Net investment in operating leases (b) (c) 
+18.3
+ 
+13.6
+Total net receivables
+$
+99.9
+ 
+$
+88.7
+ 
+ 
+ 
+ 
+Managed Receivables
+ 
+ 
+ 
+Total net receivables
+$
+99.9
+ 
+$
+88.7
+Unearned interest supplements and residual support
+3.1
+ 
+2.6
+Allowance for credit losses
+0.4
+ 
+0.4
+Other, primarily accumulated supplemental depreciation
+—
+ 
+—
+Total managed receivables (d)
+$
+103.4
+ 
+$
+91.7
+__________
+(a)
+Dealer financing primarily includes wholesale loans to dealers to finance the purchase of vehicle inventory.
+(b)
+At December 31, 2013 and 2012, includes consumer receivables before allowance for credit losses of $27.7 billion and 
+$29.3 billion, respectively, and non-consumer receivables before allowance for credit losses of $23.9 billion and $21.6 billion, respectively, that have been sold for legal purposes in securitization transactions but continue to be reported in Ford Credit’s consolidated financial statements. In addition, at December 31, 2013 and 2012, includes net investment in operating leases before allowance for credit losses of $8.1 billion and $6.3 billion, respectively, that have been included in securitization transactions but continue to be reported in Ford Credit’s financial statements. The receivables and net investment in operating leases are available only for payment of the debt issue by, and other obligations of, the securitization entities that are parties to those securitization transactions; they are not available to pay Ford Credit’s other obligations or the claims of its other creditors. Ford Credit holds the right to receive the excess cash flows not needed to pay the debt issued by, and other obligations of, the securitization entities that are parties to those securitization transactions. See Note 16 of the Notes to the Financial Statements for more information regarding securitization transactions.
+(c)
+Beginning in the fourth quarter, Ford Credit changed its accounting method to include unearned interest supplements and residual support in 
+Net investment in operating leases
+. These amounts are amortized to 
+Depreciation on vehicles subject to operating leases
+. The prior period was revised to conform to current year presentation. There is no change to profit before income tax or net income. 
+(d)
+The prior period was revised to conform to current year presentation.
+Managed receivables at December 31, 2013 increased from year-end 2012, driven by increases in non-consumer and consumer finance receivables in all operations and increases in leasing in North America
+.
+57
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Credit Losses.
+ The charts below detail annual trends of charge-offs (credit losses, net of recoveries), loss-to-receivables (“LTR”) ratios (charge-offs divided by average managed receivables), credit loss reserve, and Ford Credit’s credit loss reserve as a percentage of end-of-period (“EOP”) managed receivables:
+Ford Credit’s charge-offs were up from its record-low in 2012, primarily reflecting higher severity and lower recoveries in North America, and higher losses in International. The LTR ratio was up 2 basis points from 2012 and is Ford Credit’s second lowest on record.
+The credit loss reserve and the reserve as a percentage of EOP receivables were both lower than a year ago, reflecting the continuation of low charge-offs. 
+In purchasing retail finance and operating lease contracts, Ford Credit uses a proprietary scoring system that classifies contracts using several factors, such as credit bureau information, consumer credit risk scores (e.g., FICO score), and contract characteristics. In addition to Ford Credit’s proprietary scoring system, it considers other factors, such as employment history, financial stability, and capacity to pay. At December 31, 2013 and 2012, Ford Credit classified between 5% and 6% of the outstanding U.S. retail finance and operating lease contracts in its portfolio as high risk at contract inception. For additional discussion, see “Critical Accounting Estimates - Allowance for Credit Losses” below.
+Residual Risk.
+ Ford Credit is exposed to residual risk on operating leases and similar balloon payment products where the customer may return the financed vehicle to Ford Credit. Residual risk is the possibility that the amount Ford Credit obtains from returned vehicles will be less than its estimate of the expected residual value for the vehicle. Ford Credit estimates the expected residual value by evaluating recent auction values, return volumes for its leased vehicles, industry-wide used vehicle prices, marketing incentive plans, and vehicle quality data. Changes in expected residual values impact the depreciation expense, which is recognized on a straight-line basis over the life of the lease. For additional discussion, see “Critical Accounting Estimates - Accumulated Depreciation on Vehicles Subject to Operating Leases” below.
+North America Retail Operating Lease Experience
+Ford Credit uses various statistics to monitor its residual risk:
+•
+Placement volume measures the number of leases Ford Credit purchases in a given period;
+•
+Termination volume measures the number of vehicles for which the lease has ended in a given period; and
+•
+Return volume reflects the number of vehicles returned to Ford Credit by customers at lease end.
+58
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+North America accounted for 99% of Ford Credit’s total operating leases at December 31, 2013. The following table shows operating lease placement, termination, and return volumes for this operation for the years ending December 31 (in thousands, except for percentages):
+ 
+2013
+ 
+2012
+ 
+2011
+ 
+Placements
+365
+ 
+257
+ 
+219
+ 
+Terminations
+174
+ 
+126
+ 
+246
+ 
+Returns
+117
+ 
+76
+ 
+144
+ 
+Memo:
+ 
+ 
+ 
+ 
+ 
+ 
+Return Rates
+67
+%
+ 
+60
+%
+ 
+59
+%
+ 
+In 2013, placement volumes were up 108,000
+ 
+units compared with 2012, primarily reflecting changes in Ford’s marketing programs and higher industry sales. Termination volumes increased by 48,000 units compared with 2012, reflecting higher placements in 2011 relative to prior years. Return volumes increased 41,000 units compared with 2012, reflecting higher terminations and higher return rates
+.
+U.S. Ford and Lincoln Brand Operating Lease Experience. 
+The following charts show annual return volumes and auction values at incurred vehicle mix for vehicles returned in the respective periods. In 2013, Ford Credit’s U.S. lease originations represented about 18% of total U.S. retail sales of Ford and Lincoln brand vehicles, and the U.S. operating
+lease portfolio accounted for about 88% of Ford Credit’s total net investment in operating leases at December 31, 2013.
+Ford Credit’s lease return volumes in 2013 were up significantly from 2012, reflecting primarily the higher lease placements in 2011 relative to prior years. Its 2013 lease return rate was 71%, up 9 percentage points compared with 2012 reflecting lower auction values. 
+In 2013, Ford Credit’s auction values for both 24-month and 36-month vehicles declined, consistent with industry trends. 
+Ford Credit’s worldwide net investment in operating leases was $18.3 billion at the end of 2013, up from $13.6 billion in 2012.
+59
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2012 Compared with 2011
+The chart below details the change in Ford Credit’s 2012 pre-tax results compared with 2011 by causal factor.
+The unfavorable lease residual performance primarily reflected lower residual gains, driven by lower termination and return volumes and lower per-unit gains. On average, vehicles were sold at gains in 2011 and 2012, but Ford Credit had fewer lease vehicles returned. For 2012, the lower return volume and smaller per-unit gains resulted in $523 million adverse residual performance when compared to 2011.
+Lower financing margin is more than explained by a reduction in revenue from consumer finance receivables and operating leases in North America. This decline reflected the run-off of higher yielding consumer finance receivables and operating leases originated in prior years and the origination in more recent years of lower yielding assets. Interest expense as a percent of average receivables decreased, but at a lower rate. 
+60
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+LIQUIDITY AND CAPITAL RESOURCES
+Automotive Sector
+Our Automotive liquidity strategy includes ensuring that we have sufficient liquidity available with a high degree of certainty throughout the business cycle by generating cash from operations and maintaining access to other sources of funding. We target to have an average ongoing Automotive gross cash balance of about $20 billion. We expect to have periods when we will be above or below this amount due to (i) future cash flow expectations such as for pension contributions, debt maturities, capital investments, or restructuring requirements, (ii) short-term timing differences, and (iii) changes in the global economic environment. In addition, we also target to maintain a revolving credit facility for our Automotive business of up to about $10 billion to protect against exogenous shocks. As discussed below, we currently have total commitments of $10.7 billion under our revolving credit facility. 
+We assess the appropriate long-term target for total Automotive liquidity, comprised of gross cash and the revolving credit facility, to be about $30 billion, which is an amount we believe is sufficient to support our business priorities and to protect our business. Our Automotive gross cash and Automotive liquidity targets could be reduced over time based on improved operating performance and changes in our risk profile. 
+For a discussion of risks to our liquidity, see “Item 1A. Risk Factors,” as well as Note 29 of the Notes to the Financial Statements regarding commitments and contingencies that could impact our liquidity.
+Gross Cash. 
+Automotive gross cash includes cash and cash equivalents and marketable securities, net of any securities-in-transit. Gross cash is detailed below as of the dates shown (in billions):
+ 
+December 31,
+ 
+December 31,
+ 
+December 31,
+ 
+2013
+ 
+2012
+ 
+2011
+Cash and cash equivalents
+$
+5.0
+ 
+$
+6.2
+ 
+$
+7.9
+Marketable securities
+20.1
+ 
+18.2
+ 
+15.0
+Total cash, marketable securities, and loaned securities
+25.1
+ 
+24.4
+ 
+22.9
+Securities-in-transit (a)
+(0.3
+)
+ 
+(0.1
+)
+ 
+—
+Gross cash
+$
+24.8
+ 
+$
+24.3
+ 
+$
+22.9
+__________
+(a)
+The purchase or sale of marketable securities for which the cash settlement was not made by period-end and a payable or receivable was recorded on the balance sheet.
+Our cash, cash equivalents, and marketable securities are held primarily in highly liquid investments, which provide for anticipated and unanticipated cash needs. Our cash, cash equivalents, and marketable securities primarily include U.S. Department of Treasury obligations, federal agency securities, bank time deposits with investment-grade institutions, corporate investment-grade securities, commercial paper rated A-1/P-1 or higher, and debt obligations of a select group of non-U.S. governments, non-U.S. governmental agencies, and supranational institutions. The average maturity of these investments ranges from about 90 days to up to about one year, and is adjusted based on market conditions and liquidity needs. We monitor our cash levels and average maturity on a daily basis. Within our Automotive gross cash portfolio, we did not hold investments in government obligations of Greece, Ireland, Italy, Portugal, or Spain at December 31, 2013.
+In managing our business, we classify changes in Automotive gross cash into operating-related and other items (which includes the impact of certain special items, contributions to funded pension plans, certain tax-related transactions, acquisitions and divestitures, capital transactions with the Financial Services sector, dividends paid to shareholders, and other—primarily financing-related). Our key liquidity metrics are operating-related cash flow (which best represents the ability of our Automotive operations to generate cash), Automotive gross cash, and Automotive liquidity. Automotive gross cash and liquidity as of the dates shown were as follows (in billions):
+ 
+December 31, 2013
+ 
+December 31, 2012
+Gross cash
+$
+24.8
+ 
+$
+24.3
+Available credit lines
+ 
+ 
+ 
+Revolving credit facility, unutilized portion
+10.7
+ 
+9.5
+Local lines available to foreign affiliates, unutilized portion
+0.7
+ 
+0.7
+Automotive liquidity
+$
+36.2
+ 
+$
+34.5
+61
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+We believe the cash flow analysis reflected in the table below is useful to investors because it includes in operating-related cash flow elements that we consider to be related to our Automotive operating activities (e.g., capital spending) and excludes cash flow elements that we do not consider to be related to the ability of our operations to generate cash. This differs from a cash flow statement prepared in accordance with generally accepted accounting principles in the United States (“GAAP”) and differs from 
+Net
+ 
+cash provided by/(used in) operating activities
+, the most directly comparable GAAP financial measure.
+Changes in Automotive gross cash are summarized below (in billions):
+ 
+2013
+ 
+2012
+ 
+2011
+Gross cash at end of period
+$
+24.8
+ 
+$
+24.3
+ 
+$
+22.9
+Gross cash at beginning of period
+24.3
+ 
+22.9
+ 
+20.5
+Change in gross cash
+$
+0.5
+ 
+$
+1.4
+ 
+$
+2.4
+ 
+ 
+ 
+ 
+ 
+ 
+Automotive income before income taxes (excluding special items)
+$
+6.9
+ 
+$
+6.3
+ 
+$
+6.3
+Capital spending
+(6.6
+)
+ 
+(5.5
+)
+ 
+(4.3
+)
+Depreciation and tooling amortization
+4.1
+ 
+3.7
+ 
+3.6
+Changes in working capital (a)
+(0.4
+)
+ 
+(2.3
+)
+ 
+0.3
+Other/Timing differences (b)
+2.1
+ 
+1.2
+ 
+(0.3
+)
+Automotive operating-related cash flows
+6.1
+ 
+3.4
+ 
+5.6
+ 
+ 
+ 
+ 
+ 
+ 
+Separation payments
+(0.3
+)
+ 
+(0.4
+)
+ 
+(0.3
+)
+Net receipts from Financial Services sector (c)
+0.4
+ 
+0.7
+ 
+4.2
+Other (d)
+0.4
+ 
+1.1
+ 
+(0.2
+)
+Cash flow before other actions
+6.6
+ 
+4.8
+ 
+9.3
+ 
+ 
+ 
+ 
+ 
+ 
+Changes in debt
+0.7
+ 
+0.9
+ 
+(6.0
+)
+Funded pension contributions
+(5.0
+)
+ 
+(3.4
+)
+ 
+(1.1
+)
+Dividends/Other items
+(1.8
+)
+ 
+(0.9
+)
+ 
+0.2
+Change in gross cash
+$
+0.5
+ 
+$
+1.4
+ 
+$
+2.4
+_________
+(a)
+Working capital comprised of changes in receivables, inventory, and trade payables.
+(b)
+Primarily expense and payment timing differences for items such as pension and OPEB, compensation, marketing, and warranty, as well as additional factors, such as the impact of tax payments.
+(c)
+Primarily distributions from Ford Holdings (Ford Credit’s parent) and tax payments received from Ford Credit.
+(d)
+2012 includes cash and marketable securities resulting from the consolidation of AAI.
+With respect to “Changes in working capital,” in general we carry relatively low Automotive sector trade receivables compared with our trade payables because the majority of our Automotive wholesales are financed (primarily by Ford Credit) immediately upon sale of vehicles to dealers, which generally occurs at the time the vehicles are gate-released shortly after being produced. In addition, our inventories are lean because we build to order, not for inventory. In contrast, our Automotive trade payables are based primarily on industry-standard production supplier payment terms generally ranging between 30 days to 45 days. As a result, our cash flow tends to improve as wholesale volumes increase, but can deteriorate significantly when wholesale volumes drop sharply. In addition, these working capital balances generally are subject to seasonal changes that can impact cash flow. For example, we typically experience cash flow timing differences associated with inventories and payables due to our annual summer and December shutdown periods, when production, and therefore inventories and wholesale volumes, are usually at their lowest levels, while payables continue to come due and be paid. The net impact of this typically results in cash outflows from changes in our working capital balances during these shutdown periods. 
+ 
+ 
+62
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Shown below is a reconciliation between financial statement 
+Net cash provided by/(used in) operating activities 
+and operating-related cash flows (calculated as shown in the table above), as of the dates shown (in billions):
+ 
+2013
+ 
+2012
+ 
+2011
+Net cash provided by/(used in) operating activities
+$
+7.7
+ 
+$
+6.3
+ 
+$
+9.4
+Items included in operating-related cash flows
+ 
+ 
+ 
+ 
+ 
+Capital spending
+(6.6
+)
+ 
+(5.5
+)
+ 
+(4.3
+)
+Proceeds from the exercise of stock options
+0.3
+ 
+—
+ 
+0.1
+Net cash flows from non-designated derivatives
+(0.3
+)
+ 
+(0.8
+)
+ 
+0.1
+Items not included in operating-related cash flows
+ 
+ 
+ 
+ 
+ 
+Separation payments
+0.3
+ 
+0.4
+ 
+0.3
+Funded pension contributions
+5.0
+ 
+3.4
+ 
+1.1
+Tax refunds, tax payments, and tax receipts from affiliates
+(0.3
+)
+ 
+(0.1
+)
+ 
+(1.4
+)
+Settlement of outstanding obligation with affiliates
+—
+ 
+(0.3
+)
+ 
+—
+Other
+—
+ 
+—
+ 
+0.3
+Operating-related cash flows
+$
+6.1
+ 
+$
+3.4
+ 
+$
+5.6
+Credit Agreement
+. At December 31, 2013, lenders under our Amended and Restated Credit Agreement dated as of November 24, 2009, as further amended (the “revolving credit facility”), had commitments totaling $10.7 billion with a November
+ 
+30,
+ 
+2017 maturity date, and commitments totaling $50 million with a November 30, 2015 maturity date. The revolving credit facility is unsecured and free of material adverse change clauses, restrictive financial covenants (for example, debt-to-equity limitations and minimum net worth requirements), and credit rating triggers that could limit our ability to obtain funding. The revolving credit facility contains a liquidity covenant that requires us to maintain a minimum of $4 billion in aggregate of domestic cash, cash equivalents, and loaned and marketable securities and/or availability under the revolving credit facility.
+ 
+If our senior, unsecured, long-term debt does not maintain at least two investment grade ratings from Fitch, Moody’s, and S&P (each as defined under “Total Company” below), the guarantees of certain subsidiaries will be required.
+At December 31, 2013, the utilized portion of the revolving credit facility was $83 million, representing amounts utilized as letters of credit. Less than 4.5% of the commitments in the revolving credit facilities are from financial institutions based in Italy and Spain. There are no commitments from financial institutions based in Greece, Ireland, or Portugal.
+U.S. Department of Energy (“DOE”) Advanced Technology Vehicle Manufacturer (“ATVM”) Incentive Program.
+ In September 2009, we entered into a Loan Arrangement and Reimbursement Agreement (“Arrangement Agreement”) with the DOE, under which we borrowed through multiple draws $5.9 billion to finance certain costs for fuel-efficient, advanced-technology vehicles. At December 31, 2013, an aggregate of $5 billion was outstanding. The principal amount of the ATVM loan bears interest at a blended rate based on the U.S. Treasury yield curve at the time each draw was made (with the weighted-average interest rate on all such draws being about 2.3% per annum).
+ 
+The ATVM loan is repayable in equal quarterly installments of $148 million, which began in September 2012 and will end in June 2022.
+63
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+European Investment Bank (“EIB”) Credit Facilities. 
+On December 21, 2009, Ford Romania, our operating subsidiary in Romania, entered into a credit facility for an aggregate amount of €400 million (equivalent to $551 million at December 31, 2013) with the EIB (the “EIB Romania Facility”), and on July 12, 2010, Ford Motor Company Limited, our operating subsidiary in the United Kingdom (“Ford of Britain”), entered into a credit facility for an aggregate amount of £450 million (equivalent to $744 million at December 31, 2013) with the EIB (the “EIB United Kingdom Facility”). The facilities were fully drawn at December 31, 2013. Loans under the EIB Romania Facility and the EIB United Kingdom Facility bear interest at a fixed rate of 4.44% and 4% per annum, respectively. Proceeds of loans drawn under the EIB Romania Facility have been used to fund upgrades to a vehicle plant in Romania, and proceeds of loans drawn under the EIB United Kingdom Facility have been used to fund costs for the research and development of fuel-efficient engines and commercial vehicles with lower emissions, and upgrades to an engine manufacturing plant in the United Kingdom. The loans under each facility are five-year, non-amortizing loans secured by respective guarantees from the governments of Romania and the United Kingdom for approximately 80% and from us for approximately 20% of the outstanding principal amounts. Ford Romania and Ford of Britain have each pledged fixed assets, receivables and/or inventory to the governments of Romania and the United Kingdom as collateral, and we have pledged 50% of the shares of Ford Romania to the government of Romania and guaranteed Ford of Britain’s obligations to the government of the United Kingdom. 
+Export-Import Bank of the United States (“Ex-Im”) and Private Export Funding Corporation (“PEFCO”) Secured Revolving Loan. 
+At December 31, 2013, this working capital facility, which supports vehicle exports from the United States, was fully drawn at $300 million. The facility was renewed on June 15, 2013 and will renew annually until June 15, 2015, provided that no payment or bankruptcy default exists and Ex-Im continues to have a perfected security interest in the collateral, which consists of vehicles in transit in the United States to be exported to Canada, Mexico, and other select markets.
+Other Automotive Credit Facilities.
+ At December 31, 2013, we had $802 million of local credit facilities available to non-U.S. Automotive affiliates, of which $99 million had been utilized. 
+Net Cash.
+ Our Automotive sector net cash calculation as of the dates shown was as follows (in billions):
+ 
+December 31, 2013
+ 
+December 31, 2012
+Gross cash
+$
+24.8
+ 
+$
+24.3
+Less:
+ 
+ 
+ 
+Long-term debt
+14.4
+ 
+12.9
+Debt payable within one year
+1.3
+ 
+1.4
+Total debt
+15.7
+ 
+14.3
+Net cash
+$
+9.1
+ 
+$
+10.0
+Total debt at December 31, 2013 increased by $1.4 billion from December 31, 2012, primarily reflecting the issuance of $2 billion of 
+4.75% Notes due January 15, 2043
+ in the first quarter and the consolidation of about $500 million of debt from our Romanian operations in the first quarter, offset partially by the redemption of about $600 million of 
+7.50% Notes due June 10, 2043 
+and four quarterly installment payments on the ATVM loan which totaled about $600 million. Proceeds from the debt issuance that were not used for reduction of higher-cost debt were used for pension contributions, which will reduce our pension expense by a greater amount than the interest incurred on the debt. Notwithstanding the increase in debt, we continue to expect to reduce Automotive debt levels to about $10 billion by mid-decade. We plan to achieve this reduction by using cash from operations to make quarterly installment payments on the ATVM loan, repay the EIB and Ex-Im loans at maturity, and take other debt reduction actions, such as causing conversions of and redeeming our outstanding convertible debt, and repurchasing other outstanding debt securities. 
+Pension Plan Contributions and Strategy. 
+Worldwide, our defined benefit pension plans were underfunded by $9 billion at December 31, 2013 and $18.7 billion at December 31, 2012. This represents an improvement of nearly $10 billion, driven primarily by higher discount rates and cash contributions. The U.S. weighted-average discount rate increased 90 basis points to 4.74% at year-end 2013 from 3.84% at year-end 2012. Of the $9 billion underfunded position at year-end 2013, about $6 billion is associated with our unfunded plans.
+ 
+64
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Our long-term strategy is to reduce the risk of our funded defined benefit pension plans, including minimizing the volatility of the value of our pension assets relative to pension liabilities and the need for unplanned use of capital resources to fund the plans. The strategy reduces balance sheet, cash flow, and income exposures and, in turn, reduces our risk profile. The key elements of this strategy include:
+•
+Limiting liability growth in our defined benefit plans by closing participation to new participants;
+•
+Reducing plan deficits through discretionary cash contributions;
+•
+Progressively re-balancing assets to more fixed income investments, with a target asset allocation to be reached over the next few years of about 80% fixed income investments and 20% growth assets, which will provide a better matching of plan assets to the characteristics of the liabilities, thereby reducing our net exposure; and
+•
+Taking other strategic actions to reduce pension liabilities, such as the voluntary lump sum payout program completed in 2013 for U.S. salaried retirees.
+In 2013, we contributed $5 billion to our global funded pension plans (including $3.4 billion in discretionary contributions to our U.S. plans), an increase of $1.6 billion compared with 2012. During 2014, we expect to contribute $1.5 billion from Automotive cash and cash equivalents to our global funded pension plans, most of which will be mandatory contributions. We also expect to make $400 million of benefit payments to participants in unfunded plans, for a combined total of $1.9 billion. Based on current assumptions and regulations, we do not expect to have a legal requirement to fund our major U.S. pension plans in 2014.
+Based on present assumptions, contributions to our global funded plans in 2015 and 2016 are expected to average between $1 billion and $2 billion per year, including both required and discretionary contributions. After 2016 and once we have fully de-risked our funded pension plans, we expect contributions to these plans to be limited to ongoing service cost in the range of $500 million to $700 million per year. 
+We have continued to progressively increase the mix of fixed income assets in our U.S. plans with the objective of reducing funded status volatility. The fixed income mix in our U.S. plans at year-end 2013 was 70%, up from 55% at year-end 2012. As shown under “Critical Accounting Estimates—Pension Plans,” this strategy has reduced the funded status sensitivity to changes in interest rates. 
+We have now completed our U.S. salaried voluntary lump-sum program, under which eligible retirees and former salaried employees were offered a lump-sum settlement for their remaining pension benefit. For the program in total, we made payments to approximately 35,000 people, about 37% of those offered. We settled $4.2 billion in obligations ($1.2 billion in 2012 and $3 billion in 2013) with an equal amount paid from plan assets, representing about 25% of the related plan liability. 
+Based on present planning assumptions for long-term asset returns, a normalization of discount rates, and planned cash contributions, we expect our global funded pension obligations to be fully funded by mid-decade, with variability on a plan-by-plan basis
+For a detailed discussion of our pension plans, see Note 14 of the Notes to the Financial Statements.
+Liquidity Sufficiency
+. One of the four key priorities of our One Ford plan is to finance our plan and improve our balance sheet, while at the same time having resources available to grow our business. The actions described above are consistent with this priority. Based on our planning assumptions, we believe that we have sufficient liquidity and capital resources to continue to invest in new products that customers want and value, transform and grow our business, pay our debts and obligations as and when they come due, pay a sustainable dividend, and provide protection within an uncertain global economic environment. 
+Based on improved near-term cash flows and the identification of additional opportunities for profitable growth, we plan to increase the ongoing amount of capital spending to support product development, growth, restructuring, and infrastructure to about $7.5 billion annually with variation by year. This compares to our 2013 capital spending of $6.6 billion.
+We will continue to work to strengthen further our balance sheet and improve our investment grade ratings; the amount of incremental capital required to do this will diminish over time as we achieve our target debt levels and fully fund and de-risk our global funded pension plans.
+65
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Financial Services Sector
+Ford Credit
+Funding Strategy.
+ Ford Credit’s funding strategy remains focused on diversification and it plans to continue accessing a variety of markets, channels, and investors. Ford Credit completed its full-year 2013 funding plan, issuing $25 billion of public term funding. Ford Credit’s public unsecured issuance was about $11 billion, including over $640 million issued under the Ford Credit U.S. Retail Notes program. 
+Ford Credit’s liquidity remains strong and it ended the year with $21.4 billion of available liquidity and $34.5 billion of committed capacity, compared with about $19.7 billion and $31.5 billion, respectively, at December 31, 2012. 
+Ford Credit’s funding plan is subject to risks and uncertainties, many of which are beyond its control, including disruption in the capital markets that could impact both unsecured debt and asset-backed securities issuance, and the effects of regulatory reform efforts on the financial markets. Potential impacts of industry events and regulation on Ford Credit’s ability to access debt and derivatives markets, or renew its committed liquidity programs in sufficient amounts and at competitive rates, represents another risk to its funding plan. As a result of such events or regulation, Ford Credit may need to reduce new originations of receivables, thereby reducing its ongoing profits and adversely affecting its ability to support the sale of Ford vehicles. Ford Credit is focused on maintaining liquidity levels that meet its business and funding requirements through economic cycles.
+Funding Sources. 
+Ford Credit’s funding sources include primarily securitization transactions (including other structured financings) and unsecured debt. Ford Credit issues both short- and long-term debt that is held by both institutional and retail investors, with long-term debt having an original maturity of more than 12 months. Ford Credit sponsors a number of securitization programs that can be structured to provide both short- and long-term funding through institutional investors in the United States and international capital markets.
+Ford Credit obtains short-term unsecured funding from the sale of floating rate demand notes under its Ford Interest Advantage program and by issuing unsecured commercial paper in the United States, Europe, Mexico, and other international markets. At December 31, 2013, the principal amount outstanding of Ford Interest Advantage notes, which may be redeemed at any time at the option of the holders thereof without restriction, was $5.3 billion. At December 31, 2013, the principal amount outstanding of Ford Credit’s unsecured commercial paper was about $2 billion, which primarily represents issuance under its commercial paper program in the United States. Ford Credit does not hold reserves specifically to fund the payment of any of its unsecured short-term funding obligations. Instead, Ford Credit maintains multiple sources of liquidity, including cash, cash equivalents, and marketable securities (excluding marketable securities related to insurance activities), unused committed liquidity programs, excess securitizable assets, and committed and uncommitted credit facilities, which should be sufficient to meet Ford Credit’s unsecured short-term funding obligations.
+Cost of Funding Sources.
+ The cost of securitization transactions and unsecured debt funding is based on a margin or spread over a benchmark interest rate. Spreads are typically measured in basis points. Ford Credit’s asset-backed funding and unsecured long-term debt costs are based on spreads over U.S. Treasury securities of similar maturities, a comparable London Interbank Offered Rate (“LIBOR”), or other comparable benchmark rates. The funding costs of Ford Credit’s floating rate demand notes change depending on market conditions.
+In addition to enhancing Ford Credit’s liquidity and diversifying its funding sources, one of the main reasons that securitization remains a primary funding source has been the cost advantage its securitization transactions offer over its unsecured long-term debt funding. As its credit ratings improve, Ford Credit expects to increase the mix of unsecured funding. During 2013, the weighted average spread of the triple-A rated notes offered in Ford Credit’s U.S. public retail securitization transactions ranged from 9 to 25 basis points over the relevant benchmark rates and its U.S. institutional unsecured long-term debt transaction spreads ranged from 78 to 159 basis points over the relevant benchmark rates.
+66
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Funding Portfolio.
+ The chart below details the trends in the funding of Ford Credit’s managed receivables:
+At year-end 2013, managed receivables were $103
+ 
+billion and Ford Credit ended the year with about $11 billion in cash. Securitized funding was 44% of managed receivables, down from 47% at year-end 2012, reflecting a greater mix of unsecured debt
+.
+Ford Credit is projecting 2014 year-end managed receivables of about $110 billion and securitized funding as a percentage of managed receivables in the range of 38% to 42%. This percentage will continue to decline going forward.
+Public Term Funding Plan.
+ The following table illustrates Ford Credit’s planned issuances for full-year 2014, and its public term funding issuances in 2013, 2012, and 2011 (in billions), excluding short-term funding programs:
+ 
+Public Term Funding Plan
+ 
+2014 
+Forecast
+ 
+2013
+ 
+2012
+ 
+2011
+Unsecured
+$ 9-12
+ 
+$
+11
+ 
+$
+9
+ 
+$
+8
+Securitizations (a)
+12-15
+ 
+14
+ 
+14
+ 
+11
+Total
+$ 21-27
+ 
+$
+25
+ 
+$
+23
+ 
+$
+19
+__________
+(a)
+Includes Rule 144A offerings.
+In 2013, Ford Credit completed $25 billion of public term funding in the United States, Canada, and Europe, including about $11 billion of unsecured debt and $14 billion of securitizations.
+For 2014, Ford Credit projects full-year public term funding in the range of $21 billion to $27 billion, including $9
+ 
+billion to $12
+ 
+billion of unsecured debt and $12 billion to $15 billion of public securitizations. Through February 17, 2014, Ford Credit has completed $1.6 billion of public term funding, consisting of a securitization transaction in the United States. 
+67
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Liquidity.
+ The following table illustrates Ford Credit’s liquidity programs and utilization (in billions):
+ 
+December 31, 2013
+ 
+December 31, 2012
+ 
+December 31, 
+2011
+Liquidity Sources (a)
+ 
+ 
+ 
+ 
+ 
+Cash (b)
+$
+10.8
+ 
+$
+10.9
+ 
+$
+12.1
+Unsecured credit facilities
+1.6
+ 
+0.9
+ 
+0.7
+FCAR bank lines
+3.5
+ 
+6.3
+ 
+7.9
+Conduit / Bank Asset-Backed Securitizations (“ABS”)
+29.4
+ 
+24.3
+ 
+24.0
+Total liquidity sources
+$
+45.3
+ 
+$
+42.4
+ 
+$
+44.7
+ 
+ 
+ 
+ 
+ 
+ 
+Utilization of Liquidity
+ 
+ 
+ 
+ 
+ 
+Securitization cash (c)
+$
+(4.4
+)
+ 
+$
+(3.0
+)
+ 
+$
+(3.7
+)
+Unsecured credit facilities
+(0.4
+)
+ 
+(0.1
+)
+ 
+(0.2
+)
+FCAR bank lines
+(3.3
+)
+ 
+(5.8
+)
+ 
+(6.8
+)
+Conduit / Bank ABS
+(14.7
+)
+ 
+(12.3
+)
+ 
+(14.5
+)
+Total utilization of liquidity
+(22.8
+)
+ 
+(21.2
+)
+ 
+(25.2
+)
+Gross liquidity
+22.5
+ 
+21.2
+ 
+19.5
+Capacity in excess of eligible receivables
+(1.1
+)
+ 
+(1.5
+)
+ 
+(2.4
+)
+Liquidity available for use
+$
+21.4
+ 
+$
+19.7
+ 
+$
+17.1
+__________
+(a)
+FCAR and conduits subject to availability of sufficient assets and ability to obtain derivatives to manage interest rate risk; FCAR commercial paper must be supported by bank lines equal to at least 100% of the principal amount; conduits include committed securitization programs. 
+(b)
+Cash, cash equivalents, and marketable securities (excludes marketable securities related to insurance activities).
+(c)
+Securitization cash is to be used only to support on-balance sheet securitization transactions.
+At December
+ 
+31, 2013, Ford Credit had $45.3 billion of committed capacity and cash diversified across a variety of markets and platforms. The utilization of its liquidity totaled $22
+.
+8 billion at year-end 2013, compared with $21.2 billion at year-end 2012. The increase of $1.6 billion reflects higher securitization cash and usage of its unsecured credit facilities. 
+Ford Credit ended 2013 with gross liquidity of $22.5 billion. Capacity in excess of eligible receivables was $1.1 billion. This provides a funding source for future originations and flexibility to transfer capacity among markets and asset classes where most needed. Total liquidity available for use continues to remain strong at $21.4
+ 
+billion at year-end 2013, $1.7 billion higher than year-end 2012. Ford Credit is focused on maintaining liquidity levels that meet its business and funding requirements through economic cycles.
+Cash, Cash Equivalents, and Marketable Securities. 
+ At December 31, 2013, Ford Credit’s cash, cash equivalents, and marketable securities (excluding marketable securities related to insurance activities) totaled $10.8 billion, compared with $10.9 billion at year-end 2012. In the normal course of its funding activities, Ford Credit may generate more proceeds than are required for its immediate funding needs. These excess amounts are maintained primarily as highly liquid investments, which provide liquidity for its short-term funding needs and give it flexibility in the use of its other funding programs. Ford Credit’s cash, cash equivalents, and marketable securities are held primarily in highly liquid investments, which provide for anticipated and unanticipated cash needs. Ford Credit’s cash, cash equivalents, and marketable securities (excluding marketable securities related to insurance activities) primarily include U.S. Treasury obligations, federal agency securities, bank time deposits with investment-grade institutions and non-U.S. central banks, corporate investment-grade securities, A-1/P-1 (or higher) rated commercial paper, debt obligations of a select group of non-U.S. governments, non-U.S. government agencies, supranational institutions, and money market funds that carry the highest possible ratings. Within Ford Credit’s cash, cash equivalents, and marketable securities, it did not hold investments in government obligations of Greece, Ireland, Italy, Portugal, or Spain at December 31, 2013. The maturity of these investments ranges from about 90 days to up to about one year and is adjusted based on market conditions and liquidity needs. Ford Credit monitors its cash levels and average maturity on a daily basis. Cash, cash equivalents, and marketable securities include amounts to be used only to support Ford Credit’s securitization transactions of $4.4 billion and $3 billion at December 31, 2013 and 2012, respectively.
+Ford Credit’s substantial liquidity and cash balance have provided it the opportunity to selectively call and repurchase its unsecured and asset-backed debt through market transactions. In 2013, Ford Credit called an aggregate principal amount of $163 million (of which none were maturing in 2013) of its unsecured debt.
+68
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Committed Liquidity Programs
+. Ford Credit and its subsidiaries, including FCE, have entered into agreements with a number of bank-sponsored asset-backed commercial paper conduits (“conduits”) and other financial institutions. Such counterparties are contractually committed, at Ford Credit’s option, to purchase from Ford Credit eligible retail or wholesale assets or to purchase or make advances under asset-backed securities backed by retail financing, operating leases, or wholesale financing assets for proceeds of up to $29.4 billion ($18.4 billion of retail financing, $5.7 billion of wholesale financing, and $5.3 billion of operating lease assets) at December 31, 2013, of which $5.4 billion are commitments to FCE. These committed liquidity programs have varying maturity dates, with $24.5 billion (of which $5.0 billion relates to FCE commitments) having maturities within the next twelve months and the remaining balance having maturities in 2015. Ford Credit plans to achieve capacity renewals to protect its global funding needs, optimize capacity utilization, and maintain sufficient liquidity.
+ 
+Ford Credit’s ability to obtain funding under these programs is subject to having a sufficient amount of assets eligible for these programs as well as its ability to obtain interest rate hedging arrangements for certain securitization transactions. Ford Credit capacity in excess of eligible receivables protects it against the risk of lower than planned renewal rates. At December 31, 2013, $14.7 billion of these commitments were in use. These programs are free of material adverse change clauses, restrictive financial covenants (for example, debt-to-equity limitations and minimum net worth requirements), and generally, credit rating triggers that could limit Ford Credit’s ability to obtain funding. However, the unused portion of these commitments may be terminated if the performance of the underlying assets deteriorates beyond specified levels. Based on Ford Credit’s experience and knowledge as servicer of the related assets, Ford Credit does not expect any of these programs to be terminated due to such events.
+Credit Facilities
+. At December 31, 2013, Ford Credit and its majority-owned subsidiaries had $1.6 billion of contractually committed unsecured credit facilities with financial institutions, including FCE’s £720 million (equivalent to $1.2 billion at December 31, 2013) syndicated credit facility (the “FCE Credit Agreement”), which matures in 2016. At December 31, 2013, $1.2 billion was available for use. The FCE Credit Agreement contains certain covenants, including an obligation for FCE to maintain its ratio of regulatory capital to risk-weighted assets at no less than the applicable regulatory minimum, and for the support agreement between FCE and Ford Credit to remain in full force and effect (and enforced by FCE to ensure that its net worth is maintained at no less than $500 million). In addition to customary payment, representation, bankruptcy, and judgment defaults, the FCE Credit Agreement contains cross-payment and cross-acceleration defaults with respect to other debt. At December 31, 2013, the FCE Credit Agreement included £95 million (equivalent to $157 million at December 31, 2013) of commitments from financial institutions based in Italy. There were no commitments from financial institutions in Greece, Ireland, Portugal, or Spain.
+At December 31, 2013, FCAR’s bank liquidity facilities available to support FCAR’s asset-backed commercial paper, subordinated debt, or its purchase of Ford Credit’s asset-backed securities totaled $3.5 billion, down from $6.3 billion at December 31, 2012. This reduction has been offset by increases in other committed liquidity programs, leaving Ford Credit’s total sources of liquidity largely unchanged. Ford Credit will transition away from its FCAR program in 2014. During this transition Ford Credit will retain liquidity facilities sufficient to support FCAR’s asset-backed commercial paper and subordinated debt. FCAR has not made any purchases of asset-backed securities since March 2013 and will make no further purchases of asset-backed securities. Ford Credit’s plan is to completely wind down FCAR by second quarter 2014. Ford Credit has not issued any new FCAR commercial paper since year-end 2013, and Ford Credit does not plan to issue any in the future. To facilitate the wind-down of the program, in early 2014 Ford Credit began repurchasing asset-backed securities held by FCAR. Ford Credit is funding these purchases through available liquidity sources, including cash and committed liquidity facilities. In October 2013, Ford Credit established a new two-year syndicated committed asset-backed liquidity facility. The new facility, along with growth in other asset-backed private capacity, will offset the liquidity effects of winding down the FCAR program.
+69
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Balance Sheet Liquidity Profile.
+ Ford Credit defines its balance sheet liquidity profile as the cumulative maturities, including the impact of prepayments, of its finance receivables, investment in operating leases, and cash, less the cumulative debt maturities over upcoming annual periods. The following chart shows its cumulative maturities for the periods presented at December
+ 
+31,
+ 
+2013:
+Ford Credit’s balance sheet is inherently liquid because of the short-term nature of its finance receivables, investment in operating leases, and cash. Maturities of investment in operating leases consist primarily of rental payments attributable to depreciation over the remaining life of the lease and the expected residual value at lease termination. Maturities of finance receivables and investment in operating leases in the chart above include expected prepayments for Ford Credit’s retail installment sale contracts and investment in operating leases. The 2014 finance receivables maturities in the chart above also include all of the wholesale receivables maturities that are otherwise extending beyond 2014. The chart above also reflects the following adjustments to debt maturities to match all of the asset-backed debt maturities with the underlying asset maturities:
+•
+The 2014 maturities include all of the wholesale securitization transactions, even if the maturities extend beyond 2014; and
+•
+Retail securitization transactions under certain committed liquidity programs are assumed to amortize immediately rather than amortizing after the expiration of the commitment period.
+Liquidity Risks. 
+Despite its diverse sources of liquidity, Ford Credit’s ability to maintain this liquidity may be affected by the following factors (not necessarily listed in order of importance or probability of occurrence):
+•
+Prolonged disruption of the debt and securitization markets;
+•
+Global capital market volatility;
+•
+Market capacity for Ford- and Ford Credit-sponsored investments;
+•
+General demand for the type of securities Ford Credit offers;
+•
+Ford Credit’s ability to continue funding through asset-backed financing structures;
+•
+Performance of the underlying assets within its asset-backed financing structures;
+•
+Inability to obtain hedging instruments;
+•
+Accounting and regulatory changes; 
+•
+Ford Credit’s ability to maintain credit facilities and renew committed liquidity programs; and
+•
+Credit ratings assigned to Ford Credit.
+Leverage. 
+ Ford Credit uses leverage, or the debt-to-equity ratio, to make various business decisions, including evaluating and establishing pricing for finance receivable and operating lease financing, and assessing its capital structure. Ford Credit refers to its shareholder’s interest as equity. 
+ 
+70
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+The following table shows the calculation of Ford Credit’s financial statement leverage (in billions, except for ratios):
+ 
+December 31, 2013
+ 
+December 31, 2012
+ 
+December 31, 2011
+Total debt (a)
+$
+98.7
+ 
+$
+89.3
+ 
+$
+84.7
+Equity
+10.6
+ 
+9.7
+ 
+8.9
+Financial statement leverage (to 1)
+9.3
+ 
+9.2
+ 
+9.5
+__________
+(a) 
+Includes debt issued in securitization transactions and payable only out of collections on the underlying securitized assets and related enhancements. Ford Credit holds the right to receive the excess cash flows not needed to pay the debt issued by, and other obligations of, the securitization entities that are parties to those securitization transactions.
+The following table shows the calculation of Ford Credit’s managed leverage (in billions, except for ratios):
+ 
+December 31, 2013
+ 
+December 31, 2012
+ 
+December 31, 2011
+Total debt (a)
+$
+98.7
+ 
+$
+89.3
+ 
+$
+84.7
+Adjustments for cash, cash equivalents, and marketable securities (b)
+(10.8
+)
+ 
+(10.9
+)
+ 
+(12.1
+)
+Adjustments for derivative accounting (c)
+(0.2
+)
+ 
+(0.8
+)
+ 
+(0.7
+)
+Total adjusted debt
+$
+87.7
+ 
+$
+77.6
+ 
+$
+71.9
+ 
+ 
+ 
+ 
+ 
+ 
+Equity
+$
+10.6
+ 
+$
+9.7
+ 
+$
+8.9
+Adjustments for derivative accounting (c)
+(0.3
+)
+ 
+(0.3
+)
+ 
+(0.2
+)
+Total adjusted equity
+$
+10.3
+ 
+$
+9.4
+ 
+$
+8.7
+Managed leverage (to 1) (d)
+8.5
+ 
+8.3
+ 
+8.3
+__________
+(a)
+Includes debt issued in securitization transactions and payable only out of collections on the underlying securitized assets and related enhancements. Ford Credit holds the right to receive the excess cash flows not needed to pay the debt issued by, and other obligations of, the securitization entities that are parties to those securitization transactions.
+(b)
+Excludes marketable securities related to insurance activities.
+(c)
+Primarily related to market valuation adjustments to derivatives due to movements in interest rates. Adjustments to debt are related to designated fair value hedges and adjustments to equity are related to retained earnings.
+(d)
+Equals total adjusted debt over total adjusted equity.
+Ford Credit believes that managed leverage is useful to its investors because it reflects the way Ford Credit manages its business. Ford Credit deducts cash, cash equivalents, and marketable securities (excluding marketable securities related to insurance activities) because they generally correspond to excess debt beyond the amount required to support its operations and amounts to support on-balance sheet securitization transactions. Ford Credit makes derivative accounting adjustments to its assets, debt, and equity positions to reflect the impact of interest rate instruments Ford Credit uses in connection with its term-debt issuances and securitization transactions. The derivative accounting adjustments related to these instruments vary over the term of the underlying debt and securitized funding obligations based on changes in market interest rates. Ford Credit generally repays its debt obligations as they mature. As a result, Ford Credit excludes the impact of these derivative accounting adjustments on both the numerator and denominator in order to exclude the interim effects of changes in market interest rates. 
+Ford Credit plans its managed leverage by considering prevailing market conditions and the risk characteristics of its business. At December
+ 
+31,
+ 
+2013, Ford Credit’s managed leverage was 8.5:1, compared with 8.3:1 at December
+ 
+31,
+ 
+2012. In 2014, Ford Credit expects managed leverage to be in the range of 8:1 to 9:1. In 2013, Ford Credit paid $445
+ 
+million in distributions to its parent, Ford Holdings LLC. 
+Total Company
+Equity.
+ At December 31, 2013, 
+Total equity attributable to Ford Motor Company
+ was $26.4 billion, an increase of about $10.4 billion compared with December 31, 2012. The increase primarily reflects favorable changes in 
+Retained earnings
+, related to full-year 2013 
+Net income attributable to Ford Motor Company
+ of $7.2 billion, offset partially by cash dividends declared of $1.6 billion, favorable changes in 
+Accumulated other comprehensive income/(loss)
+ of $4.6 billion, more than explained by favorable pension and OPEB adjustments, favorable changes in 
+Capital in excess of par value of stock, 
+related to compensation-related equity issuances of about $400 million, and changes in 
+Treasury stock
+, related to stock re-purchases of about $200 million.
+71
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Credit Ratings. 
+Our short-term and long-term debt is rated by four credit rating agencies designated as nationally recognized statistical rating organizations (“NRSROs”) by the U.S. Securities and Exchange Commission:
+•
+DBRS Limited (“DBRS”);
+•
+Fitch, Inc. (“Fitch”);
+•
+Moody’s Investors Service, Inc. (“Moody’s”); and
+•
+Standard & Poor’s Ratings Services, a division of The McGraw-Hill Companies, Inc. (“S&P”).
+In several markets, locally-recognized rating agencies also rate us. A credit rating reflects an assessment by the rating agency of the credit risk associated with a corporate entity or particular securities issued by that entity. Rating agencies’ ratings of us are based on information provided by us and other sources. Credit ratings are not recommendations to buy, sell, or hold securities, and are subject to revision or withdrawal at any time by the assigning rating agency. Each rating agency may have different criteria for evaluating company risk and, therefore, ratings should be evaluated independently for each rating agency. Lower credit ratings generally result in higher borrowing costs and reduced access to capital markets. 
+There have been no ratings actions taken by these NRSROs since the filing of our Quarterly Report on Form 10-Q for the quarter ended September 30, 2013. 
+The following chart summarizes certain of the credit ratings and outlook presently assigned by these four NRSROs:
+ 
+NRSRO RATINGS
+ 
+Ford
+ 
+Ford Credit
+ 
+NRSROs
+ 
+Issuer
+Default / 
+Corporate / 
+Issuer Rating
+ 
+Long-Term Senior Unsecured
+ 
+Outlook / Trend
+ 
+Long-Term Senior Unsecured
+ 
+Short-Term
+Unsecured
+ 
+Outlook / Trend
+ 
+Minimum Long-Term Investment Grade Rating
+DBRS
+BBB (low)
+ 
+BBB (low)
+ 
+Stable
+ 
+BBB (low)
+ 
+R-3
+ 
+Stable
+ 
+BBB (low)
+Fitch
+BBB-
+ 
+BBB-
+ 
+Stable
+ 
+BBB-
+ 
+F3
+ 
+Stable
+ 
+BBB-
+Moody’s
+N/A
+ 
+Baa3
+ 
+Stable
+ 
+Baa3
+ 
+P-3
+ 
+Stable
+ 
+Baa3
+S&P *
+BBB-
+ 
+BBB-
+ 
+Stable
+ 
+BBB-
+ 
+NR
+ 
+Stable
+ 
+BBB-
+__________
+*
+S&P assigns FCE a long-term senior unsecured credit rating of BBB, a one-notch higher rating than Ford and Ford Credit, with a negative outlook. The negative outlook reflects the negative trend S&P has assigned to U.K. banking industry risk.
+72
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2013 PLANNING ASSUMPTIONS AND KEY METRICS 
+The following summarizes results against planning assumptions and key metrics established at the beginning of 2013:
+ 
+2012
+ 
+2013
+ 
+Full Year
+ 
+Full Year
+ 
+Results
+ 
+Plan
+ 
+Results
+Planning Assumptions
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Industry Volume (a) -- U.S. (Mils.)
+14.8
+ 
+ 
+15.0 - 16.0
+ 
+15.9
+ 
+ -- Europe (Mils.) (b)
+14.0
+ 
+ 
+13.0 - 14.0
+ 
+13.7
+ 
+ -- China (Mils.)
+19.0
+ 
+ 
+19.5 - 21.5
+ 
+22.2
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Operational Metrics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Compared with Prior Year:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - Market Share -- U.S.
+15.2
+%
+ 
+Higher
+ 
+15.7
+%
+ -- Europe (b)
+7.9
+ 
+ 
+About Equal
+ 
+7.8
+ 
+ -- China (c)
+3.2
+ 
+ 
+Higher
+ 
+4.1
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - Quality
+Mixed
+ 
+ 
+Improve
+ 
+Mixed
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Financial Metrics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Compared with Prior Year:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - Total Company Pre-Tax Operating Profit (Bils.) (d)
+$
+8.0
+ 
+ 
+About Equal
+ 
+$
+8.6
+ 
+ - Automotive Operating Margin (e)
+5.3
+%
+ 
+About Equal / Lower
+ 
+5.4
+%
+ - Automotive Operating-Related Cash Flow (Bils.) (d)
+$
+3.4
+ 
+ 
+Higher
+ 
+$
+6.1
+ 
+__________
+(a)
+Includes medium and heavy trucks.
+(b)
+The 19 markets we tracked.
+(c)
+Includes Ford and JMC brand vehicles produced in China by unconsolidated affiliates.
+(d)
+Excludes special items; reconciliation to GAAP for full-year 2012 and 2013 provided in “Results of Operations” and “Liquidity and Capital Resources” above.
+(e)
+Automotive operating margin is defined as Automotive pre-tax results, excluding Other Automotive, divided by Automotive revenue.
+PRODUCTION VOLUMES (a)
+Our 2013 production volumes and first quarter 2014 projected production volumes are as follows (in thousands):
+ 
+ 
+2013 Actual
+ 
+2014
+ 
+ 
+Fourth Quarter
+ 
+Full Year
+ 
+First Quarter Forecast
+ 
+ 
+Units
+ 
+O/(U) 2012
+ 
+Units
+ 
+O/(U) 2012
+ 
+Units
+ 
+O/(U) 2013
+North America
+ 
+756
+ 
+21
+ 
+3,111
+ 
+289
+ 
+770
+ 
+(14)
+South America
+ 
+104
+ 
+(12)
+ 
+474
+ 
+57
+ 
+100
+ 
+(11)
+Europe
+ 
+333
+ 
+(7)
+ 
+1,443
+ 
+(3)
+ 
+380
+ 
+(6)
+Asia Pacific Africa
+ 
+379
+ 
+77
+ 
+1,326
+ 
+303
+ 
+360
+ 
+74
+ Total
+ 
+1,572
+ 
+79
+6,354
+646
+1,610
+43
+__________
+ 
+(a) Includes production of Ford and JMC brand vehicles produced by our unconsolidated affiliates.
+We expect first quarter production to be about 1.6 million units, up 43,000 units from a year ago, reflecting higher volume in Asia Pacific Africa. 
+73
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+OUTLOOK
+Business Environment
+We project global economic growth to be in the range of 2.5% to 3%, with global industry sales in the 85 million to 90 million unit range. We expect U.S. economic growth to be in the range of 2.5% to 3%, with industry sales supported by continued improvement in the housing sector and replacement demand as a result of the older age of vehicles on the road. Policy uncertainty now is reduced, with the federal budget agreement and the Federal Reserve policy announcement in December 2013. In South America, Brazil’s economy is relatively weak with below trend growth, while in Argentina and Venezuela, there are escalating risks as both economies are weak with unclear economic policy direction. In Europe, on the other hand, economic indicators are stabilizing. For 2014, we expect gross domestic product growth of 1% in the Euro Area and 2% in the United Kingdom. The European Central Bank cut its policy interest rate to 0.25% in November 2013 and has indicated that it will keep rates low for an extended period. The Bank of England also indicated that it will keep rates low until the unemployment rate has declined. In Asia Pacific, stable economic growth in the 7.5% range is expected this year in China as it carries out structural reform and transitions to a consumption-led economy. Modest improvement is expected in India with growth in the 5% range as the country moves beyond election uncertainty and the new government ushers in more pro-growth economic policies. Recently, a number of emerging markets have experienced depreciating currencies due to global capital flows and domestic issues unique to each market; this could represent an additional challenge to the global outlook. Overall, despite challenges, we expect global economic growth to continue in 2014.
+Total Company
+In 2014, we are continuing to invest to create innovative products such as the all-new F-150 to ensure we have the freshest and most attractive product line-up in the industry. At the same time, we are investing to expand our portfolio into new markets, as well as adding capacity, where appropriate, to satisfy increasing demand. As a result, we expect 2014 to be another solid year and a critical next step forward in implementing our One Ford plan to continue delivering profitable growth for all. Our 2014 profit outlook by segment is as follows: 
+ 
+2013 Full Year
+ 
+2014 Full Year
+ 
+Results
+ 
+Compared with 2013
+ 
+(Mils.)
+ 
+ 
+Automotive (a)
+ 
+ 
+North America
+$
+8,781
+ 
+Lower
+South America
+(34
+)
+ 
+About Equal
+Europe
+(1,609
+)
+ 
+Better
+Middle East & Africa
+N/A
+ 
+About Breakeven
+Asia Pacific
+415
+ 
+About Equal
+Net Interest Expense
+(801
+)
+ 
+About Equal
+Ford Credit
+$
+1,756
+ 
+About Equal
+__________
+ 
+(a) Excludes special items
+North America
+We expect North America to be strongly profitable in 2014, but at a lower level than in 2013, with an operating margin ranging from 8% to 9%. This outlook reflects the impact of launching 16 all-new or significantly refreshed products. As a result, we expect production downtime for model change-overs to result in lower wholesale volume than in 2013. For the all-new F-150, we are scheduling this year 11 weeks of production downtime, including the summer shutdown, at our Dearborn plant and two weeks, including the summer shutdown, at our Kansas City plant. 
+We expect net pricing in 2014 to be slightly unfavorable as we run out the outgoing models and we assume a continuation of a more competitive pricing environment for small and medium cars and utilities due to the weaker yen. We also expect higher manufacturing, engineering, and spending-related costs to support the launches, as well as for products and capacity actions that will be launched in later periods. Finally, we will not benefit this year from dealer stock increases as we did in 2013. 
+74
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+South America
+In South America, results are expected to be about equal to 2013, or about breakeven. This outlook reflects improved profitability in Brazil and Argentina, offset by deterioration in Venezuela, including very low levels of production and our planning assumption that a major devaluation with a $350 million profit effect will occur in the first quarter. There are risks to this outlook, however, given the volatility of the situation in Venezuela and increasing risks in Argentina, where devaluation of the peso is accelerating and the government recently issued controls on vehicle imports.
+Europe
+In Europe, we expect reduced losses, including restructuring costs of about $400 million that will be reported in 2014 operating results. The Europe transformation plan continues to progress well and the business unit remains on track to achieve profitability in 2015.
+Middle East and Africa
+Our new Middle East and Africa business unit is expected to approach breakeven results.
+Asia Pacific
+Asia Pacific pre-tax profit is expected to be about the same as 2013, reflecting continued investments to support growth in 2014 and beyond, a slower rate of revenue and volume growth than a year ago due to production constraints, a more competitive pricing environment, and finally, unfavorable results in Australia as we restructure the business and reflect the effects of a weakening Australian dollar.
+Net Interest Expense
+We expect Automotive net interest expense this year to be about the same as 2013.
+Ford Credit
+Ford Credit expects 2014 pre-tax profit to be about equal to 2013. Profit from growth in receivables should offset the continued normalization of credit losses, the continued run-off of higher-yielding assets, and the impact of Ford Credit’s strategy to increase its percentage of unsecured debt as we continue to build a stronger investment-grade company. Ford Credit also expects managed receivables at year end of about $110 billion, managed leverage to continue in the range of 8:1 to 9:1, and distributions to its parent of about $250 million.
+75
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+2014 Planning Assumptions and Key Metrics
+Based on the current economic environment, our planning assumptions and key metrics for 2014 include the following:
+ 
+2013
+ 
+2014
+ 
+Full Year
+ 
+Full Year
+ 
+Results
+ 
+Plan
+ 
+Outlook
+Planning Assumptions
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Industry Volume (a) -- U.S. (Mils.)
+15.9
+ 
+ 
+16.0 - 17.0
+ 
+On Track
+ 
+ -- Europe (Mils.) (b)
+13.8
+ 
+ 
+13.5 - 14.5
+ 
+On Track
+ 
+ -- China (Mils.)
+22.2
+ 
+ 
+22.5 - 24.5
+ 
+On Track
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Key Metrics
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Automotive (Compared with 2013):
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - Revenue (Bils.)
+$
+139.4
+ 
+ 
+About Equal
+ 
+On Track
+ 
+ - Operating Margin (c)
+5.4
+%
+ 
+Lower
+ 
+On Track
+ 
+ - Operating-Related Cash Flow (Bils.) (d)
+$
+6.1
+ 
+ 
+Substantially Lower
+ 
+On Track
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Ford Credit (Compared with 2013):
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - Pre-Tax Profit (Bils.)
+$
+1.8
+ 
+ 
+About Equal
+ 
+On Track
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Total Company:
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ - Pre-Tax Profit (Bils.) (d)
+$
+8.6
+ 
+ 
+$7 - $8 Billion
+ 
+On Track
+ 
+__________
+ 
+(a)
+Includes medium and heavy trucks.
+(b)
+The 20 markets we track (traditional 19 markets plus Romania).
+(c)
+Automotive operating margin is defined as Automotive pre-tax results, excluding Other Automotive, divided by Automotive revenue.
+(d)
+Excludes special items; reconciliation to GAAP for full-year 2013 provided in “Results of Operations” and “Liquidity and Capital Resources” above.
+For 2014, we project U.S. industry volume, including medium-heavy trucks, to range from 16 million to 17 million units. In Europe, we expect a range of 13.5 million to 14.5 million units. In China, we expect volume to range from 22.5 million to 24.5 million units.
+For our financial metrics, which are now aligned to the key drivers of total shareholder return, we expect Automotive revenue in 2014 to be about the same as 2013, Automotive operating margin to be lower, and Automotive operating-related cash flow to be positive but substantially lower than 2013, including higher capital spending consistent with our mid-decade outlook of about $7.5 billion. 
+Ford Credit’s 2014 pre-tax profit is expected to be about equal to 2013. 
+We expect our operating effective tax rate to normalize at about 35%, compared with 27% last year. 
+Our outlook for 2014 is unchanged from the outlook we previously provided, with total Company pre-tax profit, excluding special items, expected to range from $7 billion to $8 billion.
+ONE FORD PLAN
+We remain focused on delivering the key aspects of the One Ford plan, which are unchanged:
+•
+Aggressively restructure to operate profitably at the current demand and changing model mix;
+•
+Accelerate development of new products our customers want and value;
+•
+Finance our plan and improve our balance sheet; and
+•
+Work together effectively as one team, leveraging our global assets.
+76
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Risk Factors
+Statements included or incorporated by reference herein may constitute “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995. Forward-looking statements are based on expectations, forecasts, and assumptions by our management and involve a number of risks, uncertainties, and other factors that could cause actual results to differ materially from those stated, including, without limitation:
+•
+Decline in industry sales volume, particularly in the United States or Europe, due to financial crisis, recession, geopolitical events, or other factors; 
+•
+Decline in Ford’s market share or failure to achieve growth;
+•
+Lower-than-anticipated market acceptance of Ford’s new or existing products;
+•
+Market shift away from sales of larger, more profitable vehicles beyond Ford’s current planning assumption, particularly in the United States; 
+•
+An increase in or continued volatility of fuel prices, or reduced availability of fuel; 
+•
+Continued or increased price competition resulting from industry excess capacity, currency fluctuations, or other factors; 
+•
+Fluctuations in foreign currency exchange rates, commodity prices, and interest rates;
+•
+Adverse effects resulting from economic, geopolitical, or other events; 
+•
+Economic distress of suppliers that may require Ford to provide substantial financial support or take other measures to ensure supplies of components or materials and could increase costs, affect liquidity, or cause production constraints or disruptions; 
+•
+Work stoppages at Ford or supplier facilities or other limitations on production (whether as a result of labor disputes, natural or man-made disasters, tight credit markets or other financial distress, production constraints or difficulties, or other factors); 
+•
+Single-source supply of components or materials; 
+•
+Labor or other constraints on Ford’s ability to maintain competitive cost structure; 
+•
+Substantial pension and postretirement health care and life insurance liabilities impairing liquidity or financial condition; 
+•
+Worse-than-assumed economic and demographic experience for postretirement benefit plans (e.g., discount rates or investment returns); 
+•
+Restriction on use of tax attributes from tax law “ownership change;” 
+•
+The discovery of defects in vehicles resulting in delays in new model launches, recall campaigns, or increased warranty costs; 
+•
+Increased safety, emissions, fuel economy, or other regulations resulting in higher costs, cash expenditures, and/or sales restrictions; 
+•
+Unusual or significant litigation, governmental investigations, or adverse publicity arising out of alleged defects in products, perceived environmental impacts, or otherwise; 
+•
+A change in requirements under long-term supply arrangements committing Ford to purchase minimum or fixed quantities of certain parts, or to pay a minimum amount to the seller (“take-or-pay” contracts); 
+•
+Adverse effects on results from a decrease in or cessation or clawback of government incentives related to investments; 
+•
+Inherent limitations of internal controls impacting financial statements and safeguarding of assets; 
+•
+Cybersecurity risks to operational systems, security systems, or infrastructure owned by Ford, Ford Credit, or a third-party vendor or supplier; 
+•
+Failure of financial institutions to fulfill commitments under committed credit and liquidity facilities; 
+•
+Inability of Ford Credit to access debt, securitization, or derivative markets around the world at competitive rates or in sufficient amounts, due to credit rating downgrades, market volatility, market disruption, regulatory requirements, or other factors; 
+•
+Higher-than-expected credit losses, lower-than-anticipated residual values, or higher-than-expected return volumes for leased vehicles; 
+•
+Increased competition from banks or other financial institutions seeking to increase their share of financing Ford vehicles; and 
+•
+New or increased credit, consumer, or data protection or other regulations resulting in higher costs and/or additional financing restrictions. 
+We cannot be certain that any expectation, forecast, or assumption made in preparing forward-looking statements will prove accurate, or that any projection will be realized. It is to be expected that there may be differences between projected and actual results. Our forward-looking statements speak only as of the date of their initial issuance, and we do not undertake any obligation to update or revise publicly any forward-looking statement, whether as a result of new information, future events, or otherwise. For additional discussion, see “Item 1A. Risk Factors” above. 
+77
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+CRITICAL ACCOUNTING ESTIMATES
+We consider an accounting estimate to be critical if: 1) the accounting estimate requires us to make assumptions about matters that were highly uncertain at the time the accounting estimate was made, and 2) changes in the estimate that are reasonably likely to occur from period to period, or use of different estimates that we reasonably could have used in the current period, would have a material impact on our financial condition or results of operations.
+Management has discussed the development and selection of these critical accounting estimates with the Audit Committee of our Board of Directors. In addition, there are other items within our financial statements that require estimation, but are not deemed critical as defined above. Changes in estimates used in these and other items could have a material impact on our financial statements.
+Warranty and Product Recalls
+Nature of Estimates Required. 
+We accrue the estimated cost of basic warranty coverages for each vehicle at the time of sale. We establish estimates using historical information regarding the nature, frequency, and average cost of claims for each vehicle line by model year. Where little or no claims experience exists, we rely on historical averages. See 
+Note 29 of the Notes to the Financial Statements for information regarding costs for warranty actions. Separately, we also accrue at the time of sale for potential product recalls based on historical experience. Product recalls are distinguishable from warranty coverages in that the actions may extend beyond basic warranty coverage periods.
+Assumptions and Approach Used. 
+We reevaluate our estimate of warranty obligations on a regular basis. Experience has shown that initial data for any given model year may be volatile; therefore, our process relies on long-term historical averages until sufficient data are available. As actual experience becomes available, we use the data to modify the historical averages in order to ensure that the estimate is within the range of likely outcomes. We then compare the resulting accruals with present spending rates to ensure that the balances are adequate to meet expected future obligations. Based on these data, we revise our estimates as necessary. Due to the uncertainty and potential volatility of these factors, changes in our assumptions could materially affect our financial condition and results of operations.
+Pensions and Other Postretirement Employee Benefits 
+Nature of Estimates Required.
+ The estimation of our defined benefit pension and OPEB plan obligations and expenses requires that we make use of estimates of the present value of the projected future payments to all participants, taking into consideration the likelihood of potential future events such as demographic experience and health care cost increases. Plan obligations and expenses are based on existing retirement plan provisions. No assumption is made regarding any potential future changes to benefit provisions beyond those to which we are presently committed (e.g., in existing labor contracts).
+Assumptions and Approach Used.
+ The assumptions used in developing the required estimates include the following key factors:
+•
+Discount rates.
+ Our discount rate assumption is based primarily on the results of a cash flow matching analysis, which matches the future cash outflows for each major plan to a yield curve comprised of high-quality bonds specific to the country of the plan. Benefit payments are discounted at the rates on the curve and a single discount rate specific to the plan is determined.
+•
+Expected long-term rate of return on plan assets.
+ Our expected long-term rate of return assumption reflects historical returns and long-run inputs from a range of advisors for capital market returns, inflation, bond yields, and other variables, adjusted for specific aspects of our investment strategy such as asset mix. The assumption is based on consideration of all inputs, with a focus on long-term trends to avoid short-term market influences. 
+•
+Salary growth.
+ Our salary growth assumption reflects our long-term actual experience, outlook, and assumed inflation.
+•
+Inflation.
+ Our inflation assumption is based on an evaluation of external market indicators, including real gross domestic product growth and central bank inflation targets.
+•
+Expected contributions. 
+Our expected amount and timing of contributions is based on an assessment of minimum requirements, cash availability, and other considerations (e.g., funded status, avoidance of regulatory premiums and levies, and tax efficiency).
+•
+Retirement rates. 
+Retirement rates are developed to reflect actual and projected plan experience.
+•
+Mortality rates. 
+Mortality rates are developed to reflect actual and projected plan experience.
+•
+Health care cost trends
+. Our health care cost trend assumptions are developed based on historical cost data, the near-term outlook, and an assessment of likely long-term trends. 
+78
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Assumptions are set at each year end and are generally not changed unless there is a major plan event such as a significant curtailment or settlement that would trigger a plan remeasurement
+The effects of actual results differing from our assumptions and the effects of changing assumptions are recorded as unamortized net gains or losses in 
+Accumulated other comprehensive income/(loss)
+ on our balance sheet. Unamortized gains and losses are amortized over future periods and, therefore, generally affect our recognized expense in future periods.
+See Note
+ 
+14 of the Notes to the Financial Statements for more information regarding pension and OPEB costs and assumptions.
+Pension Plans
+Effect of Actual Results
+. The year-end 2013 weighted average discount rate was 4.74% for U.S. plans and 4.07% for non-U.S. plans, reflecting increases of 90 and 15 basis points, respectively, compared with year-end 2012. In 2013, the U.S. actual return on assets was 3.7%, which was lower than the expected long-term rate of return of 7.4%. These differences resulted in a net reduction in unamortized losses of about $4 billion which are expected to be recognized as a component of net expense over the expected future years of service (approximately 11 years for the major U.S. plans).
+For 2014, the expected long-term rate of return on assets for U.S. plans is 6.89%, down about 50 basis points compared with a year ago, reflecting higher fixed income allocation. 
+Worldwide pension expense excluding special items was $1.6 billion in 2013. Based on year-end assumptions, we expect 2014 pension expense to be lower compared with 2013.
+ 
+De-risking Strategy
+. As previously disclosed, we adopted a broad global de-risking strategy which increases the matching characteristics of our assets relative to our obligation as funded status improves. Changes in interest rates (which directly influence changes in discount rates), in addition to other factors, have a significant impact on the value of our pension obligation and fixed income asset portfolio. As we de-risk our plans and increase their allocation to fixed income investments over time, we expect that the funded status sensitivity to changes in interest rates will be significantly reduced, as any change should result in offsetting effects in the value of our pension obligation and the value of the fixed income asset portfolio.
+Sensitivity Analysis. 
+The December 31, 2013 pension funded status and 2014 expense are affected by year-end 2013 assumptions. Sensitivities to these assumptions may be asymmetric and are specific to the time periods noted. The effects of changes in the factors which generally have the largest impact on year-end funded status and pension expense are discussed below.
+Discount rates and interest rates have the largest impact on our net funded status. The table below estimates the impact as of December 31, 2013 on our funded status of an increase/decrease in discount rates and interest rates (in millions): 
+ 
+ 
+Basis
+ 
+Increase/(Decrease) in
+ 
+ 
+Point
+ 
+December 31, 2013 Funded Status
+Factor
+ 
+Change
+ 
+U.S. Plans
+ 
+Non-U.S. Plans
+Discount rate - obligation
+ 
++/- 100 bps.
+ 
+$4,300/(5,300)
+ 
+$4,200/(4,800)
+Interest rate - fixed income assets
+ 
++/- 100
+ 
+(3,500)/4,300
+ 
+(1,200)/1,500
+Net impact on funded status
+ 
+ 
+ 
+$800/(1,000)
+ 
+$3,000/(3,300)
+The fixed income asset sensitivity shown excludes other fixed income return components (e.g., bond coupon and active management excess returns), growth asset returns and changes in value of related insurance contracts. Other factors that impact net funded status (e.g., contributions) are not reflected.
+79
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Discount rates and the expected long-term rate of return on assets have the largest impact on pension expense. These assumptions are generally set at each year end for expense recorded throughout the following year. The estimated effect on 2014 pension expense of an increase/decrease in assumption for these factors is shown below (in millions):
+ 
+ 
+Basis
+ 
+Increase/(Decrease) in
+ 
+ 
+Point
+ 
+2014 Expense
+Factor
+ 
+Change
+ 
+U.S. Plans
+ 
+Non-U.S. Plans
+Discount rate
+ 
++/- 10 bps.
+ 
+$(30)/35
+ 
+$(35)/35
+Expected long-term rate of return on assets
+ 
++/- 10
+ 
+ (40)/40
+ 
+ (20)/20
+The sensitivities shown may not be additive. The impact of changing multiple factors simultaneously cannot be calculated by combining the individual sensitivities. The sensitivity of pension expense to an increase in discount rates assumptions may not be linear. 
+Other Postretirement Employee Benefits
+Effect of Actual Results
+. The weighted average discount rate used to determine the benefit obligation for U.S. OPEB plans at December 31, 2013 was 4.65%, compared with 3.80% at December 31, 2012, resulting in an unamortized gain of $430 million. This amount is expected to be recognized as a component of net expense over the expected future years of service (approximately 12 years).
+Sensitivity Analysis. 
+The effect on U.S. and Canadian plans of a 100 basis point increase/(decrease) in the assumed discount rate would be a (decrease)/increase in the postretirement health care benefit expense for 2014 of approximately $(30) million/$40 million, and in the year-end 2013 obligation of approximately $(620) million/$740 million.
+Income Taxes
+Nature of Estimates Required. 
+We must make estimates and apply judgment in determining the provision for income taxes for financial reporting purposes. We make these estimates and judgments primarily in the following areas: (i) the calculation of tax credits, (ii) the calculation of differences in the timing of recognition of revenue and expense for tax and financial statement purposes that will ultimately be reported in tax returns, as well as (iii) the calculation of interest and penalties related to uncertain tax positions. Changes in these estimates and judgments may result in a material increase or decrease to our tax provision, which would be recorded in the period in which the change occurs.
+Assumptions and Approach Used. 
+We are subject to the income tax laws and regulations of the many jurisdictions in which we operate. These tax laws and regulations are complex and involve uncertainties in the application to our facts and circumstances that may be open to interpretation. We recognize benefits for these uncertain tax positions based upon a process that requires judgment regarding the technical application of the laws, regulations, and various related judicial opinions. If, in our judgment, it is more likely than not that the uncertain tax position will be settled favorably to us, we estimate an amount that ultimately will be realized. This process is inherently subjective, since it requires our assessment of the probability of future outcomes. We evaluate these uncertain tax positions on a quarterly basis, including consideration of changes in facts and circumstances, such as new regulations or recent judicial opinions, as well as the status of audit activities by taxing authorities. Changes to our estimate of the amount to be realized are recorded in our provision for income taxes during the period in which the change occurred.
+We must also assess the likelihood that we will be able to recover our deferred tax assets against future sources of taxable income. GAAP requires a reduction of the carrying amount of deferred tax assets by recording a valuation allowance if, based on all available evidence, it is more likely than not (defined as a likelihood of more than 50%) that all or a portion of such assets will not be realized. 
+Changes in our judgment regarding the ability to recover our deferred tax assets are reflected in our tax provision in the periods in which the changes occur. With the continued implementation of our One Ford plan and the strength of our U.S. operations, we released valuation allowances related to certain U.S. state and local net operating losses at year-end 2013, resulting in a $418 million benefit in our provision for income taxes. 
+We presently believe that a valuation allowance of $1.6 billion is required, primarily for deferred tax assets related to our South America operations. We believe that we ultimately will recover the remaining $20.1 billion of deferred tax assets. We have assessed recoverability of these assets, and concluded that no valuation allowance is required. 
+For additional information regarding income taxes, see Note 22 of the Notes to the Financial Statements.
+80
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Allowance for Credit Losses
+The allowance for credit losses is Ford Credit
+’
+s estimate of the probable credit losses inherent in finance receivables and operating leases at the date of the balance sheet. Consistent with its normal practices and policies, Ford Credit assesses the adequacy of its allowance for credit losses quarterly and regularly evaluates the assumptions and models used in establishing the allowance. Because credit losses can vary substantially over time, estimating credit losses requires a number of assumptions about matters that are uncertain. See Note 8 of the Notes to the Financial Statements for more information regarding allowance for credit losses.
+ 
+Nature of Estimates Required. 
+Ford Credit estimates the probable credit losses inherent in finance receivables and operating leases based on several factors.
+ 
+Consumer Portfolio.
+ The retail financing and operating lease portfolio is evaluated using a combination of models and management judgment, and is based on factors such as historical trends in credit losses and recoveries (including key metrics such as delinquencies, repossessions, and bankruptcies), the composition of Ford Credit
+’
+s present portfolio (including vehicle brand, term, risk evaluation, and new/used vehicles), trends in historical and projected used vehicle values, and economic conditions. Estimates from models may not fully reflect losses inherent in the present portfolio, and an element of the allowance for credit losses is established for the imprecision inherent in loan loss models. Reasons for imprecision include changes in economic trends and conditions, portfolio composition, and other relevant factors.
+ 
+Assumptions Used. 
+Ford Credit makes projections of two key assumptions:
+ 
+•
+Frequency.
+ The number of finance receivables and operating lease contracts that Ford Credit expects will default over a period of time, measured as repossessions; and
+•
+Loss severity.
+ The expected difference between the amount of money a customer owes Ford Credit when it charges off the finance contract and the amount Ford Credit receives, net of expenses, from selling the repossessed vehicle, including any recoveries from the customer.
+ 
+Ford Credit uses these assumptions to assist it in estimating its allowance for credit losses. 
+Sensitivity Analysis. 
+Changes in the assumptions used to derive frequency and severity would affect the allowance for credit losses. The effect of the indicated increase/decrease in the assumptions for Ford Credit’s U.S. Ford and Lincoln retail financing and operating lease portfolio is as follows (in millions, except for percentages):
+ 
+ 
+ 
+ 
+Increase/(Decrease)
+Assumption
+ 
+Percentage
+Point Change
+ 
+December 31, 2013
+Allowance for
+Credit Losses
+ 
+2014
+Expense
+Repossession ratios (a)
+ 
++/- 0.1 pt.
+ 
+$27/$(27)
+ 
+$27/$(27)
+Loss severity
+ 
++/- 1.0
+ 
+3/(3)
+ 
+3/(3)
+__________
+(a)
+Reflects the number of finance receivables and operating lease contracts that Ford Credit expects will default over a period of time relative to the average number of contracts outstanding.
+Non-Consumer Portfolio. 
+Ford Credit estimates an allowance using a loss-to-receivables model for non-consumer receivables that are not specifically identified as impaired. All accounts that are specifically identified as impaired are excluded from the calculation of the non-specific or collective allowance. The non-consumer portfolio is evaluated by segmenting individual loans by the risk characteristics of the loan (such as the amount of the loan, the nature of collateral, and the financial status of the dealer). The loans are analyzed to determine if individual loans are impaired, and a specific allowance is estimated for the expected loss of the impaired loans.
+Changes in Ford Credit’s assumptions affect the 
+Provision for credit losses and insurance losses 
+on our income statement and the allowance for credit losses contained within 
+Finance receivables, net 
+and 
+Net investment in
+ 
+operating leases 
+on our balance sheet, in each case under the Financial Services sector.
+Accumulated Depreciation on Vehicles Subject to Operating Leases
+ 
+Accumulated depreciation on vehicles subject to operating leases reduces the value of the leased vehicles in Ford Credit’s operating lease portfolio from their original acquisition value to their expected residual value at the end of the lease term. 
+ 
+81
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+Ford Credit monitors residual values each month, and it reviews the adequacy of accumulated depreciation on a quarterly basis. If Ford Credit believes that the expected residual values for its vehicles have changed, it revises depreciation to ensure that net investment in operating leases (equal to the acquisition value of the vehicles less accumulated depreciation) will be adjusted to reflect Ford Credit’s revised estimate of the expected residual value at the end of the lease term. Such adjustments to depreciation expense would result in a change in the depreciation rates of the vehicles subject to operating leases and are recorded prospectively on a straight-line basis.
+ 
+Each lease customer has the option to buy the leased vehicle at the end of the lease or to return the vehicle to the dealer. For additional information on residual risk on operating leases, refer to the “Residual Risk” section above.
+Nature of Estimates Required. 
+ Each operating lease in Ford Credit’s portfolio represents a vehicle it owns that has been leased to a customer. At the time Ford Credit purchases a lease, it establishes an expected residual value for the vehicle. Ford Credit estimates the expected residual value by evaluating recent auction values, return volumes for its leased vehicles, industry-wide used vehicle prices, marketing incentive plans, and vehicle quality data.
+ 
+Assumptions Used. 
+Ford Credit’s accumulated depreciation on vehicles subject to operating leases is based on assumptions regarding:
+ 
+•
+Auction value.
+ Ford Credit’s projection of the market value of the vehicles when sold at the end of the lease; and
+•
+Return volume.
+ Ford Credit’s projection of the number of vehicles that will be returned at lease-end.
+ 
+See Note 7 of the Notes to the Financial Statements for more information regarding accumulated depreciation on vehicles subject to operating leases.
+ 
+Sensitivity Analysis. 
+For returned vehicles, Ford Credit faces a risk that the amount it obtains from the vehicle sold at auction will be less than its estimate of the expected residual value for the vehicle. The effect of the indicated increase/decrease in the assumptions for Ford Credit’s U.S. Ford and Lincoln operating lease portfolio is as follows (in millions, except for percentages):
+ 
+ 
+ 
+ 
+Increase/(Decrease)
+Assumption
+ 
+Percentage
+Change
+ 
+December 31, 2013
+Accumulated
+Depreciation on
+Vehicles Subject to
+Operating Leases
+ 
+2014
+Expense
+Future auction values
+ 
++/- 1.0 
+ 
+$(71)/$71
+ 
+$(31)/$31
+Return volumes
+ 
++/- 1.0
+ 
+6/(6)
+ 
+4/(4)
+The impact of the increased accumulated supplemental depreciation in 2013 would be charged to expense in the 
+2014–2017 periods. Adjustments to the amount of accumulated depreciation on operating leases would be reflected on our balance sheet as 
+Net investment in operating leases 
+and on the income statement in 
+Depreciation on vehicles subject to operating leases
+, in each case under the Financial Services sector.
+ACCOUNTING STANDARDS ISSUED BUT NOT YET ADOPTED
+For information on accounting standards issued but not yet adopted, see Note 3 of the Notes to the Financial Statements.
+82
+Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (Continued) 
+AGGREGATE CONTRACTUAL OBLIGATIONS
+We are party to many contractual obligations involving commitments to make payments to third parties. Most of these are debt obligations incurred by our Financial Services sector. Long-term debt may have fixed or variable interest rates. For long-term debt with variable-rate interest, we estimate the future interest payments based on projected market interest rates for various floating-rate benchmarks received from third parties. In addition, as part of our normal business practices, we enter into contracts with suppliers for purchases of certain raw materials, components, and services to facilitate adequate supply of these materials and services. These arrangements may contain fixed or minimum quantity purchase requirements. “Purchase obligations” are defined as off-balance sheet agreements to purchase goods or services that are enforceable and legally binding on the Company and that specify all significant terms. 
+The table below summarizes our contractual obligations as of December 31, 2013 (in millions):
+ 
+Payments Due by Period
+ 
+ 
+ 
+2014
+ 
+2015 - 2016
+ 
+2017 - 2018
+ 
+2019 and Thereafter
+ 
+Total
+Automotive Sector
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+On-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Long-term debt (a) (b) (excluding capital leases)
+$
+686
+ 
+$
+4,276
+ 
+$
+1,678
+ 
+$
+8,701
+ 
+$
+15,341
+Interest payments relating to long-term debt (c)
+681
+ 
+1,218
+ 
+1,030
+ 
+7,663
+ 
+10,592
+Capital leases
+11
+ 
+16
+ 
+9
+ 
+2
+ 
+38
+Pension funding (d)
+354
+ 
+860
+ 
+—
+ 
+—
+ 
+1,214
+Off-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Purchase obligations
+1,800
+ 
+1,690
+ 
+926
+ 
+958
+ 
+5,374
+Operating leases
+199
+ 
+296
+ 
+153
+ 
+134
+ 
+782
+Total Automotive sector
+3,731
+ 
+8,356
+ 
+3,796
+ 
+17,458
+ 
+33,341
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Financial Services Sector
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+On-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Long-term debt (a) (b) (excluding capital leases)
+21,811
+ 
+37,833
+ 
+16,300
+ 
+8,054
+ 
+83,998
+Interest payments relating to long-term debt (c)
+2,441
+ 
+3,120
+ 
+1,497
+ 
+1,544
+ 
+8,602
+Capital leases
+1
+ 
+—
+ 
+—
+ 
+—
+ 
+1
+Off-balance sheet
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Purchase obligations
+25
+ 
+3
+ 
+2
+ 
+—
+ 
+30
+Operating leases
+47
+ 
+81
+ 
+45
+ 
+18
+ 
+191
+Total Financial Services sector
+24,325
+ 
+41,037
+ 
+17,844
+ 
+9,616
+ 
+92,822
+ Total Company
+$
+28,056
+ 
+$
+49,393
+$
+21,640
+$
+27,074
+$
+126,163
+__________
+ 
+(a) Amount includes, prior to adjustment noted above, $695 million for the Automotive sector and $21,812 million for the Financial Services sector for the current portion of long-term debt. See Note 15 of the Notes to the Financial Statements for additional discussion.
+(b) Automotive sector excludes unamortized debt discounts/premiums of $(255) million. Financial Services sector excludes unamortized debt discounts of $(91) million and adjustments of $103 million related to designated fair value hedges of the debt.
+(c) Excludes amortization of debt discounts/premiums.
+(d) Amounts represent our estimate of contractually obligated deficit contributions to U.K. plans. See Note 14 for further information regarding our expected 2014 pension contributions and funded status.
+The amount of unrecognized tax benefits for 2013 of $1.6 billion (see Note 22 of the Notes to the Financial Statements for additional discussion) is excluded from the table above. Final settlement of a significant portion of these obligations will require bilateral tax agreements among us and various countries, the timing of which cannot reasonably be estimated.
+For additional information regarding operating lease obligations, pension and OPEB obligations, and long-term debt, see Notes 7, 14, and 15, respectively, of the Notes to the Financial Statements.
+83

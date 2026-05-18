@@ -1,0 +1,1022 @@
+I
+TEM 7.
+
+MANAGEMENT’S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS 
+
+The following discussion and analysis should be read in conjunction with our consolidated financial statements and the related notes that appear elsewhere in this Annual Report on Form 10-K. 
+
+Overview and 2015 Highlights 
+
+We design, develop, manufacture, and sell high-performance fully electric vehicles, and energy storage products. We are currently producing and selling our Model S sedan and our Model X sport utility vehicle. Since the introduction of Model S in June 2012, we have enhanced our vehicle offerings with all-wheel drive capability, autopilot options, and free over-the-air software updates. We commenced customer deliveries of our Model X in September 2015 and are currently ramping production. We have delivered over 107,000 vehicles through December 31, 2015. We intend to unveil Model 3, a lower priced sedan designed for the mass market, in the first quarter of 2016 and expect to commence production and deliveries of this vehicle in late 2017.
+
+In addition to our automotive products, we recently announced the next generation of our energy storage products, the 7 kWh and 10 kWh Powerwall for residential applications and the 100 kWh Powerpack for commercial and industrial applications. We began production and deliveries of these products, which we will sell under the Tesla Energy brand, in the third quarter of 2015. We transitioned the production of these products from the Fremont Factory to the Gigafactory during Q4 2015. 
+
+Our primary source of revenue is from the sale of our vehicles. During the year ended December 31, 2015, we recognized total revenues of $4.05 billion, an increase of $847.7 million over total revenues of $3.20 billion for the year ended December 31, 2014, primarily driven by growth of Model S deliveries worldwide. Gross margin for the year ended December 31, 2015 was 22.8%, a decrease from 27.6% for the year ended December 31, 2014.
+
+We continue to increase our sales and service footprint worldwide and expand our Supercharging and destination charging networks. With the continued global expansion of our customer support and Supercharger infrastructure, selling, general and administrative expenses were $922.2 million for the year ended December 31, 2015, compared to $603.7 million for the year ended December 30, 2014.
+
+ 
+
+ 
+
+Management Opportunities, Challenges and Risks 
+
+Vehicle Orders, Production and Deliveries 
+
+We are currently producing and selling both the Model S sedan and the Model X sport utility vehicle. We have broadened the appeal of Model S by introducing new variants that improve range, performance, and value. For those wanting a more affordable car, we introduced Model S 70 with a starting price of only $70,000 before incentives and fuel savings. Our new 90kWh battery pack option enables almost 300 miles of range at 65 mph. Finally, for our performance enthusiasts, the new Ludicrous mode option improves 0 to 60 mph acceleration to 2.8 seconds. The introduction of Model X now provides customers with a performance electric vehicle option in the sport utility segment for the first time. Similar to Model S, we expect to introduce new versions and functionality for the Model X over time. Overall, we expect that demand for our vehicles will continue to increase worldwide as more people drive and become aware of our vehicles, as we grow our customer sales and service infrastructure, and as we continue to develop our products. 
+
+We have been increasing our production activities and expect to continue to do so. In August 2014, we began a significant production capacity increase at the Tesla Factory by transitioning to our new final assembly line and upgrading our body center. These production capacity increases continued into 2015, with further investments including building a new paint shop, a new body shop for Model X, and additional stamping capacity. We expect our annual production will increase considerably each year for the next several years. In addition, scaling our deliveries means that we will have an increasing number of cars in-transit, therefore production will exceed deliveries. 
+
+During 2015, we achieved significant efficiencies in Model S production and produced 14,037 vehicles in the fourth quarter of 2015. We began production of Model X in the third quarter of 2015. We plan to deliver 80,000 to 90,000 new Model S and Model X vehicles in 2016.
+
+32
+
+In addition to expanding our vehicle production, we expect to continue to lower the cost of manufacturing our vehicles over the next several quarters. We expect that this trend will contribute to improved au
+tomotive gross margin over time, excluding the impact of foreign currency 
+movements. Significant cost improvements for Model S were achieved in 2014 and 2015 relating to
+ material cost reductions from both engineering and commercial actions, and manufacturing efficiencies, excluding the impact of newly introduced Model S variants and Model X. However, during our product introductions over the last few years, we incurred ma
+nufacturing inefficiencies which negatively impacted our gross margin. We expect that automotive gross margin should increase during 2016 due to cost reductions for Model S and improving margin on Model
+ X as our manufacturing effici
+ency improves for that v
+ehicle, supporting our plan to be
+ profitable for the fourth quarter of 2016.
+ I
+f we are not able to achieve the planned cost reductions from our various cost savings and process improvement initiatives or 
+ramp
+ Model X efficiently, our ability to reach our g
+ross margin goals would be negatively affected in the short-term. 
+
+To support our planned vehicle growth in 2016, we plan to continue expanding stores and service infrastructure worldwide, provide more timely service in areas with a high concentration of Tesla customers, and continue expanding our Supercharger and destination charger network. Since we now offer our vehicles in many countries throughout North America, Europe and Asia, our expansion will primarily occur in geographic areas in which we already have a presence. We expect our long-term sales outside of North America will be almost half of our worldwide automotive revenue.
+ 
+As compared to markets in the United States, we have relatively limited experience in international markets, and thus we may face difficulties meeting our future international expansion plans. If we experience unexpected difficulties or delays in finding and opening desirable locations for stores and service centers, we may not be able to meet our delivery plans.
+
+Trends in Cash Flow, Capital Expenditures and Operating Expenses 
+
+We expect to see a net increase in cash and cash equivalents for the full-year 2016. We plan to fund about $1.5 billion in capital expenditures without accessing any outside capital other than our existing sources that support our leasing and finished goods inventory. We plan to invest in equipment to support cell production at the Gigafactory, begin installation of Model 3 vehicle production machinery, open about 80 retail locations and service centers, and energize about 300 new Supercharger locations.
+
+Our operating expenses are expected to grow by about 20% in 2016 as compared to 2015, driven primarily by the expansion of our retail and service centers as well as increases in general and administrative costs to support the growth of the business. We expect sales, general and administrative expenses to decline over time as a percentage of revenue as we focus on increasing operational efficiency while continuing to expand our customer and corporate infrastructure. Over time, we also expect total operating expenses to decrease as a percentage of revenue. 
+
+As of December 31, 2015 and December 31, 2014, the net book value of our Supercharger network was $339.2 million and $107.8 million and as of December 31, 2015 included 584 locations globally. We plan to continue investing in our Supercharger network for the foreseeable future, including in North America, Europe and Asia and expect such spending to be a minimal portion of total capital spending during 2016. During 2016, this investment will grow our Supercharger network by about 50%. We allocate Supercharger related expenses to cost of automotive revenues and selling, general, and administrative expenses. These costs were immaterial for all periods presented.
+
+Customer Financing Options 
+
+We offer loans and leases in North America, Europe and Asia primarily through various financial institutions. We offer a resale value guarantee in connection with certain loans offered by financial institutions and as of December 31, 2015 had approximately 18,400 vehicles under this program. We expanded this program to selected European and Asian markets during the first half of 2015. Resale value guarantees available for exercise within the next 12 months total $136.8 million in value and relate to 3,017 vehicles.
+
+Vehicle deliveries with the resale value guarantee do not impact our near-term cash flows and liquidity, since we receive the full amount of cash for the vehicle sales price at delivery. However, this program requires the deferral of revenues and costs into future periods as they are considered leases for accounting purposes. 
+
+While we do not assume any credit risk related to the customer, if a customer exercises the option to return the vehicle to us, we are exposed to liquidity risk that the resale value of vehicles under these programs may be lower than our guarantee, or the volume of vehicles returned to us may be higher than our estimates, or we may be unable to resell the used cars in a timely manner, all of which could adversely impact our cash flows. Alternatively, in cases where customers retain their vehicles past the expiration of the guarantee period, the remaining deferred revenues and costs will be recognized at no gross profit. 
+
+Based on current market demand for our cars, we estimate the resale prices for our vehicles will continue to be above our resale value guarantee amounts. Should market values of our vehicles or customer demand decrease, these estimates may be impacted materially. 
+
+33
+
+We currently offer leases in the U.
+S. directly from 
+our captive financing entity, as well as through a 
+leasing
+ 
+partner. Leasing through Tesl
+a Finance is now available in 39
+ states
+ and
+ the District of Columbia. 
+We also offer financing arrangements through e
+ntities in 
+Canada, 
+Germany and UK. 
+As of 
+December 
+3
+1
+, 2015, we ha
+d 
+leased 
+approximately 
+3,
+660
+ vehicles throu
+gh our captive financing entities in the U.S. and Germany
+ and approximately 
+6,73
+0
+ vehicles through our 
+leasing
+ 
+partner. Le
+asing through both our 
+captive financing entities
+ and our 
+leasing
+ 
+partner exposes us to residual value risk and will adversely impact our near-term operating results by requiring the deferral of revenues and costs into future periods under lease accounting. In addition, for leas
+es off
+ered directly from our captive financing entities
+ (but not for those offered through our bank partner), we will not receive the full amount of the cash for the vehicle price at delivery and will assume customer credit risk. We plan to continue expand
+ing our leasing offerings. 
+
+The Gigafactory 
+
+We are developing the Gigafactory as a facility where we work together with our suppliers to integrate production of battery material, cells, modules and battery packs in one location. We broke ground on the Gigafactory in June 2014 and began assembling our Tesla Energy products in the first portion of the facility in the fourth quarter of 2015. We currently expect to produce cells at this site beginning in 2016 for use initially in our Tesla Energy products and later for our vehicles. Over the next few years, we will continue to invest in the expansion of additional Tesla Energy production capacity. 
+
+We continue to invest in construction of the building and utilities at the Gigafactory and in production equipment for battery, module and pack production. We will be responsible for the overall management of the Gigafactory and will engage with partners who have significant experience in battery cell and material production. Panasonic has agreed to partner with us on the Gigafactory with investments in production equipment that it will use to manufacture and supply us with battery cells. Under our arrangement with Panasonic, we plan to purchase the full output from their production equipment at negotiated prices. As these terms convey a right to use the production related assets as defined within ASC 840 – 
+Leases
+, we will consider these leased assets beginning with the start of cell production in 2016.
+
+Given the size and complexity of this undertaking, the cost of building and operating the Gigafactory could exceed our current expectations, we may have difficulty signing up additional partners, and the Gigafactory may take longer to bring online than we anticipate.
+
+ 
+
+ 
+
+Critical Accounting Policies and Estimates 
+
+Our consolidated financial statements are prepared in accordance with accounting principles generally accepted in the United States. The preparation of these consolidated financial statements requires us to make estimates and assumptions that affect the reported amounts of assets, liabilities, revenues, costs and expenses and related disclosures. We base our estimates on historical experience, as appropriate, and on various other assumptions that we believe to be reasonable under the circumstances. Changes in the accounting estimates are reasonably likely to occur from period to period. Accordingly, actual results could differ significantly from the estimates made by our management. We evaluate our estimates and assumptions on an ongoing basis. To the extent that there are material differences between these estimates and actual results, our future financial statement presentation, financial condition, results of operations and cash flows will be affected. We believe that the following critical accounting policies involve a greater degree of judgment and complexity than our other accounting policies. Accordingly, these are the policies we believe are the most critical to understanding and evaluating our consolidated financial condition and results of operations. 
+
+Revenue Recognition 
+
+We recognize revenue for products and services when: (i) a persuasive evidence of an arrangement exists; (ii) delivery has occurred and there are no uncertainties regarding customer acceptance; (iii) pricing or fees are fixed or determinable; and (iv) collection is reasonably assured. 
+
+Vehicle sales include standard features, customer selected options and accessories, and specific other elements that meet the definition of a deliverable under multiple-element accounting guidance including free internet connectivity, access to our Supercharger network, and future over the air software updates. These deliverables are valued on a stand-alone basis and we recognize their revenue over our performance period, which is generally the eight-year life of the vehicle, except for internet connectivity which is over the free four year period. If we sell a deliverable separately, we use that pricing to determine its fair value; otherwise, we use our best estimated selling price by considering costs used to develop and deliver the service, third party pricing of similar options, and other information which may be available.
+
+34
+
+Vehicle sales 
+to customers with a residual value guarantee
+
+We offer resale value guarantees or similar buy-back terms to all customers who purchase vehicles and who finance their vehicle through one of our specified banking partners. Under this program, customers have the option of selling their vehicle back to us during the guarantee period for a pre-determined resale value. Guarantee periods generally range from 36 to 39 months. Although we receive full payment for the vehicle sales price at the time of delivery, we are required to account for these as operating leases. The amount of sale proceeds equal to the residual value guarantee is deferred until the guarantee expires or is exercised. The remaining sale proceeds are deferred and recognized on a straight line basis over the stated guarantee period. The guarantee period expires at the earlier of the end of the guarantee period or the pay-off of the initial loan. We capitalize the cost of these vehicles to leased vehicles on our Consolidated Balance Sheets and depreciate their value, less salvage value, to cost of automotive revenue over the same period.
+
+In cases when customer retains ownership of the vehicle at the end of the guarantee period, the resale value guarantee liability and any remaining deferred revenue balances related to the vehicle are settled to automotive revenue and the net book value of the leased vehicle is expensed to costs of automotive revenue. In cases when customers return the vehicle back to us during the guarantee period, we purchase the vehicle from the customer at an amount equal to the resale value guarantee and settle any remaining deferred balances to automotive revenue and we reclassify the net book value of the vehicle on our balance sheet to pre-owned vehicle inventory. As of December 31, 2015, $136.8 million of guarantees are exercisable by customers within the next twelve months.
+
+Vehicle sales to leasing partners with a residual value guarantee
+
+In the fourth quarter of 2014, we also began offering residual value guarantees in connection with automobile sales to certain bank leasing partners. As we have guaranteed the value of these vehicles and as the vehicles are leased to end-customers, we account for these transactions as interest bearing collateralized borrowings as required under 
+ASC 840 - Leases
+. Under this program, cash is received for the full price of the vehicle and is recorded within resale value guarantee for the long-term portion and deferred revenue for the current portion. We accrete the deferred revenue amount to automotive revenue on a straight line basis over the guarantee period and accrue interest expense based on our borrowing rate. We capitalize vehicles under this program to leased vehicles on our Consolidated Balance Sheets and record depreciation from these vehicles to cost of automotive revenues during the period the vehicle is under a lease arrangement. Cash received for these vehicles, net of revenue recognized during the period, is classified as collateralized lease borrowings within cash flows from financing activities in our Consolidated Statements of Cash Flows.
+
+At the end of the lease term, we settle our liability in cash by either purchasing the vehicle from the leasing partner for the residual value guarantee amount, or paying a shortfall to the guarantee amount the leasing partner may realize on the sale of the vehicle. Any remaining balances within deferred revenue and resale value guarantee will be settled to automotive revenue. In cases where the bank retains ownership of the vehicle after the end of our guarantee period, we expense the net value of the leased vehicle to costs of automotive revenue. The maximum cash we could be required to pay under this program, assuming we repurchase of all vehicles under this program is $348.2 million at December 31, 2015.
+
+As of December 31, 2015 and December 31, 2014, we had $527.5 million and $16.7 million of such borrowings recorded in the resale value guarantee liability and $120.5 million and $3.9 million recorded in deferred revenue liability.
+
+At least annually, we assess the estimated market values of vehicles under our resale value guarantee program to determine if we have sustained a loss on any of these contracts. As we accumulate more data related to the resale values of our vehicles or as market conditions change, there may be significant changes to their estimated values.
+
+Direct Vehicle Leasing Program
+
+We offer a vehicle leasing program in certain locations in the United States, Canada and Germany. Qualifying customers are permitted to lease a vehicle directly from Tesla for 36 or 48 months. At the end of the lease term, customers have the option of either returning the vehicle to us or purchasing if for a pre-determined residual value. We account for these leasing transactions as operating leases and recognize leasing revenues over the contractual term and record the depreciation of these vehicles to cost of automotive revenues. As of December 31, 2015 and December 31, 2014, we had deferred $25.8 million and $9.4 million of lease-related upfront payments which will be recognized on a straight-line basis over the contractual term of the individual leases. Lease revenues are recorded in automotive revenue and for the year ended December 31, 2015 and December 31, 2014, we recognized $41.2 million and $4.4 million
+
+Maintenance and Service Plans 
+
+We offer a prepaid maintenance program for our vehicles, which includes plans covering maintenance for up to eight years or up to 100,000 miles, provided these services are purchased within a specified period of time. The maintenance plans cover annual inspections and the replacement of wear and tear parts, excluding tires and the battery. Payments collected in advance of the performance of service are initially recorded in deferred revenues on the consolidated balance sheets and recognized in automotive sales as we fulfill our performance obligations. 
+
+35
+
+We also offer an extended service plan, which covers the repair or replacement of vehicle parts for an additional four years or up to an additional 50,000 miles, after the end of our initial New Vehicl
+e Limited Warranty, provided they are purchased within a specified period of time. Payments collected in advance of the performance of service are initially recorded in deferred revenues on the consolidated balance sheets and recognized in automotive sales
+ ratably over the service coverage periods. 
+
+Inventory Valuation 
+
+Inventories are stated at the lower of cost or market. Cost is computed using standard cost, which approximates actual cost on a first-in, first-out basis. We record inventory write-downs for excess or obsolete inventories based upon assumptions about on current and future demand forecasts. If our inventory on hand is in excess of our future demand forecast, the excess amounts are written off. 
+
+We also review inventory to determine whether its carrying value exceeds the net amount realizable upon the ultimate sale of the inventory. This requires us to determine the estimated selling price of our vehicles less the estimated cost to convert inventory on hand into a finished product. Once inventory is written-down, a new, lower-cost basis for that inventory is established and subsequent changes in facts and circumstances do not result in the restoration or increase in that newly established cost basis. 
+
+Should our estimates of future selling prices or production costs change, additional and potentially material increases to this reserve may be required. A small change in our estimates may result in a material charge to our reported financial results. 
+
+Warranties 
+
+We provide a manufacturer’s warranty on all vehicles, production powertrain components and systems, and Tesla Energy products we sell. At the time of delivery, we accrue for a manufacturer’s warranty which includes our best estimate of the projected costs to repair or to replace items under warranty. These estimates are based on actual claims incurred to-date and an estimate of the nature, frequency and costs of future claims. 
+
+These estimates are inherently uncertain and changes to our historical or projected warranty experience may cause material changes to our warranty reserve in the future. The portion of the warranty provision expected to be incurred within 12 months is classified as a current liability. 
+
+Our warranty reserves do not include projected warranty costs associated with our vehicles accounted for as operating leases or collateralized debt arrangements. Costs to repair these vehicles are expensed as incurred. Warranty expense is recorded as a component of cost of automotive revenue.
+
+Stock-Based Compensation 
+
+We use the fair value method of accounting for our stock options and restricted stock units (RSUs) granted to employees and our Employee Stock Purchase Plan (ESPP) to measure the cost of employee services received in exchange for the stock-based awards. The fair value of stock options and ESPP are estimated on the grant date and offering date using the Black-Scholes option-pricing model. The fair value of RSUs is measured on the grant date based on the closing fair market value of our common stock. The resulting cost is recognized over the period during which an employee is required to provide service in exchange for the awards, usually the vesting period which is generally four years for stock options and RSUs and six months for the ESPP. Stock-based compensation expense is recognized on a straight-line basis, net of estimated forfeitures. 
+
+The Black-Scholes option-pricing model requires inputs such as the risk-free interest rate, expected term and expected volatility. Further, the forfeiture rate also affects the amount of aggregate compensation. These inputs are subjective and generally require significant judgment. 
+
+We estimate our forfeiture rate based on an analysis of our actual forfeiture experience and will continue to evaluate the appropriateness of the forfeiture rate based on actual forfeiture experience, analysis of employee turnover behavior and other factors. Quarterly changes in the estimated forfeiture rate can have a significant effect on reported stock-based compensation expense, as the cumulative effect of adjusting the rate for all expense amortization is recognized in the period the forfeiture estimate is changed. If a revised forfeiture rate is higher than the previously estimated forfeiture rate, an adjustment is made that will result in a decrease to the stock-based compensation expense recognized in the consolidated financial statements. If a revised forfeiture rate is lower than the previously estimated forfeiture rate, an adjustment is made that will result in an increase to the stock-based compensation expense recognized in the consolidated financial statements. 
+
+As we accumulate additional employee stock-based awards data over time and as we incorporate market data related to our common stock, we may calculate significantly different volatilities, expected lives and forfeiture rates, which could materially impact the valuation of our stock-based awards and the stock-based compensation expense that we will recognize in future periods. Stock-based compensation expense is recorded in our cost of revenues, research and development expenses, and selling, general and administrative expenses. 
+
+36
+
+In August 2012, our Board of Directors granted 5,27
+4,901 stock options to our CEO (2012 CEO Grant). The 2012 CEO Grant consists of ten vesting tranches with a vesting schedule based entirely on the attainment of both performance conditions and market conditions, assuming continued employment and service t
+o us through each vesting date. 
+
+Each of the vesting tranches requires a combination of one of the ten pre-determined performance milestones outlined below and an incremental increase in our market capitalization of $4.0 billion, as compared to the initial market capitalization of $3.2 billion measured at the time of the 2012 CEO Grant.
+
+ 
+
+·
+
+Successful completion of the Model X Alpha Prototype;
+
+ 
+
+·
+
+Successful completion of the Model X Beta Prototype;
+
+ 
+
+·
+
+Completion of the first Model X Production Vehicle;
+
+ 
+
+·
+
+Successful completion of the Model 3 Alpha Prototype;
+
+ 
+
+·
+
+Successful completion of the Model 3 Beta Prototype;
+
+ 
+
+·
+
+Completion of the first Model 3 Production Vehicle;
+
+ 
+
+·
+
+Gross margin of 30% or more for four consecutive quarters;
+
+ 
+
+·
+
+Aggregate vehicle production of 100,000 vehicles;
+
+ 
+
+·
+
+Aggregate vehicle production of 200,000 vehicles; and
+
+ 
+
+·
+
+Aggregate vehicle production of 300,000 vehicles.
+
+The term of the 2012 CEO Grant is ten years, so any tranches that remain unvested at the expiration of the 2012 CEO Grant will be forfeited. In addition, unvested options will be forfeited if our CEO is no longer in that role, whether for cause or otherwise.
+ 
+
+We measured the fair value of the 2012 CEO Grant using a Monte Carlo simulation approach with the following assumptions: risk-free interest rate of 1.65%, expected term of ten years, expected volatility of 55% and dividend yield of 0%.
+
+Stock-based compensation expense associated with the 2012 CEO Grant is recognized for each pair of performance and market conditions over the longer of the expected achievement period of the performance and market conditions, beginning at the point in time that the relevant performance condition is considered probable of being met.
+
+As of December 31, 2015, the market conditions for seven vesting tranches and the following performance milestones were achieved and approved by our Board of Directors, and therefore four of ten tranches of the 2012 CEO Grant were vested as of such date: 
+
+ 
+
+·
+
+Successful completion of the Model X Alpha Prototype
+
+ 
+
+·
+
+Successful completion of the Model X Beta Prototype; and
+
+ 
+
+·
+
+Completion of the first Model X Production Vehicle
+
+ 
+
+·
+
+Aggregate vehicle production of 100,000 vehicles
+
+As of December 31, 2015 the following two performance milestones were considered probable of achievement:
+
+ 
+
+·
+
+Successful completion of the Model 3 Alpha Prototype; and
+
+ 
+
+·
+
+Successful completion of the Model 3 Beta Prototype
+
+As the above three performance milestones were considered probable of achievement, we recorded stock-based compensation expense of $10.6 million, $25.0 million and $14.5 million for the years ended December 31, 2015, 2014 and 2013. 
+
+Additionally, no cash compensation has ever been received by our CEO for his services to the Company.
+
+Income Taxes 
+
+We are subject to federal and state taxes in the United States in many foreign jurisdictions. Significant judgment is required in determining our provision for income taxes, our deferred tax assets and liabilities and any valuation allowance recorded against our net deferred tax assets. We make these estimates and judgments about our future taxable income that are based on assumptions that are consistent with our future plans. Tax laws, regulations, and administrative practices may be subject to change due to economic or political conditions including fundamental changes to the tax laws applicable to corporate multinationals. The U.S., many countries in the European Union, and a number of other countries are actively considering changes in this regard. As of December 31, 2015, we had recorded a full valuation allowance on our net U.S. deferred tax assets because we expect that it is more likely than not that our U.S. deferred tax assets will not be realized in the foreseeable future. Should the actual amounts differ from our estimates, the amount of our valuation allowance could be materially impacted. 
+
+37
+
+Furthermore, significant judgment is required in evaluating our tax positions. In the ordinary course of business, there are many transactions and calculations for which the ultimate tax settlement is uncertain. As a result, we recognize th
+e effect of this uncertainty on our tax attributes based on our estimates of the eventual outcome. These effects are recognized when, despite our belief that our tax return positions are supportable, we believe that it is more likely than not that those po
+sitions may not be fully sustained upon review by tax authorities. We are required to file income tax returns in the United States and various foreign jurisdictions, which requires us to interpret the applicable tax laws and regulations in effect in such j
+urisdictions. Such returns are subject to audit by the various federal, state and foreign taxing authorities, who may disagree with respect to our tax positions. We believe that our consideration is adequate for all open audit years based on our assessment
+ of many factors, including past experience and interpretations of tax law. We review and update our estimates in light of changing facts and circumstances, such as the closing of a tax audit, the lapse of a statute of limitations or a change in estimate. 
+To the extent that the final tax outcome of these matters differs from our expectations, such differences may impact income tax expense in the period in which such determination is made. The eventual impact on our income tax expense depends in part if we s
+till have a valuation allowance recorded against our deferred tax assets in the period that such determination is made. 
+
+ 
+
+ 
+
+Results of Operations 
+
+Revenues 
+
+Automotive revenue includes revenues related to deliveries of new Model S and Model X vehicles, including internet connectivity, Supercharging access, and over the air software updates, as well as sales of regulatory credits to other automotive manufacturers, amortization of revenue for cars sold with resale value guarantees, and vehicle leasing revenue. 
+
+Services and other revenue consists of repair and maintenance services, service plans and merchandise, sales of pre-owned Tesla vehicles, sales of electric vehicle powertrain components and systems to other manufacturers, Tesla Energy products, and net sales of non-Tesla vehicle trade-ins. 
+
+Automotive revenue during the years ended December 31, 2015, 2014, and 2013 were $3.74 billion, $3.00 billion, and $1.92 billion. The increase was primarily driven by the ramp in vehicle deliveries. For the years ended December 31, 2015, 2014, and 2013 automotive revenue includes $309.4 million, $132.6 million and $33.5 million from the accretion of the deferred revenues from our resale value guarantee and other similar programs, as well as Tesla leasing. 
+ 
+
+Service and other revenue during the years ended December 31, 2015, 2014, and 2013 were $305.0 million, $191.3 million, and $91.6 million, related primarily to increases in pre-owned vehicle sales and maintenance service revenue in all years, and increased powertrain sales in 2014 as compared to 2013.
+
+Cost of Revenues and Gross Profit 
+
+Cost of automotive revenues includes direct parts, material and labor costs, manufacturing overhead, including amortized tooling costs, shipping and logistic costs, vehicle internet connectivity costs, allocations of electricity and infrastructure costs related to our Supercharger network, and reserves for estimated warranty expenses. Cost of revenues also includes adjustments to warranty expense and charges to write down the carrying value of our inventory when it exceeds its estimated net realizable value and to provide for on-hand inventory that is either obsolete or is in excess of forecasted demand.
+
+Cost of automotive revenues for the year ended December 31, 2015, 2014, and 2013 were $2.82 billion, $2.15 billion, and $1.48 billion. The increase in cost of automotive revenues was driven primarily by increased Model S deliveries. For the years ended December 31, 2015, 2014, and 2013, we recognized $172.4 million, $84.5, and $21.1 million in cost of automotive revenues related to cars accounted for as operating leases. 
+
+Cost of services and other revenue includes direct parts, material and labor costs for repair and maintenance services, allocations of service center overhead costs, pre-owned Tesla vehicle sales, sales of our powertrain components, and costs related to the production and sale of Tesla Energy products. For the years ended December 31, 2015, 2014, and 2013 costs of services and other revenue were $299.2 million, $170.9 million, and $73.9 million. The increase in cost of services and other revenues was driven primarily by greater pre-owned vehicle sales and increased maintenance and repair services in all years, and increased powertrain sales to Daimler in 2014 as compared to 2013. 
+
+38
+
+Gross profit for the years ended December 31, 2015, 2014, and 2013 were $923.5 million, $881.7 million and $456.3 million Gross ma
+rgin for the years ended December 31, 2015, 2014, and 2013 were 22.8%, 27.6%, and 22.7%. The lower margin 
+in 2015 as compared to 2014 
+was primarily due to product and regional mix shift, as a greater percentage of sales were derived from vehicle models wit
+h lower average selling prices, and increased manufacturing costs related to the ramp in production of the small drive unit for dual motor Model S vehicles
+ and start of Model X production
+, obsolete inventory and lower ZEV credits revenue. This margin decre
+ase was partially offset by an increasing amount of revenues from vehicles accounted for as leases including direct lease vehicles and those under our resale value guarantee programs which have a significantly higher gross margin and from material cost sav
+ings. Services and other gross margin 
+were
+ also down year over year, primarily driven by a planned price reduction for powertrain sales to Daimler. The increase in gross profit from 2013 to 2014 was primarily due to manufacturing and supply chain efficien
+cies as well as component cost reductions and higher regulatory credit sales, partially offset by manufacturing inefficiencies associated with transitioning to our new final assembly line and launch of All-Wheel Drive Dual Motor Model S.
+ 
+
+Research and Development Expenses 
+
+Research and development (R&D) expenses consist primarily of personnel costs for our teams in engineering and research, supply chain, quality, manufacturing engineering and manufacturing test organizations, prototyping expense, contract and professional services and amortized equipment expense. 
+
+R&D expenses for the year ended December 31, 2015 were $717.9 million, an increase from $464.7 million for the year ended December 31, 2014. The increase in R&D expenses consisted primarily of a $93.9 million increase in expensed materials primarily to support our Model X development and Model S improvements, a $75.9 million increase in employee compensation expenses, a $30.6 million increase in facilities and depreciation costs, a $20.1 million increase in costs related to Model X, Autopilot and dual motor powertrain engineering, design and testing activities and a $22.8 million increase in stock-based compensation expense related to increased headcount and increasing values of awards granted.
+
+R&D expenses for the year ended December 31, 2014 were $464.7 million, an increase from $232.0 million for the year ended December 31, 2013. The increase in R&D expenses consisted primarily of an $85.3 million increase in employee compensation expenses, a $60.7 million increase in expensed materials primarily to support our Model X, dual motor powertrain and right-hand drive Model S development, a $50.9 million increase in costs related to Model X, dual motor powertrain and right-hand drive Model S engineering, design and testing activities, a $28.1 million increase in stock-based compensation expense related to increased headcount and increasing values of awards granted, a $4.1 million increase in office, information technology and facilities-related costs and a $3.3 million increase in shipping charges for Model X, dual motor powertrain and right-hand drive Model S development.
+
+Selling, General and Administrative Expenses 
+
+Selling, general and administrative (SG&A) expenses consist primarily of personnel and facilities costs related to our Tesla retail and service stores, marketing, sales, executive, finance, human resources, information technology and legal organizations, settlements and fees for professional and contract services supporting these functions. 
+
+SG&A expenses for the year ended December 31, 2015 were $922.2 million, an increase from $603.7 million for the year ended December 31, 2014. SG&A expenses increased primarily from higher headcount and facility costs, including stock based compensation, to support an expanded retail, service and Supercharger footprint as well as the general growth of the business. The increase in our SG&A expenses consisted primarily of a $138.4 million increase in employee compensation expenses related to higher sales, service and marketing headcount to support sales activities worldwide and higher general and administrative headcount to support the expansion of the business, $126.1 million increase in office, information technology and facilities-related costs to support the growth of our business as well as sales and marketing activities to handle our expanding market presence, a $41.8 million increase in professional and outside services costs, and a $12.2 million increase in stock based compensation.
+
+SG&A expenses for the year ended December 31, 2014 were $603.7 million, an increase from $285.6 million for the year ended December 31, 2013. SG&A expenses increased primarily from higher headcount and facility costs to support an expanded retail, service and Supercharger footprint as well as the general growth of the business. The $318.1 million increase in our SG&A expenses consisted primarily of a $141.1 million increase in employee compensation expenses related to higher sales, service and marketing headcount to support sales activities worldwide and higher general and administrative headcount to support the expansion of the business, a $135.9 million increase in office, information technology and facilities-related costs to support the growth of our business as well as sales and marketing activities to handle our expanding market presence, a $35.8 million increase in stock-based compensation expense related to additional headcount and increasing value of awards granted and a $27.2 million increase in professional and outside services costs.
+
+Interest Expense 
+
+Interest expense for the years ended December 31, 2015, 2014, and 2013 was $118.9 million, $100.9 million, and $32.9 million. The increase in interest expense is primarily due to the issuance of $920.0 million aggregate principal amount of 2019 Notes and $1.38 billion aggregate principal amount of 2021 Notes during the first half of 2014. 
+
+39
+
+Other Income (Expense), Net 
+
+Other income (expense), net, consists primarily of foreign exchange gains and losses related to our foreign currency-denominated monetary assets and liabilities and the change in the fair value of our DOE common stock warrant liability. Our foreign exchange gains and losses will vary depending upon movements in the underlying foreign currency exchange rates. Prior to the expiration of the DOE warrant in May 2013, the DOE warrant had been carried at its estimated fair value with changes in its fair value reflected in other income (expense), net. 
+
+Other income (expense), net, for the years ended December 31, 2015, 2014, and 2013 was ($41.7) million, $1.8 million and $22.6 million. Fluctuations in other income (expense) from 2014 to 2015 are primarily the result of gains (losses) from foreign currency exchange of ($45.6) million and $2.0 million for the years ended December 31, 2015 and 2014. Foreign currency losses during 2015 related primarily
+ 
+to changes in the exchange rates of euro, Norwegian krone, Canadian dollars, and Chinese yuan. Other income, net of $22.6 million in 2013 was primarily due to the reduction in fair value of our DOE common stock warrant liability of $10.7 million during the year.
+ 
+ Other income, net, also includes the favorable foreign currency exchange impact from our foreign currency-denominated liabilities during the year ended December 31, 2013, especially related to the Japanese yen. 
+
+Provision for Income Taxes 
+
+Our provision for income taxes for the years ended December 31, 2015, 2014, and 2013 was $13.0 million, $9.4 million, and $2.6 million. The increases in the provision for income taxes were due primarily to the increase in taxable income in our international jurisdictions. 
+
+ 
+
+ 
+
+Liquidity and Capital Resources 
+
+As of December 31, 2015, we had $1.20 billion in principal sources of liquidity available from our cash and cash equivalents including $297.8 million of money market funds. Amounts held in foreign currencies had a US dollar equivalent of $535.6 million as of December 31, 2015, and consisted primarily of euro, Danish krone, Norwegian krone, Swedish krone, Canadian dollars, euro, and Japanese yen.
+
+Sources of cash are predominately from our deliveries of vehicles, as well as customer deposits, sales of regulatory credits, proceeds from financing activities, Tesla Energy products, and repair and maintenance services. We expect that our current sources of liquidity, including cash and cash equivalents, together with our current projections of cash flow from operating activities, will provide us with adequate liquidity over the next 12 months based on our current plans. These cash flows enable us to fund our ongoing operations, research and development projects for our planned Model 3, and certain other future products; purchase tooling and manufacturing equipment required to continue to ramp up production of Model X and Model S; construct our Gigafactory; and establish and expand our retail stores, service centers and Supercharger network. We currently anticipate making aggregate capital expenditures of about $1.5 billion in 2016.
+
+In 2015, we entered into a senior secured asset-based revolving credit agreement with a syndicate of banks under which we currently have total commitments of up to $1 billion. The Credit Agreement provides for a senior secured asset-based revolving credit facility, which we may draw upon as needed, subject to certain conditions. Borrowed funds bear interest, at the Company’s option, at an annual rate of (a) 1% plus LIBOR or (b) the highest of (i) the federal funds rate plus 0.50%, (ii) the lenders “prime rate” or (iii) 1% plus LIBOR. In February 2016, we amended the Credit Agreement and increased the availability and the commitments under the Credit Agreement from $750.0 million to $1.0 billion. As of December 31, 2015, borrowings under the Credit Facility of $135.0 million were used to repay all borrowings under and terminate a secured asset based line of credit we used to support our direct leasing program.
+
+When market conditions are favorable, we may evaluate alternatives to pursue liquidity options to fund capital intensive initiatives. Should prevailing economic, financial, business or other factors adversely affect our ability to meet our operating cash requirements, we could be required to obtain funding though traditional or alternative sources of financing. We cannot be certain that additional funds would be available to us on favorable terms when required, or at all.
+
+Summary of Cash Flows
+
+ 
+
+ 
+
+ 
+
+Year Ended December 31,
+
+ 
+
+ 
+
+ 
+
+2015
+
+ 
+
+ 
+
+2014
+
+ 
+
+ 
+
+2013
+
+ 
+
+Net cash provided by (used in) operating activities
+
+ 
+
+$
+
+(524,499
+
+)
+
+ 
+
+$
+
+(57,337
+
+)
+
+ 
+
+$
+
+264,804
+
+ 
+
+Net cash used in investing activities
+
+ 
+
+ 
+
+(1,673,551
+
+)
+
+ 
+
+ 
+
+(990,444
+
+)
+
+ 
+
+ 
+
+(249,417
+
+)
+
+Net cash provided by financing activities
+
+ 
+
+ 
+
+1,523,523
+
+ 
+
+ 
+
+ 
+
+2,143,130
+
+ 
+
+ 
+
+ 
+
+635,422
+
+ 
+
+ 
+
+40
+
+Cash Flows from Operating Activities 
+
+Our cash flows from operating activities are significantly affected by our cash investments to support the growth of our business in areas such as manufacturing, research and development and selling, general and administrative. Our operating cash flows are also affected by our working capital needs to support growth and fluctuations in inventory, personnel related expenditures, accounts payable and other current assets and liabilities. 
+
+Our operating cash inflows include cash from sales of our vehicles, customer deposits for Model S and Model X, sales of regulatory credits, cash from the provision of development services, and sales of powertrain components and systems. These cash inflows are offset by payments we make to our suppliers for production materials and parts used in our manufacturing process, employee compensation, operating leases and interest expense on our financings. 
+
+Cash provided by (used in) operating activities was ($524.5) million, ($57.3) million and $264.8 in 2015, 2014 and 2013. The decrease in operating cash flows in 2015 as compared to 2014 was due to an increase in overall inventory to support growth, and increase in operating lease vehicles, partially offset by proceeds from sales, and higher operating expenses in R&D and SG&A. 
+
+The decrease in operating cash flows in 2014 as compared to 2013 was due to an increase in finished goods inventory primarily due to cars whose delivery slipped from Q4 of 2014 to the following year, an increase in raw material inventory balances at year end necessary to meet our planned production requirements for Model S in Q1 of the following year, higher operating expenses in R&D and SG&A, and use of cash for vehicles directly leased by us, partially offset by increased cash receipts from customer payments on vehicle sales, including an increase in customer deposits.
+
+Customer Deposits 
+
+We collect deposits from customers at the time they place an order for a vehicle and, in some locations, at certain additional milestones up to the point of delivery. Customer deposit amounts and timing vary depending on the vehicle model and country of delivery. Customer deposits are fully refundable up to the point the vehicle is placed into the production cycle. Amounts are included in current liabilities until refunded or until they are applied to a customer’s purchase balance at time of delivery. As of December 31, 2015, we held $283.4 million in customer deposits. 
+
+Cash Flows from Investing Activities 
+
+Cash flows from investing activities primarily relate to capital expenditures to support our growth in operations, including investments in Model S manufacturing equipment and tooling and our stores, service centers and Supercharger network infrastructure. Cash used in investing activities was $1.67 billion, $990.4 million and $249.4 million in 2015, 2014 and 2013. Cash flows from investing activities and variability between each year related primarily to capital expenditures, which were $1.63 billion, $969.9 million, and $264.2 million in 2015, 2014, and 2013. Expenditures in all years consisted primarily of purchases of capital equipment, tooling, and facilities to support our Model S and Model X manufacturing. 
+
+In 2014, we began construction of our Gigafactory facility in Nevada. Tesla’s contribution to total capital expenditures are expected to be about $2.0 billion over the next 5 years. In 2015, we used cash of $220.0 million towards the construction of the first stage of this project and expect to spend up to $250 million over the next 12 months. 
+
+Cash Flows from Financing Activities 
+
+Net cash provided by financing activities was $1.52 billion, $2.14 billion and $635.4 million in 2015, 2014 and 2013. Cash flows from financing activities during the twelve months ended December 31, 2015 consisted primarily of $738.3 million net proceeds from August 2015 public offering of 3,099,173 shares of common stock and $568.7 received from vehicle sales to our bank leasing partners. The decrease in cash provided from financing in 2015 as compared to 2014 was primarily due to $2.1 billion net proceeds received in 2014 from issuance of our 2019 and 2021 Notes. 
+
+The increase in cash provided from financing in 2014 as compared to 2013 was primarily due to $2.1 billion net proceeds from the issuance of our 2019 and 2021 Notes, including the associated hedge and warrant transactions, representing a $1.5 billion increase in debt financing as compared to 2013. Cash flows from financing in 2013 that did not recur in 2014 included proceeds of $415.0 million from the issuance of common stock in public and private offerings and $452.3 million used to repay our DOE loans.
+
+0.25% and 1.25% Convertible Senior Notes and Bond Hedge and Warrant Transactions 
+
+In 2014, we issued $920.0 million principal amount of 0.25% convertible senior notes due 2019 (2019 Notes) and $1.38 billion principal amount of 1.25% convertible senior notes due 2021 (2021 Notes) in a public offering. The total net proceeds from these offerings, after deducting transaction costs, were approximately $905.8 million from the 2019 Notes and $1.36 billion from the 2021 Notes. The interest rates are fixed at 0.25% and 1.25% per annum for the 2019 and 2021 Notes, and are payable semi-annually in arrears on March 1 and September 1 of each year, commencing on September 1, 2014. 
+
+41
+
+In connection with the offering of these notes in 2014, we purchased convertible note hedges for $603.4 million in aggregate and sold warrants for $389.2 million in aggregate. Taken together, the pur
+chase of the convertible note hedges and the sale of warrants are intended to offset any actual dilution from the conversion of the 2019 Notes and 2021 Notes. 
+
+During the fourth quarter of 2015, the closing price of our common stock did not meet or exceed 130% of the applicable conversion price of our 2019 Notes and 2021 Notes on at least 20 of the last 30 consecutive trading days of the quarter; furthermore, no other conditions allowing holders of these notes to convert have been met as of December 31, 2015. Therefore, the 2019 Notes and 2021 Notes are not convertible during the first quarter of 2016 and are classified as long-term debt. Should the closing price conditions be met in the first quarter of 2016 or a future quarter, the 2019 Notes and/or the 2021 Notes will be convertible at their holders’ option during the immediately following quarter. 
+
+1.50% Convertible Senior Notes and Bond Hedge and Warrant Transactions 
+
+In May 2013, we issued $660.0 million aggregate principal amount of 1.50% convertible senior notes due 2018 (the Notes) in a public offering. The net proceeds from the offering, after deducting transaction costs, were approximately $648.0 million. The interest under the Notes is fixed at 1.50% per annum and is payable semi-annually in arrears on June 1 and December 1 of each year, commencing on December 1, 2013. 
+
+In connection with the offering of the 2018 Notes, we purchased convertible note hedges for $177.5 million in aggregate and sold warrants for $120.3 million in aggregate. Taken together, the purchase of the convertible note hedges and the sale of warrants are intended to offset any actual dilution from the conversion of the 2018 Notes.
+
+During the fourth quarter of 2015, the closing price of our common stock exceeded 130% of the applicable conversion price of our 2018 Notes on at least 20 of the last 30 consecutive trading days of the quarter; therefore, holders of 2018 Notes may convert their notes during the first quarter of 2016. As such, we classified the $617.7 million carrying value of our 2018 Notes as current liabilities and classified $42.1 million, representing the difference between the aggregate principal of our 2018 Notes of $659.8 million and the carrying value of 2018 Notes, as mezzanine equity on our consolidated balance sheet as of December 31, 2015. Similarly, debt issuance costs were classified as other current assets as of December 31, 2015. Should the closing price conditions be met in the first quarter of 2016 or a future quarter, the 2018 Notes will be convertible at their holders’ option during the immediately following quarter. 
+
+For more information on the 2018 Notes, 2019 Notes, and 2021 Notes see Part II - Item 8 - Financial Statements and Supplementary Data, Note 8 - 
+Convertible Notes and Long-Term Debt Obligations
+. 
+
+Common Stock Offering and Concurrent Private Placement 
+
+Concurrent with the execution of the 2018 Notes and related transactions in May 2013, we also completed a public offering of common stock and sold a total of 3,902,862 shares of our common stock for total cash proceeds of approximately $355.1 million (which includes 487,857 shares or $45.0 million sold to our Chief Executive Officer (CEO)), net of underwriting discounts and offering costs. We also sold 596,272 shares of our common stock to our CEO and received total cash proceeds of $55.0 million in a private placement at the public offering price. 
+
+In August 2015, we completed a public offering of common stock and sold a total of 3,099,173 shares of our common stock for total cash proceeds of approximately $738.3 million (which includes 82,645 shares or $20.0 million sold to Elon Musk, our Chief Executive Officer (CEO)), net of underwriting discounts and offering costs. 
+
+Contractual Obligations 
+
+We are party to contractual obligations involving commitments to make payments to third parties, including certain debt financing arrangements and leases, primarily for stores, service centers, certain manufacturing and corporate offices. These also include, as part of our normal business practices, contracts with suppliers for purchases of certain raw materials, components, and services to facilitate adequate supply of these materials and services and capacity reservation contracts. We have the following contractual obligations, including firm purchase obligations. A purchase obligation is defined as an agreement to purchase goods or services that is enforceable and legally binding on us and that specifies all significant terms. For obligations with cancellation provisions, the amounts included in the table below were limited to the non-cancelable portion of the agreement terms. The expected timing of payments of the obligations in the preceding table is estimated based on current information. Timing of payments and actual amounts paid may be different, depending on the time of receipt of goods or services, or changes to agreed-upon amounts for some obligations. Open purchase orders are generally cancellable in full or in part at our discretion and are therefore not considered firm purchase obligations.
+
+42
+
+The following table sets forth, as of December 31, 2015 certain significant obligations that will affect our
+ future liquidity (in thousands): 
+
+ 
+
+ 
+
+ 
+
+Year Ended December 31,
+
+ 
+
+ 
+
+ 
+
+Total
+
+ 
+
+ 
+
+2016
+
+ 
+
+ 
+
+2017
+
+ 
+
+ 
+
+2018
+
+ 
+
+ 
+
+2019
+
+ 
+
+ 
+
+2020 and
+
+thereafter
+
+ 
+
+Operating lease obligations
+
+ 
+
+$
+
+570,864
+
+ 
+
+ 
+
+$
+
+88,629
+
+ 
+
+ 
+
+$
+
+86,661
+
+ 
+
+ 
+
+$
+
+78,531
+
+ 
+
+ 
+
+$
+
+69,013
+
+ 
+
+ 
+
+$
+
+248,030
+
+ 
+
+Capital lease obligations, including interest
+
+ 
+
+ 
+
+34,679
+
+ 
+
+ 
+
+ 
+
+16,758
+
+ 
+
+ 
+
+ 
+
+11,321
+
+ 
+
+ 
+
+ 
+
+5,488
+
+ 
+
+ 
+
+ 
+
+1,112
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+Purchase obligations 
+(1)(2)
+
+ 
+
+ 
+
+549,716
+
+ 
+
+ 
+
+ 
+
+537,719
+
+ 
+
+ 
+
+ 
+
+11,997
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+2018 Notes, including interest 
+(3)
+
+ 
+
+ 
+
+684,537
+
+ 
+
+ 
+
+ 
+
+684,537
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+ 
+
+ 
+
+—
+
+ 
+
+2019 Notes, including interest
+
+ 
+
+ 
+
+928,050
+
+ 
+
+ 
+
+ 
+
+2,300
+
+ 
+
+ 
+
+ 
+
+2,300
+
+ 
+
+ 
+
+ 
+
+2,300
+
+ 
+
+ 
+
+ 
+
+1,150
+
+ 
+
+ 
+
+ 
+
+920,000
+
+ 
+
+2021 Notes, including interest
+
+ 
+
+ 
+
+1,474,875
+
+ 
+
+ 
+
+ 
+
+17,250
+
+ 
+
+ 
+
+ 
+
+17,250
+
+ 
+
+ 
+
+ 
+
+17,250
+
+ 
+
+ 
+
+ 
+
+17,250
+
+ 
+
+ 
+
+ 
+
+1,405,875
+
+ 
+
+Total
+
+ 
+
+$
+
+4,242,721
+
+ 
+
+ 
+
+$
+
+1,347,193
+
+ 
+
+ 
+
+$
+
+129,529
+
+ 
+
+ 
+
+$
+
+103,569
+
+ 
+
+ 
+
+$
+
+88,525
+
+ 
+
+ 
+
+$
+
+2,573,905
+
+ 
+
+ 
+
+(1)
+
+Amounts do not include future cash payments for purchase obligations which were recorded in Accounts payable or Accrued liabilities at December 31, 2015. 
+
+(2)
+
+These totals represent aggregate purchase commitments with all vendors. Some of the commitments included are our agreements with Panasonic Corporation, to the extent quantities and timing of such purchases are fixed. Should we terminate the Panasonic contracts prior to purchasing certain minimum quantities, we would owe an additional $57 million under the terms of the agreement as of December 31, 2015.
+
+(3)
+
+During the fourth quarter of 2015, the closing price of our common stock exceeded 130% of the applicable conversion price of our 2018 Notes on at least 20 of the last 30 consecutive trading days of the quarter; therefore, holders of 2018 Notes may convert their notes during the first quarter of 2016. As such, we classified the $617.7 million carrying value of our 2018 Notes as current liabilities on our condensed consolidated balance sheet as of December 31, 2015 and have included related contractual payments in the 2016 category in the table above.
+
+Off-Balance Sheet Arrangements 
+
+During the periods presented, we did not have relationships with unconsolidated entities or financial partnerships, such as entities often referred to as structured finance or special purpose entities, which would have been established for the purpose of facilitating off-balance sheet arrangements or other contractually narrow or limited purposes.

@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Coursework submission artefacts (not part of the project)
+Layout.docx
+Essay_B_Sections_3_4_5.docx
+
+# Debug outputs from extraction
+data/clean_sections/_debug_failed/
